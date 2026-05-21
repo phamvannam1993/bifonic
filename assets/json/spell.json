@@ -1,0 +1,131 @@
+{
+  "type": "summonerSpells",
+  "data": {
+    "1": {
+      "id": "1",
+      "key": "SummonerBoost",
+      "name": "Thanh Tẩy",
+      "description": "Loại bỏ mọi khống chế (trừ áp chế và hất tung) và bùa hại từ phép bổ trợ tác dụng lên tướng bạn và tăng Kháng Hiệu Ứng.",
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.8.1/spell/SummonerBoost.png"
+    },
+    "3": {
+      "id": "3",
+      "key": "SummonerExhaust",
+      "name": "Kiệt Sức",
+      "description": "Làm chậm một tướng địch và giảm sát thương chúng gây ra.",
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.8.1/spell/SummonerExhaust.png"
+    },
+    "4": {
+      "id": "4",
+      "key": "SummonerFlash",
+      "name": "Tốc Biến",
+      "description": "Dịch chuyển bạn đi một khoảng cách nhỏ hướng đến vị trí con trỏ.",
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.8.1/spell/SummonerFlash.png"
+    },
+    "6": {
+      "id": "6",
+      "key": "SummonerHaste",
+      "name": "Tốc Hành",
+      "description": "Nhận Tốc Độ Di Chuyển và khả năng đi xuyên mục tiêu trong thời gian tác dụng.",
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.8.1/spell/SummonerHaste.png"
+    },
+    "7": {
+      "id": "7",
+      "key": "SummonerHeal",
+      "name": "Hồi Máu",
+      "description": "Hồi Máu và tăng Tốc Độ Di Chuyển cho bạn và tướng đồng minh chỉ định.",
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.8.1/spell/SummonerHeal.png"
+    },
+    "11": {
+      "id": "11",
+      "key": "SummonerSmite",
+      "name": "Trừng Phạt",
+      "description": "Gây sát thương chuẩn lên quái hoặc lính.",
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.8.1/spell/SummonerSmite.png"
+    },
+    "12": {
+      "id": "12",
+      "key": "SummonerTeleport",
+      "name": "Dịch Chuyển",
+      "description": "Sau khi vận sức trong thoáng chốc, trở nên không thể chỉ định và bay đến một đơn vị đồng minh. Khi nâng cấp thành Dịch Chuyển Tự Do sẽ tăng mạnh tốc độ di chuyển.",
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.8.1/spell/SummonerTeleport.png"
+    },
+    "13": {
+      "id": "13",
+      "key": "SummonerMana",
+      "name": "Minh Mẫn",
+      "description": "Hồi Năng Lượng cho bạn và tướng đồng minh.",
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.8.1/spell/SummonerMana.png"
+    },
+    "14": {
+      "id": "14",
+      "key": "SummonerDot",
+      "name": "Thiêu Đốt",
+      "description": "Gây sát thương chuẩn theo thời gian lên một tướng địch và giảm hiệu quả hồi máu của chúng trong thời gian tác dụng.",
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.8.1/spell/SummonerDot.png"
+    },
+    "21": {
+      "id": "21",
+      "key": "SummonerBarrier",
+      "name": "Lá Chắn",
+      "description": "Nhận 1 Lá Chắn trong thoáng chốc.",
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.8.1/spell/SummonerBarrier.png"
+    },
+    "30": {
+      "id": "30",
+      "key": "SummonerPoroRecall",
+      "name": "Hộ Giá!",
+      "description": "Dịch chuyển nhanh đến bên cạnh Vua Poro.",
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.8.1/spell/SummonerPoroRecall.png"
+    },
+    "31": {
+      "id": "31",
+      "key": "SummonerPoroThrow",
+      "name": "Ném Poro",
+      "description": "Ném Poro vào kẻ địch. Nếu trúng, bạn có thể dịch chuyển nhanh đến nạn nhân.",
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.8.1/spell/SummonerPoroThrow.png"
+    },
+    "32": {
+      "id": "32",
+      "key": "SummonerSnowball",
+      "name": "Đánh Dấu",
+      "description": "Ném một quả bóng tuyết theo một đường thẳng vào đối phương. Nếu nó trúng một kẻ địch, chúng bị đánh dấu, cho tầm nhìn chuẩn, và bạn có thể tức tốc bay đến mục tiêu bị đánh dấu.",
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.8.1/spell/SummonerSnowball.png"
+    },
+    "39": {
+      "id": "39",
+      "key": "SummonerSnowURFSnowball_Mark",
+      "name": "Đánh Dấu",
+      "description": "Ném một quả bóng tuyết theo một đường thẳng vào đối phương. Nếu nó trúng một kẻ địch, chúng bị đánh dấu, cho tầm nhìn chuẩn, và bạn có thể tức tốc bay đến mục tiêu bị đánh dấu.",
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.8.1/spell/SummonerSnowURFSnowball_Mark.png"
+    },
+    "54": {
+      "id": "54",
+      "key": "Summoner_UltBookPlaceholder",
+      "name": "Chỗ trống",
+      "description": "Vị trí này sẽ được thay thế bằng một chiêu cuối được chọn khi trận đấu bắt đầu.",
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.8.1/spell/Summoner_UltBookPlaceholder.png"
+    },
+    "55": {
+      "id": "55",
+      "key": "Summoner_UltBookSmitePlaceholder",
+      "name": "Đòn Đánh Trừng Phạt",
+      "description": "Vị trí này sẽ được thay bằng một chiêu cuối bổ trợ và bạn sẽ nhận được Đòn Đánh Trừng Phạt.",
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.8.1/spell/Summoner_UltBookSmitePlaceholder.png"
+    },
+    "2201": {
+      "id": "2201",
+      "key": "SummonerCherryHold",
+      "name": "Tẩu Thoát",
+      "description": "Nhận Tốc độ Di chuyển, tăng thêm khi chạy khỏi tướng địch.",
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.8.1/spell/SummonerCherryHold.png"
+    },
+    "2202": {
+      "id": "2202",
+      "key": "SummonerCherryFlash",
+      "name": "Tốc Biến",
+      "description": "Dịch chuyển tướng của bạn đi một khoảng cách nhỏ hướng đến vị trí con trỏ.",
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.8.1/spell/SummonerCherryFlash.png"
+    }
+  }
+}

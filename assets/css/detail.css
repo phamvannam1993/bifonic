@@ -1,0 +1,1224 @@
+/* ============================================
+   GIỮ NGUYÊN TOÀN BỘ PHẦN ITEM BÊN TRONG (Build, Timeline, Analysis, Item Flow, Rune, Skill Order)
+   ============================================ */
+
+.icons-container.match_lose {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 30px;
+    padding: 7px 0;
+    border-radius: 0 3px 3px 0;
+    cursor: pointer;
+    background-color: #53263e;
+}
+
+.match-card-container.match_lose {
+    background: linear-gradient(0deg, rgba(255, 78, 80, .16), rgba(255, 78, 80, .16)), #191937;
+}
+
+.section-bg::before {
+    content: "";
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    height: 1181px;
+    background: url(/assets/images/bg_detail.jpg) no-repeat center top;
+    background-size: contain;
+    z-index: -1;
+    mask-image: linear-gradient(to bottom, #000 0%, transparent 85%);
+}
+
+.expanded-match-card-container {
+    position: relative;
+    z-index: 999999999;
+}
+
+.expand-match-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    margin-top: auto;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+}
+
+.match-summary .expand-match-icon svg {
+    width: 18px;
+    flex: 0 0 18px;
+}
+
+.match_lose .match-summary_desktop .icons-container {
+    background-color: #53263e;
+}
+
+.match_win .match-summary_desktop .icons-container {
+    background-color: #22397c;
+}
+
+.match-card-container.match_win {
+    background: linear-gradient(0deg, rgba(255, 78, 80, .16), rgba(255, 78, 80, .16)), #191937;
+}
+
+.icons-container.match_win {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 30px;
+    padding: 7px 0;
+    border-radius: 0 3px 3px 0;
+    cursor: pointer;
+    background-color: #22397c;
+}
+
+.expand-match-icon.is-expanded {
+    transform: rotateX(180deg);
+}
+
+.show-box-loss .flex-col,
+.bg-match-history-loss {
+    background: linear-gradient(0deg, rgba(255, 78, 80, .16), rgba(255, 78, 80, .16)), #191937;
+}
+
+.flex.flex-col.justify-center.items-center.whitespace-nowrap {
+    width: 160px;
+}
+
+.hide {
+    display: none;
+}
+
+@media (min-width: 1200px) {
+    .box-search {
+        position: absolute !important;
+        width: 500px !important;
+        margin-top: 60px;
+        margin-left: 33% !important;
+        z-index: 99999;
+    }
+}
+
+.dropdown-content {
+    margin-top: 0px !important;
+}
+
+.select-server span {
+    color: black;
+    font-size: 15px;
+}
+
+.select-queue {
+    background-color: hsl(var(--popover)) !important;
+}
+
+.item-queue {
+    cursor: pointer !important;
+}
+
+.loader {
+    width: 50px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 8px solid lightblue;
+    border-right-color: orange;
+    animation: l2 1s infinite linear;
+}
+
+@keyframes l2 {
+    to {
+        transform: rotate(1turn);
+    }
+}
+
+@media (min-width: 1280px) {
+    .box-info-user {
+        padding-left: 50px;
+        padding-right: 60px;
+    }
+}
+
+.dropdown-content svg {
+    float: left;
+}
+
+.dropdown-content a {
+    border-bottom: 1px solid;
+}
+
+header .dropdown-content {
+    height: 200px;
+}
+
+.dropdown-content span {
+    margin-left: 10px;
+}
+
+.h-screen .dropdown-content {
+    margin-top: 60px !important;
+    height: 200px;
+}
+
+button.more_game {
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+    background: #31313c;
+    margin-top: 10px;
+    font-size: 14px;
+    border-radius: 5px;
+    z-index: 9999999;
+    position: relative;
+}
+
+button.more_game span {
+    text-align: center;
+}
+
+.match-summary .box-item {
+    display: flex;
+    flex-wrap: nowrap;
+    position: absolute;
+    margin-top: 80px;
+    margin-left: 16%;
+}
+
+.match-summary .box-item img {
+    width: 20px;
+    margin-left: 5px;
+}
+
+.MjvIF {
+    width: 140px;
+    display: flex;
+    flex-direction: column;
+    -webkit-box-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    align-items: center;
+    height: auto;
+    margin: 6px 0px 0px;
+    padding: 0px;
+    background-color: transparent;
+    border: 0px;
+    border-radius: 0px;
+}
+
+.fNQdD {
+    z-index: 2;
+    color: rgb(102, 116, 143);
+}
+
+.kHMObo {
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    -webkit-box-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    padding-top: 8px;
+    padding-bottom: 5px;
+}
+
+.fraOUP {
+    display: flex;
+    flex-direction: row;
+    -webkit-box-align: center;
+    align-items: center;
+}
+
+.cwtOAA {
+    display: flex;
+    -webkit-box-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    align-items: center;
+    padding: 4px 8px;
+    border-radius: 3px;
+    background-color: rgb(137, 151, 171);
+}
+
+.HUibO {
+    font-size: 19px;
+    text-align: center;
+    min-width: 2ch;
+    font-weight: 400;
+    color: white;
+}
+
+.krfrsY {
+    clear: both;
+    display: flex;
+    flex-direction: row;
+    -webkit-box-align: center;
+    align-items: center;
+    -webkit-box-pack: start;
+    justify-content: flex-start;
+    height: 100%;
+    padding: 0px;
+    background-color: transparent;
+    margin: 0px;
+    border: 0px;
+    border-radius: 0px;
+    overflow: visible;
+}
+
+.hXQNFa {
+    z-index: 2;
+    color: rgb(53, 64, 82);
+}
+
+.iLUVyb {
+    opacity: 1;
+    color: rgb(194, 74, 74);
+}
+
+.match-summary_desktop .group-three .items {
+    margin-top: 70px;
+}
+
+.EJTvA {
+    display: fle;
+    background-image: url(/assets/images/ico_best_player01.svg);
+    width: 16px;
+    height: 16px;
+    margin-right: 5px;
+    margin-top: 2px;
+    content: "";
+}
+
+.bZpRHb {
+    display: flex;
+    background-image: url(/assets/images/ico_best_player01.svg);
+    width: 16px;
+    height: 16px;
+    margin-right: 5px;
+    margin-top: 2px;
+    content: "";
+}
+
+.show-chart {
+    position: absolute;
+    width: 200px;
+    margin-top: -6%;
+    z-index: 9999;
+    margin-left: -50px;
+}
+
+.box-champoin .flex.items-center.gap-\[16px\].mr-\[18px\] {
+    margin-left: 90px;
+}
+
+.expanded-match-tab-content {
+    display: none;
+}
+
+.expanded-match-tab-content.active {
+    display: block;
+}
+
+/* ============================================
+   PHẦN DETAIL TABS (GIỮ NGUYÊN)
+   ============================================ */
+
+.match-detail-tabs-box {
+    background: #07111f;
+    border-top: 1px solid rgba(132, 91, 255, 0.25);
+}
+
+.match-detail-tabs-box .expanded-match-card_nav {
+    background: #080d1a;
+    border-bottom: 1px solid rgba(132, 91, 255, 0.25);
+}
+
+.match-detail-tabs-box .tabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    height: 58px;
+}
+
+.match-detail-tabs-box .nav-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #8d8fa3;
+    font-size: 18px;
+    font-weight: 800;
+    cursor: pointer;
+    border-right: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.match-detail-tabs-box .nav-btn.active {
+    color: #ffffff;
+    background: linear-gradient(180deg, rgba(132, 91, 255, 0.28), rgba(132, 91, 255, 0.08));
+    box-shadow: inset 0 -3px 0 #ffffff;
+}
+
+.lol-detail-section {
+    padding: 24px;
+    background: linear-gradient(135deg, #07111f, #10102f);
+}
+
+.lol-detail-team-block {
+    margin-bottom: 24px;
+}
+
+.lol-detail-team-title {
+    margin-bottom: 12px;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.lol-detail-team-title.team-win {
+    color: #7aa7ff;
+}
+
+.lol-detail-team-title.team-lose {
+    color: #ff6b72;
+}
+
+.build-team-list {
+    border: 1px solid rgba(132, 91, 255, 0.2);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.build-player-row {
+    display: grid;
+    grid-template-columns: 260px 150px 1fr;
+    align-items: center;
+    gap: 18px;
+    padding: 12px 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.build-player-row:last-child {
+    border-bottom: 0;
+}
+
+.build-player-row.win {
+    background: rgba(59, 130, 246, 0.08);
+}
+
+.build-player-row.lose {
+    background: rgba(239, 68, 68, 0.08);
+}
+
+.build-player-main {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.build-champion-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid rgba(168, 119, 255, 0.7);
+}
+
+.build-player-info {
+    min-width: 0;
+}
+
+.build-player-name {
+    max-width: 180px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 800;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.build-player-sub {
+    color: #9ca3af;
+    font-size: 12px;
+    margin-top: 2px;
+}
+
+.build-spells-runes {
+    display: flex;
+    gap: 14px;
+}
+
+.build-icon-group,
+.build-final-items {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.build-small-icon,
+.build-small-empty,
+.build-item-icon,
+.build-item-empty {
+    width: 28px;
+    height: 28px;
+    border-radius: 5px;
+}
+
+.build-small-empty,
+.build-item-empty {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.build-item-icon {
+    object-fit: cover;
+}
+
+.timeline-legend {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 20px;
+    color: #c7c9d9;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.legend-dot {
+    display: inline-block;
+    width: 11px;
+    height: 11px;
+    margin-right: 8px;
+    border-radius: 50%;
+}
+
+.legend-dot.item {
+    background: #ffffff;
+}
+
+.legend-dot.skill {
+    background: #32d296;
+}
+
+.timeline-list {
+    border-left: 2px solid rgba(168, 119, 255, 0.35);
+    margin-left: 42px;
+    padding-left: 24px;
+    overflow: scroll;
+    max-height: 200px;
+}
+
+.timeline-row {
+    display: grid;
+    grid-template-columns: 74px 1fr;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.timeline-row:before {
+    content: "";
+    position: absolute;
+    left: -31px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(168, 119, 255, 0.15);
+}
+
+.timeline-row.red:before {
+    background: #ff5d64;
+    box-shadow: 0 0 0 4px rgba(255, 93, 100, 0.15);
+}
+
+.timeline-minute {
+    color: #aeb4c8;
+    font-size: 14px;
+    font-weight: 800;
+    text-align: right;
+}
+
+.timeline-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 46px;
+    padding: 8px 12px;
+    background: rgba(255, 255, 255, 0.055);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 8px;
+    color: #fff;
+}
+
+.timeline-champion-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+.timeline-player-name {
+    min-width: 120px;
+    max-width: 180px;
+    font-weight: 800;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.timeline-action {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.timeline-event-icon,
+.timeline-event-empty,
+.timeline-skill-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 5px;
+}
+
+.timeline-event-empty {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.timeline-skill-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(50, 210, 150, 0.2);
+    color: #32d296;
+    font-weight: 900;
+}
+
+.timeline-label {
+    color: #d7d9e8;
+    font-size: 13px;
+}
+
+.timeline-empty {
+    padding: 24px;
+    color: #aeb4c8;
+    text-align: center;
+}
+
+.analysis-tab-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.analysis-block {
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.analysis-title {
+    margin-bottom: 16px;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.analysis-content {
+    display: grid;
+    grid-template-columns: 1fr 90px 1fr;
+    align-items: center;
+    gap: 14px;
+}
+
+.analysis-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.analysis-row.red {
+    flex-direction: row-reverse;
+}
+
+.analysis-champ-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 4px;
+}
+
+.analysis-bar-wrap {
+    position: relative;
+    flex: 1;
+    height: 28px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.analysis-bar {
+    height: 100%;
+}
+
+.analysis-bar.blue {
+    background: linear-gradient(90deg, #3498ff, #7d4dff);
+}
+
+.analysis-bar.red {
+    float: right;
+    background: #ef4444;
+}
+
+.analysis-bar-wrap span {
+    position: absolute;
+    top: 4px;
+    right: 8px;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.analysis-row.red .analysis-bar-wrap span {
+    left: 8px;
+    right: auto;
+}
+
+.analysis-center {
+    text-align: center;
+    font-weight: 900;
+}
+
+.analysis-total.blue {
+    color: #8b7cff;
+}
+
+.analysis-total.red {
+    color: #ff5d64;
+}
+
+.analysis-circle {
+    width: 54px;
+    height: 54px;
+    margin: 8px auto;
+    border-radius: 50%;
+    border: 12px solid #3b82f6;
+    border-right-color: #ff6b6b;
+    position: relative;
+}
+
+.analysis-circle-inner {
+    position: absolute;
+    inset: 8px;
+    border-radius: 50%;
+    background: #10102f;
+}
+
+.build-detail-tab {
+    padding: 24px;
+    background: radial-gradient(circle at center, #101a2d 0%, #07111f 55%, #050914 100%);
+}
+
+.build-player-selector {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.build-player-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    opacity: 0.45;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+.build-player-icon.active {
+    opacity: 1;
+    border-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(168, 119, 255, 0.18);
+}
+
+.build-player-icon img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+
+.selected-build-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 18px 0;
+}
+
+.selected-build-champ {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+}
+
+.selected-build-name {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.rune-layout {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    margin: 24px 0;
+}
+
+.rune-card {
+    width: 280px;
+    min-height: 250px;
+    padding: 18px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.055);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.rune-title {
+    color: #ffffff;
+    font-weight: 900;
+    margin-bottom: 14px;
+    text-align: center;
+}
+
+.rune-icons {
+    display: grid;
+    grid-template-columns: repeat(3, 52px);
+    justify-content: center;
+    gap: 18px;
+}
+
+.rune-icon,
+.rune-empty {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+}
+
+.rune-big {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: 2px solid #ffffff;
+}
+
+.rune-empty {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.skill-order-box {
+    max-width: 960px;
+    margin: 28px auto;
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.035);
+}
+
+.skill-row {
+    display: grid;
+    grid-template-columns: 42px repeat(18, 1fr);
+    gap: 6px;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.skill-label {
+    color: #fff;
+    font-weight: 900;
+}
+
+.skill-level {
+    color: #aeb4c8;
+    font-size: 13px;
+    text-align: center;
+    font-weight: 800;
+}
+
+.skill-cell {
+    height: 34px;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.035);
+}
+
+.skill-cell.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #35d6ff;
+    background: rgba(255, 255, 255, 0.12);
+    font-weight: 900;
+}
+
+.item-build-flow-box {
+    width: 100%;
+    max-width: 1080px;
+    margin: 28px auto 0;
+    padding: 22px 24px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 18px 10px;
+    border-radius: 12px;
+    border: 1px solid rgba(132, 163, 255, 0.26);
+    background: linear-gradient(90deg, rgba(25, 70, 92, 0.72), rgba(67, 50, 113, 0.72)), rgba(10, 18, 35, 0.92);
+    box-shadow: inset 0 0 18px rgba(255, 255, 255, 0.035);
+}
+
+.item-build-flow-group {
+    flex: 0 0 auto;
+    min-width: 52px;
+    max-width: 330px;
+    text-align: center;
+}
+
+.item-build-icons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 4px;
+    min-height: 36px;
+}
+
+.item-build-icon-wrap {
+    position: relative;
+    width: 34px;
+    height: 34px;
+    flex: 0 0 auto;
+}
+
+.item-build-icon,
+.item-build-icon-empty {
+    width: 34px;
+    height: 34px;
+    display: block;
+    border-radius: 2px;
+}
+
+.item-build-icon {
+    object-fit: cover;
+}
+
+.item-build-icon-empty {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.item-build-icon-wrap.is-sold .item-build-icon {
+    filter: brightness(0.75);
+}
+
+.item-sold-mark {
+    position: absolute;
+    left: 1px;
+    bottom: -5px;
+    color: #ff4655;
+    font-size: 20px;
+    font-weight: 900;
+    line-height: 1;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
+}
+
+.item-build-time {
+    margin-top: 7px;
+    color: rgba(207, 214, 231, 0.45);
+    font-size: 15px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.item-build-step {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 38px;
+    margin-top: 1px;
+}
+
+.item-build-step-number {
+    color: #f3f5ff;
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.item-build-arrow {
+    color: #f3f5ff;
+    font-size: 24px;
+    font-weight: 900;
+    line-height: 1;
+}
+
+/* ============================================
+   CHỈ SỬA GIAO DIỆN CÁC KHUNG BÊN NGOÀI (PHẦN MỚI)
+   ============================================ */
+
+/* 1. Container chính */
+.wrapper-detail {
+    max-width: 1200px;
+    margin: 100px auto 0;
+    padding: 0 24px;
+}
+
+/* 2. Card thông tin user */
+.bg-highlightMainPlayer {
+    background: linear-gradient(135deg, rgba(25, 29, 32, 0.2), rgba(25, 29, 32, 0.2));
+    border-radius: 24px;
+    border: 1px solid rgb(196 196 196 / 15%);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.show-avatar {
+    border: 3px solid #ffffff;
+    box-shadow: 0 0 0 4px rgba(168, 119, 255, 0.2);
+}
+
+.text-name {
+    background: linear-gradient(135deg, #fff, #ffffff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-weight: 800;
+}
+
+/* 3. Rank cards */
+.rounded-lg.border {
+    background: linear-gradient(135deg, rgba(25, 29, 32, 0.2), rgba(25, 29, 32, 0.2));
+    border: 1px solid rgb(196 196 196 / 15%);
+    border-radius: 20px;
+}
+
+/* 4. Tabs navigation */
+.summoner-profile_overview [aria-current="page"],
+.relative.hover\:cursor-pointer a.active {
+    color: #ffffff !important;
+}
+
+.relative.hover\:cursor-pointer a:after {
+    background: #ffffff !important;
+    height: 3px !important;
+    border-radius: 3px !important;
+}
+
+/* 5. Recently Played With section */
+.bg-purple-400 {
+    background: transparent;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.grid-cols-\[48\%_14\%_21\%_19\%\] {
+    background: rgba(168, 119, 255, 0.08);
+    border-bottom: 1px solid rgba(132, 91, 255, 0.15);
+}
+
+/* 6. Match history header */
+.match-block_header .relative:before {
+    background: #EF233C;
+    height: 24px;
+    width: 3px;
+}
+
+/* 7. Filter dropdown */
+.default-select__control {
+    background: transparent !important;
+    border-radius: 12px !important;
+    padding: 8px 16px !important;
+}
+
+.default-select__single-value {
+    color: #e8eaf6 !important;
+}
+
+.custom-indicator path {
+    fill: #ffffff !important;
+}
+
+/* 8. Search box */
+.multi-search-label {
+    background: #191D20 !important;
+    border-radius: 4px !important;
+    border: 1px solid grey!important;
+    padding: 8px 16px !important;
+}
+
+.multi-search-label input {
+    background: transparent !important;
+    color: #e8eaf6 !important;
+}
+
+.multi-search-label input::placeholder {
+    color: #6b7280 !important;
+}
+
+.search-icon path {
+    fill: #ffffff;
+}
+
+/* 9. Chart container */
+.chart {
+    background: linear-gradient(135deg, #1e243e 0%, #131829 100%);
+    border-radius: 16px;
+    padding: 0px;
+    margin: 8px;
+}
+
+/* 10. Champion filter buttons */
+.box-champoin {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* 11. Match cards */
+.match-card-container {
+    background: #131829 !important;
+    border-radius: 20px !important;
+    margin-bottom: 12px;
+    border: 1px solid rgba(132, 91, 255, 0.1);
+    transition: all 0.2s ease;
+}
+
+
+
+/* 12. Nút xem thêm */
+button.more_game {
+    background: #EF233C;
+    border-radius: 40px;
+    padding: 12px;
+    font-weight: 700;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    width: 100%;
+}
+
+button.more_game:hover {
+    transform: scale(0.98);
+    opacity: 0.9;
+}
+
+/* ============================================
+   RESPONSIVE (CHỈ PHẦN KHUNG NGOÀI)
+   ============================================ */
+
+@media (max-width: 768px) {
+    .wrapper-detail {
+        padding: 0 12px;
+        margin-top: 80px;
+    }
+
+    .bg-highlightMainPlayer {
+        width: 100%;
+    }
+
+    .summoner-profile_overview {
+        width: 100% !important;
+        flex-direction: column;
+    }
+
+    .summoner-profile_overview__side,
+    .summoner-profile_overview__main {
+        width: 100% !important;
+    }
+
+    .grid-cols-\[48\%_14\%_21\%_19\%\] {
+        grid-template-columns: 1fr 0.8fr 0.8fr 0.8fr;
+        font-size: 10px;
+    }
+
+    /* GIỮ NGUYÊN PHẦN RESPONSIVE CỦA ITEM BÊN TRONG */
+    .match-detail-tabs-box .tabs {
+        height: 48px;
+    }
+
+    .match-detail-tabs-box .nav-btn {
+        font-size: 14px;
+    }
+
+    .lol-detail-section {
+        padding: 14px;
+    }
+
+    .build-player-row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .analysis-tab-section {
+        grid-template-columns: 1fr;
+    }
+
+    .analysis-content {
+        grid-template-columns: 1fr;
+    }
+
+    .analysis-center {
+        display: none;
+    }
+
+    .timeline-list {
+        margin-left: 0;
+        padding-left: 18px;
+    }
+
+    .timeline-row {
+        grid-template-columns: 58px 1fr;
+    }
+
+    .timeline-player-name {
+        min-width: auto;
+        max-width: 90px;
+    }
+
+    .item-build-flow-box {
+        padding: 14px;
+        gap: 14px 8px;
+    }
+
+    .item-build-icon-wrap,
+    .item-build-icon,
+    .item-build-icon-empty {
+        width: 28px;
+        height: 28px;
+    }
+
+    .item-build-step-number {
+        font-size: 18px;
+    }
+
+    .item-build-arrow {
+        font-size: 20px;
+    }
+
+    .item-build-time {
+        font-size: 12px;
+    }
+
+    .show-chart {
+        position: relative;
+        width: 100%;
+        margin-top: 0;
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .grid-cols-\[48\%_14\%_21\%_19\%\] {
+        grid-template-columns: 1fr 0.6fr 0.6fr 0.6fr;
+        gap: 4px;
+    }
+}

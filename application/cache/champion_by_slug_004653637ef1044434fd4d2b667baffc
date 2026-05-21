@@ -1,0 +1,1 @@
+a:3:{s:4:"time";i:1777968437;s:3:"ttl";i:86400;s:4:"data";O:8:"stdClass":8:{s:2:"id";s:1:"7";s:4:"name";s:7:"LeBlanc";s:9:"image_url";N;s:4:"slug";s:7:"leblanc";s:10:"created_at";s:19:"2026-04-16 17:35:56";s:10:"updated_at";s:19:"2026-04-16 18:00:46";s:11:"champion_id";s:1:"7";s:8:"icon_url";N;}}

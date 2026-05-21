@@ -1,0 +1,692 @@
+{
+    "trees": {
+      "8000": {
+        "id": 8000,
+        "key": "Precision",
+        "name": "Chuẩn Xác",
+        "rows": [
+          [
+            8005,
+            8008,
+            8021,
+            8010
+          ],
+          [
+            9101,
+            9111,
+            8009
+          ],
+          [
+            9104,
+            9105,
+            9103
+          ],
+          [
+            8014,
+            8017,
+            8299
+          ]
+        ]
+      },
+      "8100": {
+        "id": 8100,
+        "key": "Domination",
+        "name": "Áp Đảo",
+        "rows": [
+          [
+            8112,
+            8128,
+            9923
+          ],
+          [
+            8126,
+            8139,
+            8143
+          ],
+          [
+            8137,
+            8140,
+            8141
+          ],
+          [
+            8135,
+            8105,
+            8106
+          ]
+        ]
+      },
+      "8200": {
+        "id": 8200,
+        "key": "Sorcery",
+        "name": "Pháp Thuật",
+        "rows": [
+          [
+            8214,
+            8229,
+            8230
+          ],
+          [
+            8224,
+            8226,
+            8275
+          ],
+          [
+            8210,
+            8234,
+            8233
+          ],
+          [
+            8237,
+            8232,
+            8236
+          ]
+        ]
+      },
+      "8300": {
+        "id": 8300,
+        "key": "Inspiration",
+        "name": "Cảm Hứng",
+        "rows": [
+          [
+            8351,
+            8360,
+            8369
+          ],
+          [
+            8306,
+            8304,
+            8321
+          ],
+          [
+            8313,
+            8352,
+            8345
+          ],
+          [
+            8347,
+            8410,
+            8316
+          ]
+        ]
+      },
+      "8400": {
+        "id": 8400,
+        "key": "Resolve",
+        "name": "Kiên Định",
+        "rows": [
+          [
+            8437,
+            8439,
+            8465
+          ],
+          [
+            8446,
+            8463,
+            8401
+          ],
+          [
+            8429,
+            8444,
+            8473
+          ],
+          [
+            8451,
+            8453,
+            8242
+          ]
+        ]
+      }
+    },
+    "runes": {
+      "8005": {
+        "id": 8005,
+        "key": "PressTheAttack",
+        "name": "Sẵn Sàng Tấn Công",
+        "shortDesc": "Đánh trúng tướng địch 3 lần liên tiếp sẽ gây thêm sát thương và khuếch đại sát thương của bạn cho đến khi bạn rời khỏi giao tranh với tướng.",
+        "longDesc": "Đánh trúng một tướng địch bằng 3 đòn đánh thường liên tiếp sẽ gây thêm 40 - 160 <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_AdaptiveDmg'><font color='#48C4B7'>sát thương thích ứng</font></lol-uikit-tooltipped-keyword> (dựa trên cấp độ) và khuếch đại sát thương bạn gây ra thêm 8% cho đến khi bạn rời khỏi giao tranh với tướng.",
+        "tree": 8000,
+        "row": 0
+      },
+      "8008": {
+        "id": 8008,
+        "key": "LethalTempo",
+        "name": "Nhịp Độ Chết Người",
+        "shortDesc": "Tấn công tướng địch cho bạn Tốc Độ Đánh, cộng dồn tối đa 6 lần. Khi đạt cộng dồn tối đa, gây <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_AdaptiveDmg'><font color='#48C4B7'>sát thương thích ứng cộng thêm</font></lol-uikit-tooltipped-keyword> khi đánh trúng.",
+        "longDesc": "Tấn công tướng địch cho bạn [6% Cận chiến || 4% Đánh xa] Tốc Độ Đánh trong 6 giây, cộng dồn tối đa 6 lần. Khi đạt cộng dồn tối đa, gây [9 - 30 Cận chiến || 6 - 24 Đánh xa] <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_AdaptiveDmg'>sát thương thích ứng cộng thêm khi đánh trúng, tăng thêm 1% với mỗi 1% Tốc Độ Đánh cộng thêm</lol-uikit-tooltipped-keyword>.",
+        "tree": 8000,
+        "row": 0
+      },
+      "8009": {
+        "id": 8009,
+        "key": "PresenceOfMind",
+        "name": "Hiện Diện Trí Tuệ",
+        "shortDesc": "Hồi lại một lượng nhỏ năng lượng hoặc nội năng khi gây sát thương lên tướng địch. Hạ gục hồi lại năng lượng hoặc nội năng.",
+        "longDesc": "Gây sát thương lên tướng địch hồi lại 6-50 năng lượng (80% với tướng đánh xa) hoặc 6 nội năng.<br><br>Hạ gục hồi lại 15% năng lượng hoặc nội năng tối đa của bạn. <br><br>Hồi chiêu của hiệu ứng hồi khi gây sát thương: 8 giây",
+        "tree": 8000,
+        "row": 1
+      },
+      "8010": {
+        "id": 8010,
+        "key": "Conqueror",
+        "name": "Chinh Phục",
+        "shortDesc": "Nhận cộng dồn sức mạnh thích ứng khi tấn công tướng địch. Sau khi đạt 12 cộng dồn, hồi máu theo một phần sát thương bạn gây ra lên tướng.",
+        "longDesc": "Đòn đánh thường hoặc kỹ năng gây sát thương lên tướng địch cho 2 cộng dồn Chinh Phục trong 5 giây, nhận 1.8-4 <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Adaptive'><font color='#48C4B7'>Sức Mạnh Thích Ứng</font></lol-uikit-tooltipped-keyword> mỗi cộng dồn. Cộng dồn tối đa 12 lần. Tướng đánh xa chỉ nhận 1 cộng dồn mỗi đòn đánh thường.<br><br>Khi đạt đủ cộng dồn, hồi máu bằng 8% sát thương bạn gây ra lên tướng (5% với tướng đánh xa).",
+        "tree": 8000,
+        "row": 0
+      },
+      "8014": {
+        "id": 8014,
+        "key": "CoupDeGrace",
+        "name": "Nhát Chém Ân Huệ",
+        "shortDesc": "Gây thêm sát thương lên tướng địch thấp máu.",
+        "longDesc": "Gây thêm 8% sát thương lên tướng còn dưới 40% máu.",
+        "tree": 8000,
+        "row": 3
+      },
+      "8017": {
+        "id": 8017,
+        "key": "CutDown",
+        "name": "Đốn Hạ",
+        "shortDesc": "Gây thêm sát thương lên tướng địch nhiều máu.",
+        "longDesc": "Gây thêm 8% sát thương lên tướng còn trên 60% máu.",
+        "tree": 8000,
+        "row": 3
+      },
+      "8021": {
+        "id": 8021,
+        "key": "FleetFootwork",
+        "name": "Bước Chân Thần Tốc",
+        "shortDesc": "Tấn công và di chuyển sẽ tích cộng dồn Năng Lượng. Khi đạt 100 cộng dồn, đòn đánh tiếp theo hồi máu cho bạn và cho thêm <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_MS'>Tốc Độ Di Chuyển</lol-uikit-tooltipped-keyword>.",
+        "longDesc": "Tấn công và di chuyển sẽ tích cộng dồn Năng Lượng. Khi đạt 100 cộng dồn, đòn đánh tiếp theo của bạn được Cường Hóa<br><br>Đòn đánh Cường Hóa hồi cho bạn 10 - 130 (+0.1 SMCK cộng thêm, +0.05 SMPT) máu và cho <speed>20% Tốc Độ Di Chuyển</speed> trong 1 giây.<br><br>Với tướng đánh xa, lượng hồi máu còn 60% hiệu lực và Tốc Độ Di Chuyển còn 75% hiệu lực. Tất cả hồi máu chỉ còn 15% hiệu lực khi đánh lính.",
+        "tree": 8000,
+        "row": 0
+      },
+      "8105": {
+        "id": 8105,
+        "key": "RelentlessHunter",
+        "name": "Thợ Săn Tàn Nhẫn",
+        "shortDesc": "<b>Duy nhất</b> <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Takedown'>hạ gục</lol-uikit-tooltipped-keyword> cho vĩnh viễn <b><lol-uikit-tooltipped-keyword key='LinkTooltip_Description_MS'>Tốc Độ Di Chuyển</lol-uikit-tooltipped-keyword> ngoài giao tranh</b>. ",
+        "longDesc": "Nhận <speed>8 Tốc Độ Di Chuyển</speed> ngoài giao tranh với mỗi cộng dồn <i>Thợ Săn Tiền Thưởng</i>. Cộng dồn <i>Thợ Săn Tiền Thưởng</i> nhận được lần đầu tiên bạn tham gia hạ gục mỗi tướng địch.",
+        "tree": 8100,
+        "row": 3
+      },
+      "8106": {
+        "id": 8106,
+        "key": "UltimateHunter",
+        "name": "Thợ Săn Tối Thượng",
+        "shortDesc": "<b>Duy nhất</b> <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Takedown'>hạ gục</lol-uikit-tooltipped-keyword> cho vĩnh viễn giảm hồi chiêu chiêu cuối của bạn. ",
+        "longDesc": "Chiêu cuối của bạn nhận <attention>6</attention> Điểm Hồi Kỹ Năng, cộng thêm <attention>5</attention> Điểm Hồi Kỹ Năng với mỗi cộng dồn <i>Thợ Săn Tiền Thưởng</i>. Cộng dồn <i>Thợ Săn Tiền Thưởng</i> nhận được lần đầu tiên bạn tham gia hạ gục mỗi tướng địch.",
+        "tree": 8100,
+        "row": 3
+      },
+      "8112": {
+        "id": 8112,
+        "key": "Electrocute",
+        "name": "Sốc Điện",
+        "shortDesc": "Đánh trúng một tướng bằng 3 đòn đánh hoặc kỹ năng <b>riêng biệt</b> trong 3 giây sẽ gây thêm <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_AdaptiveDmg'>sát thương thích ứng</lol-uikit-tooltipped-keyword>.",
+        "longDesc": "Đánh trúng một tướng bằng 3 đòn đánh hoặc kỹ năng <b>riêng biệt</b> trong vòng 3 giây sẽ gây thêm <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_AdaptiveDmg'><font color='#48C4B7'>sát thương thích ứng</font></lol-uikit-tooltipped-keyword>.<br><br>Sát thương: 70 - 240 (+0.1 SMCK cộng thêm, +0.05 SMPT).<br>Hồi chiêu: 20 giây<br><br><i>'Chúng ta gọi họ là Lôi Chúa, bởi chỉ cần nhắc đến tia sét của họ cũng là tự chuốc lấy tai ương.'</i>",
+        "tree": 8100,
+        "row": 0
+      },
+      "8126": {
+        "id": 8126,
+        "key": "CheapShot",
+        "name": "Phát Bắn Đơn Giản",
+        "shortDesc": "Gây thêm sát thương chuẩn lên tướng địch đang bị <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_ImpairAct'>hạn chế di chuyển hoặc hành động</lol-uikit-tooltipped-keyword>. ",
+        "longDesc": "Gây sát thương lên tướng đang bị <b>hạn chế di chuyển hoặc hành động</b> sẽ gây thêm 10 - 45 sát thương chuẩn (dựa trên cấp độ).<br><br>Hồi chiêu: 4 giây<br><rules>Kích hoạt trên sát thương xảy ra sau hiệu ứng hạn chế.</rules>",
+        "tree": 8100,
+        "row": 1
+      },
+      "8128": {
+        "id": 8128,
+        "key": "DarkHarvest",
+        "name": "Thu Thập Hắc Ám",
+        "shortDesc": "Gây sát thương lên một tướng thấp máu sẽ gây <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_AdaptiveDmg'>sát thương thích ứng</lol-uikit-tooltipped-keyword> và thu hoạch một linh hồn từ nạn nhân.",
+        "longDesc": "Gây sát thương lên một Tướng còn dưới 50% máu sẽ gây <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_AdaptiveDmg'>sát thương thích ứng</lol-uikit-tooltipped-keyword> và thu hoạch linh hồn của họ, vĩnh viễn tăng sát thương của Thu Thập Hắc Ám thêm 11.<br><br>Sát thương Thu Thập Hắc Ám: 30 (+11 sát thương mỗi linh hồn) (+0.1 SMCK cộng thêm) (+0.05 SMPT)<br>Hồi chiêu: 35 giây (đặt lại còn 1.0 giây khi hạ gục)",
+        "tree": 8100,
+        "row": 0
+      },
+      "8135": {
+        "id": 8135,
+        "key": "TreasureHunter",
+        "name": "Thợ Săn Kho Báu",
+        "shortDesc": "<b>Duy nhất</b> <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Takedown'>hạ gục</lol-uikit-tooltipped-keyword> cho thêm vàng ở lần đầu thu thập. ",
+        "longDesc": "Nhận thêm <gold>50 vàng</gold> vào lần tiếp theo bạn thu thập một cộng dồn <i>Thợ Săn Tiền Thưởng</i>. Lượng vàng nhận được tăng thêm <gold>20 vàng</gold> với mỗi cộng dồn <i>Thợ Săn Tiền Thưởng</i>, tối đa <gold>130 vàng</gold>.<br><br>Cộng dồn <i>Thợ Săn Tiền Thưởng</i> nhận được lần đầu tiên bạn tham gia hạ gục mỗi tướng địch.",
+        "tree": 8100,
+        "row": 3
+      },
+      "8137": {
+        "id": 8137,
+        "key": "SixthSense",
+        "name": "Giác Quan Thứ Sáu",
+        "shortDesc": "Sau một thời gian hồi chiêu dài, tự động cảm nhận một mắt gần đó chưa bị theo dõi và chưa bị nhìn thấy, đánh dấu nó cho cả đội. <br><br>Cấp 11: Đồng thời làm lộ mắt đó trong 10 giây.",
+        "longDesc": "Tự động cảm nhận một mắt gần đó chưa bị theo dõi và chưa bị nhìn thấy, đánh dấu nó cho cả đội. <br><br>Cấp 11: Đồng thời làm lộ mắt đó trong 10 giây.<br><br>Hiệu ứng này có thời gian hồi chiêu 250 giây.",
+        "tree": 8100,
+        "row": 2
+      },
+      "8139": {
+        "id": 8139,
+        "key": "TasteOfBlood",
+        "name": "Vị Máu",
+        "shortDesc": "Hồi máu khi bạn gây sát thương lên tướng địch.",
+        "longDesc": "Hồi máu khi bạn gây sát thương lên tướng địch.<br><br>Hồi máu: 16-40 (+0.1 SMCK cộng thêm, +0.05 SMPT) máu (dựa trên cấp độ)<br><br>Hồi chiêu: 20 giây",
+        "tree": 8100,
+        "row": 1
+      },
+      "8140": {
+        "id": 8140,
+        "key": "GrislyMementos",
+        "name": "Kỷ Vật Ghê Rợn",
+        "shortDesc": "Thu thập 1 kỷ vật khi <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Takedown'>hạ gục</lol-uikit-tooltipped-keyword> tướng, tối đa 18.<br><br>Nhận 6 Điểm Hồi Phụ Kiện với mỗi kỷ vật đã thu thập.",
+        "longDesc": "Thu thập 1 kỷ vật khi <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Takedown'>hạ gục</lol-uikit-tooltipped-keyword> tướng, tối đa 18.<br><br>Nhận 6 Điểm Hồi Phụ Kiện với mỗi kỷ vật đã thu thập. Trong các chế độ chơi không có Phụ Kiện tầm nhìn, thay vào đó nhận 3 Điểm Hồi Phép Bổ Trợ.",
+        "tree": 8100,
+        "row": 2
+      },
+      "8141": {
+        "id": 8141,
+        "key": "DeepWard",
+        "name": "Mắt Sâu",
+        "shortDesc": "Mắt của bạn trong rừng địch là <keywordMajor>Sâu</keywordMajor>, nhận thêm Máu và Thời Gian Tồn Tại.<br><br>Cấp 9: Mắt trong sông cũng là <keywordMajor>Sâu</keywordMajor>.",
+        "longDesc": "Mắt của bạn trong rừng địch là <keywordMajor>Sâu</keywordMajor>. Mắt <keywordMajor>Sâu</keywordMajor> nhận thêm +1 Máu và tăng thời gian tồn tại +[30 - 45] giây (+[45 - 150] giây với mắt tàng hình từ Phụ Kiện).<br><br>Cấp 9: Mắt trong sông cũng là <keywordMajor>Sâu</keywordMajor>.",
+        "tree": 8100,
+        "row": 2
+      },
+      "8143": {
+        "id": 8143,
+        "key": "SuddenImpact",
+        "name": "Tác Động Bất Chợt",
+        "shortDesc": "Đòn đánh thường và kỹ năng gây sát thương sẽ gây thêm sát thương chuẩn lên tướng địch sau khi dùng lướt, nhảy, biến ảnh, dịch chuyển hoặc khi rời trạng thái tàng hình.",
+        "longDesc": "Đòn đánh thường và kỹ năng gây sát thương sẽ gây thêm <trueDamage>20 - 80 Sát Thương Chuẩn</trueDamage> dựa trên cấp độ lên tướng địch sau khi dùng lướt, nhảy, biến ảnh, dịch chuyển hoặc khi rời trạng thái tàng hình trong 4 giây.<br><br>Hồi chiêu: 10 giây",
+        "tree": 8100,
+        "row": 1
+      },
+      "8210": {
+        "id": 8210,
+        "key": "Transcendence",
+        "name": "Thăng Tiến Sức Mạnh",
+        "shortDesc": "Nhận lợi ích khi đạt các cấp độ sau:<br>Cấp 5: +5 <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_CDR'>Điểm Hồi Kỹ Năng</lol-uikit-tooltipped-keyword> <br>Cấp 8: +5 <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_CDR'>Điểm Hồi Kỹ Năng</lol-uikit-tooltipped-keyword> <br>Cấp 11: Khi hạ gục Tướng, giảm 20% thời gian hồi chiêu còn lại của các kỹ năng cơ bản.",
+        "longDesc": "Nhận lợi ích khi đạt các cấp độ sau:<br>Cấp 5: +5 <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_CDR'>Điểm Hồi Kỹ Năng</lol-uikit-tooltipped-keyword> <br>Cấp 8: +5 <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_CDR'>Điểm Hồi Kỹ Năng</lol-uikit-tooltipped-keyword> <br>Cấp 11: Khi hạ gục Tướng, giảm 20% thời gian hồi chiêu còn lại của các kỹ năng cơ bản.",
+        "tree": 8200,
+        "row": 2
+      },
+      "8214": {
+        "id": 8214,
+        "key": "SummonAery",
+        "name": "Triệu Hồi Aery",
+        "shortDesc": "Đòn đánh và kỹ năng của bạn đưa Aery đến mục tiêu, gây sát thương lên kẻ địch hoặc tạo lá chắn cho đồng minh.",
+        "longDesc": "Gây sát thương lên tướng địch bằng đòn đánh thường hoặc kỹ năng sẽ đưa Aery đến chúng, gây 10 - 50 sát thương dựa trên cấp độ (+<scaleAP>0.05 SMPT</scaleAP>) (+<scaleAD>0.1 SMCK cộng thêm</scaleAD>).<br><br>Cường hóa hoặc bảo vệ đồng minh bằng kỹ năng sẽ đưa Aery đến họ, tạo lá chắn 30 - 100 dựa trên cấp độ (+<scaleAP>0.05 SMPT</scaleAP>) (+<scaleAD>0.1 SMCK cộng thêm</scaleAD>).<br><br>Aery không thể được phóng ra lần nữa cho đến khi cô ấy quay lại với bạn.",
+        "tree": 8200,
+        "row": 0
+      },
+      "8224": {
+        "id": 8224,
+        "key": "NullifyingOrb",
+        "name": "Pháp Sư Tiên Đề",
+        "shortDesc": "Chiêu cuối của bạn tăng sát thương, hồi máu và lá chắn. Tham gia hạ gục tướng địch sẽ giảm thời gian hồi chiêu hiện tại của chiêu cuối.",
+        "longDesc": "Chiêu cuối của bạn tăng 12% sát thương, hồi máu và lá chắn. <br>(Sát thương diện rộng chỉ được tăng 8%)<br><br>Tham gia hạ gục một tướng địch sẽ giảm thời gian hồi chiêu hiện tại của chiêu cuối đi 7%.",
+        "tree": 8200,
+        "row": 1
+      },
+      "8226": {
+        "id": 8226,
+        "key": "ManaflowBand",
+        "name": "Dải Băng Năng Lượng",
+        "shortDesc": "Đánh trúng tướng địch bằng kỹ năng sẽ vĩnh viễn tăng năng lượng tối đa của bạn thêm 25, tối đa 250 năng lượng.<br><br>Sau khi đạt 250 năng lượng cộng thêm, hồi 1% năng lượng đã mất mỗi 5 giây.",
+        "longDesc": "Đánh trúng tướng địch bằng kỹ năng sẽ vĩnh viễn tăng năng lượng tối đa của bạn thêm 25, tối đa 250 năng lượng.<br><br>Sau khi đạt 250 năng lượng cộng thêm, hồi 1% năng lượng đã mất mỗi 5 giây.<br><br>Hồi chiêu: 15 giây",
+        "tree": 8200,
+        "row": 1
+      },
+      "8229": {
+        "id": 8229,
+        "key": "ArcaneComet",
+        "name": "Thiên Thạch Bí Ẩn",
+        "shortDesc": "Gây sát thương lên tướng bằng kỹ năng sẽ phóng một thiên thạch gây sát thương đến vị trí của chúng.",
+        "longDesc": "Gây sát thương lên tướng bằng kỹ năng sẽ phóng một thiên thạch đến vị trí của chúng, hoặc nếu Thiên Thạch Bí Ẩn đang hồi chiêu, sẽ giảm thời gian hồi chiêu còn lại của nó.<br><br><lol-uikit-tooltipped-keyword key='LinkTooltip_Description_AdaptiveDmg'><font color='#48C4B7'>Sát Thương Thích Ứng</font></lol-uikit-tooltipped-keyword>: 30 - 130 dựa trên cấp độ (<scaleAP>+0.05 SMPT</scaleAP> và <scaleAD>+0.1 SMCK cộng thêm</scaleAD>)<br>Hồi chiêu: 20 - 8 giây<br><rules><br>Giảm Hồi Chiêu:<br>Đơn mục tiêu: 20%.<br>Diện rộng: 10%.<br>Sát thương theo thời gian: 5%.<br></rules>",
+        "tree": 8200,
+        "row": 0
+      },
+      "8230": {
+        "id": 8230,
+        "key": "PhaseRush",
+        "name": "Tăng Tốc Pha",
+        "shortDesc": "Đánh trúng tướng địch bằng 3 đòn đánh hoặc kỹ năng <b>riêng biệt</b> sẽ cho một lượng lớn <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_MS'>Tốc Độ Di Chuyển</lol-uikit-tooltipped-keyword> và Kháng Làm Chậm. ",
+        "longDesc": "Đánh trúng tướng địch bằng 3 đòn đánh hoặc kỹ năng <b>riêng biệt</b> trong vòng 4 giây sẽ cho <speed>25 - 50% Tốc Độ Di Chuyển</speed> dựa trên cấp độ và <status>50% Kháng Làm Chậm</status> trong 3 giây. Tốc Độ Di Chuyển chỉ còn 50% hiệu lực với tướng đánh xa.<br>Hồi chiêu: 30 giây - 10 giây",
+        "tree": 8200,
+        "row": 0
+      },
+      "8232": {
+        "id": 8232,
+        "key": "Waterwalking",
+        "name": "Thủy Thượng Phiêu",
+        "shortDesc": "Nhận <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_MS'>Tốc Độ Di Chuyển</lol-uikit-tooltipped-keyword> và SMPT hoặc SMCK <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Adaptive'>thích ứng</lol-uikit-tooltipped-keyword> khi ở trên sông.",
+        "longDesc": "Nhận <speed>10 Tốc Độ Di Chuyển</speed> và <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Adaptive'><font color='#48C4B7'>13 - 30 Sức Mạnh Thích Ứng</font></lol-uikit-tooltipped-keyword> (dựa trên cấp độ) khi ở trên sông.<br><br><i>Mong bạn nhanh như dòng sông cuộn chảy và linh hoạt như một Cua Kỳ Cục đang hoảng hốt.</i>",
+        "tree": 8200,
+        "row": 3
+      },
+      "8233": {
+        "id": 8233,
+        "key": "AbsoluteFocus",
+        "name": "Tập Trung Tuyệt Đối",
+        "shortDesc": "Khi trên 70% máu, nhận thêm <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_AdaptiveDmg'>sát thương thích ứng</lol-uikit-tooltipped-keyword>.",
+        "longDesc": "Khi trên 70% máu, nhận phần thưởng <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Adaptive'><font color='#48C4B7'>thích ứng</font></lol-uikit-tooltipped-keyword> tối đa 18 Sức Mạnh Công Kích hoặc 30 Sức Mạnh Phép Thuật (dựa trên cấp độ). <br><br>Cho 1.8 Sức Mạnh Công Kích hoặc 3 Sức Mạnh Phép Thuật ở cấp 1. ",
+        "tree": 8200,
+        "row": 2
+      },
+      "8234": {
+        "id": 8234,
+        "key": "Celerity",
+        "name": "Mau Lẹ",
+        "shortDesc": "Tất cả cộng thêm <speed>Tốc Độ Di Chuyển</speed> hiệu quả hơn 7% với bạn và nhận <speed>1% Tốc Độ Di Chuyển</speed>.",
+        "longDesc": "Tất cả cộng thêm tốc độ di chuyển hiệu quả hơn 7% với bạn và nhận <speed>1% Tốc Độ Di Chuyển</speed>.",
+        "tree": 8200,
+        "row": 2
+      },
+      "8236": {
+        "id": 8236,
+        "key": "GatheringStorm",
+        "name": "Cuồng Phong Tích Tụ",
+        "shortDesc": "Nhận lượng SMCK hoặc SMPT <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Adaptive'>thích ứng</lol-uikit-tooltipped-keyword> tăng dần theo thời gian trận đấu.",
+        "longDesc": "Mỗi 10 phút nhận SMPT hoặc SMCK <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Adaptive'><font color='#48C4B7'>thích ứng</font></lol-uikit-tooltipped-keyword>.<br><br><i>10 phút</i>: + 8 SMPT hoặc 5 SMCK <br><i>20 phút</i>: + 24 SMPT hoặc 14 SMCK<br><i>30 phút</i>: + 48 SMPT hoặc 29 SMCK<br><i>40 phút</i>: + 80 SMPT hoặc 48 SMCK<br><i>50 phút</i>: + 120 SMPT hoặc 72 SMCK<br><i>60 phút</i>: + 168 SMPT hoặc 101 SMCK<br>v.v...",
+        "tree": 8200,
+        "row": 3
+      },
+      "8237": {
+        "id": 8237,
+        "key": "Scorch",
+        "name": "Thiêu Rụi",
+        "shortDesc": "Kỹ năng gây sát thương đầu tiên của bạn mỗi 10 giây sẽ đốt cháy tướng.",
+        "longDesc": "Kỹ năng gây sát thương tiếp theo của bạn sẽ đốt cháy tướng, gây thêm 20 - 40 sát thương phép dựa trên cấp độ sau 1 giây.<br><br>Hồi chiêu: 10 giây",
+        "tree": 8200,
+        "row": 3
+      },
+      "8242": {
+        "id": 8242,
+        "key": "Unflinching",
+        "name": "Kiên Cường",
+        "shortDesc": "Nhận Giáp và Kháng Phép khi bị khống chế.",
+        "longDesc": "Nhận 10 Giáp và Kháng Phép khi bị khống chế và trong 2 giây sau đó.",
+        "tree": 8400,
+        "row": 3
+      },
+      "8275": {
+        "id": 8275,
+        "key": "NimbusCloak",
+        "name": "Áo Choàng Mây",
+        "shortDesc": "Sau khi dùng Phép Bổ Trợ, nhận một lượng tăng <speed>Tốc Độ Di Chuyển</speed> ngắn hạn cho phép bạn đi xuyên qua đơn vị.",
+        "longDesc": "Sau khi dùng Phép Bổ Trợ, nhận một lượng tăng <speed>Tốc Độ Di Chuyển</speed> kéo dài 2 giây và cho phép bạn đi xuyên qua đơn vị.<br><br>Mức tăng: <speed>15% - 45% Tốc Độ Di Chuyển</speed> dựa trên thời gian hồi chiêu của Phép Bổ Trợ. (Phép Bổ Trợ có hồi chiêu càng lâu cho càng nhiều <speed>Tốc Độ Di Chuyển</speed>). ",
+        "tree": 8200,
+        "row": 1
+      },
+      "8299": {
+        "id": 8299,
+        "key": "LastStand",
+        "name": "Chốt Chặn Cuối Cùng",
+        "shortDesc": "Gây thêm sát thương lên tướng khi bạn thấp máu.",
+        "longDesc": "Gây thêm 5% - 11% sát thương lên tướng khi bạn dưới 60% máu. Đạt sát thương tối đa khi còn 30% máu.",
+        "tree": 8000,
+        "row": 3
+      },
+      "8304": {
+        "id": 8304,
+        "key": "MagicalFootwear",
+        "name": "Bước Chân Màu Nhiệm",
+        "shortDesc": "Bạn nhận giày miễn phí ở phút 12 nhưng không thể mua giày trước thời điểm đó. Mỗi lần <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Takedown'>hạ gục</lol-uikit-tooltipped-keyword> giúp giày đến sớm hơn 45 giây.",
+        "longDesc": "Bạn nhận Giày Hơi Màu Nhiệm miễn phí ở phút 12, nhưng không thể mua giày trước thời điểm đó. Mỗi lần hạ gục giúp bạn nhận giày sớm hơn 45 giây.<br><br>Giày Hơi Màu Nhiệm cho bạn thêm <speed>10 Tốc Độ Di Chuyển</speed>.",
+        "tree": 8300,
+        "row": 1
+      },
+      "8306": {
+        "id": 8306,
+        "key": "HextechFlashtraption",
+        "name": "Tốc Biến Ma Thuật",
+        "shortDesc": "Khi Tốc Biến đang hồi chiêu, nó được thay bằng <i>Tốc Biến Ma Thuật</i>.<br><br><i>Tốc Biến Ma Thuật</i>: Vận sức, rồi biến đến một vị trí mới.",
+        "longDesc": "Khi Tốc Biến đang hồi chiêu, nó được thay bằng <i>Tốc Biến Ma Thuật</i>.<br><br><i>Tốc Biến Ma Thuật</i>: Vận sức trong 2 giây để biến đến một vị trí mới.<br><br>Hồi chiêu: 20 giây. Chuyển sang hồi chiêu 10 giây khi bạn bước vào giao tranh với tướng.",
+        "tree": 8300,
+        "row": 1
+      },
+      "8313": {
+        "id": 8313,
+        "key": "PerfectTiming",
+        "name": "Thuốc Bổ Ba Liều",
+        "shortDesc": "Khi đạt cấp 3, nhận một Dược Phẩm Tham Lam.<br>Khi đạt cấp 6, nhận một Dược Phẩm Sức Mạnh.<br>Khi đạt cấp 9, nhận một Dược Phẩm Kỹ Năng. ",
+        "longDesc": "Khi đạt cấp 3, nhận một Dược Phẩm Tham Lam.<br>Khi đạt cấp 6, nhận một Dược Phẩm Sức Mạnh.<br>Khi đạt cấp 9, nhận một Dược Phẩm Kỹ Năng. ",
+        "tree": 8300,
+        "row": 2
+      },
+      "8316": {
+        "id": 8316,
+        "key": "JackOfAllTrades",
+        "name": "Đa Tài",
+        "shortDesc": "Với mỗi chỉ số khác nhau nhận được từ trang bị, nhận một cộng dồn Jack. Mỗi cộng dồn cho bạn <speed>1 Điểm Hồi Kỹ Năng</speed>.<br><br>Nhận thêm <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Adaptive'>Sức Mạnh Thích Ứng</lol-uikit-tooltipped-keyword> ở 5 và 10 cộng dồn.",
+        "longDesc": "Với mỗi chỉ số khác nhau nhận được từ trang bị, nhận một cộng dồn Jack. Mỗi cộng dồn cho bạn <speed>1 Điểm Hồi Kỹ Năng</speed>.<br><br>Nhận thêm 10 hoặc 25 <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Adaptive'>Sức Mạnh Thích Ứng</lol-uikit-tooltipped-keyword> lần lượt ở 5 và 10 cộng dồn.",
+        "tree": 8300,
+        "row": 3
+      },
+      "8321": {
+        "id": 8321,
+        "key": "CashBack",
+        "name": "Hoàn Tiền",
+        "shortDesc": "Nhận lại một phần vàng khi bạn mua Trang Bị Huyền Thoại.",
+        "longDesc": "Nhận lại 7.5% Vàng khi bạn mua Trang Bị Huyền Thoại.",
+        "tree": 8300,
+        "row": 1
+      },
+      "8345": {
+        "id": 8345,
+        "key": "BiscuitDelivery",
+        "name": "Giao Hàng Bánh Quy",
+        "shortDesc": "Nhận một Bánh Quy miễn phí mỗi 2 phút, cho đến phút 6. Dùng hoặc bán Bánh Quy sẽ vĩnh viễn tăng máu tối đa và hồi máu cho bạn.",
+        "longDesc": "Giao Hàng Bánh Quy: Nhận tổng cộng một Bánh Quy Ý Chí Vĩnh Cửu mỗi 2 phút, cho đến phút 6.<br><br>Bánh Quy hồi 20 + 2% máu tối đa của bạn, tăng tối đa 100% dựa trên lượng Máu đã mất. Dùng hoặc bán Bánh Quy sẽ vĩnh viễn tăng máu tối đa thêm 30. ",
+        "tree": 8300,
+        "row": 2
+      },
+      "8347": {
+        "id": 8347,
+        "key": "CosmicInsight",
+        "name": "Thấu Thị Vũ Trụ",
+        "shortDesc": "+<attention>18</attention> Điểm Hồi Phép Bổ Trợ<br>+<attention>10</attention> Điểm Hồi Trang Bị",
+        "longDesc": "+<attention>18</attention> Điểm Hồi Phép Bổ Trợ<br>+<attention>10</attention> Điểm Hồi Trang Bị",
+        "tree": 8300,
+        "row": 3
+      },
+      "8351": {
+        "id": 8351,
+        "key": "GlacialAugment",
+        "name": "Nâng Cấp Băng Giá",
+        "shortDesc": "Làm bất động một tướng địch sẽ tạo ra 3 tia băng làm chậm kẻ địch gần đó và giảm sát thương của chúng lên đồng minh của bạn.",
+        "longDesc": "Làm bất động một tướng địch sẽ tạo ra 3 tia băng tỏa ra từ chúng về phía bạn và các tướng gần đó, tạo các vùng băng trong 3 giây (+ thời gian của hiệu ứng bất động) làm chậm kẻ địch 20% (+90% với mỗi 100% Sức Mạnh Hồi Máu và Lá Chắn) (+6% với mỗi 100 Sức Mạnh Phép Thuật) (+7% với mỗi 100 Sức Mạnh Công Kích cộng thêm) và giảm 15% sát thương của chúng lên đồng minh của bạn (không bao gồm bản thân bạn). <br><br>Hồi chiêu: 25 giây",
+        "tree": 8300,
+        "row": 0
+      },
+      "8352": {
+        "id": 8352,
+        "key": "TimeWarpTonic",
+        "name": "Thuốc Thời Gian",
+        "shortDesc": "Bình thuốc hồi phục một phần ngay lập tức.",
+        "longDesc": "Dùng một bình thuốc sẽ lập tức nhận 40% lượng hồi máu của nó.",
+        "tree": 8300,
+        "row": 2
+      },
+      "8360": {
+        "id": 8360,
+        "key": "UnsealedSpellbook",
+        "name": "Sách Phép",
+        "shortDesc": "Đổi Phép Bổ Trợ khi ngoài giao tranh. Đổi sang các Phép Bổ Trợ khác nhau sẽ tăng tốc độ bạn có thể đổi trong tương lai.",
+        "longDesc": "Đổi một trong các Phép Bổ Trợ đang trang bị của bạn thành một Phép Bổ Trợ mới dùng một lần. Mỗi Phép Bổ Trợ khác nhau mà bạn đổi sang sẽ vĩnh viễn giảm hồi chiêu đổi phép của bạn đi 25 giây (hồi chiêu đổi phép ban đầu là @f3@ giây). <br><br>Lần đổi đầu tiên khả dụng ở phút 6. <br><rules><br>Chỉ có thể đổi Phép Bổ Trợ khi ngoài giao tranh. <br>Sau khi dùng một Phép Bổ Trợ đã đổi, bạn phải đổi thêm 3 lần nữa trước khi có thể chọn lại phép đầu tiên.<br>Sát thương Trừng Phạt tăng sau hai lần đổi Phép Bổ Trợ. </rules>",
+        "tree": 8300,
+        "row": 0
+      },
+      "8369": {
+        "id": 8369,
+        "key": "FirstStrike",
+        "name": "Đòn Phủ Đầu",
+        "shortDesc": "Khi bạn chủ động mở giao tranh với tướng, gây thêm 7% sát thương trong 3 giây và nhận vàng dựa trên sát thương gây ra.",
+        "longDesc": "Đòn đánh hoặc kỹ năng lên tướng địch trong vòng 0.25 giây sau khi bước vào giao tranh với tướng cho 10 vàng và <b>Đòn Phủ Đầu</b> trong 3 giây, khiến bạn gây thêm <truedamage>7%</truedamage> <truedamage>sát thương</truedamage> lên tướng, đồng thời nhận <gold>50% (35% với tướng đánh xa)</gold> sát thương cộng thêm đã gây ra dưới dạng <gold>vàng</gold>.<br><br>Hồi chiêu: <scaleLevel>25 - 15</scaleLevel> giây",
+        "tree": 8300,
+        "row": 0
+      },
+      "8401": {
+        "id": 8401,
+        "key": "ShieldBash",
+        "name": "Nện Khiên",
+        "shortDesc": "Mỗi khi bạn nhận lá chắn, đòn đánh thường tiếp theo lên tướng gây thêm sát thương <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Adaptive'><font color='#48C4B7'>thích ứng</font></lol-uikit-tooltipped-keyword>.",
+        "longDesc": "Mỗi khi bạn nhận một lá chắn mới, đòn đánh thường tiếp theo lên tướng gây thêm <scaleLevel>5 - 30</scaleLevel> <scaleHealth>(+2.5% Máu Cộng Thêm)</scaleHealth> <scaleMana>(+15.0% Lượng Lá Chắn Mới)</scaleMana> sát thương <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Adaptive'><font color='#48C4B7'>thích ứng</font></lol-uikit-tooltipped-keyword>.<br><br>Bạn có tối đa 2 giây sau khi lá chắn hết hiệu lực để sử dụng hiệu ứng này.",
+        "tree": 8400,
+        "row": 1
+      },
+      "8410": {
+        "id": 8410,
+        "key": "ApproachVelocity",
+        "name": "Vận Tốc Tiếp Cận",
+        "shortDesc": "Nhận thêm <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_MS'>Tốc Độ Di Chuyển</lol-uikit-tooltipped-keyword> về phía tướng địch gần đó đang bị <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_ImpairMov'>hạn chế di chuyển</lol-uikit-tooltipped-keyword>, tăng thêm đối với tướng địch do bạn hạn chế.",
+        "longDesc": "Nhận <speed>7.5% Tốc Độ Di Chuyển</speed> về phía tướng địch gần đó đang bị hạn chế di chuyển. Lợi ích này tăng lên <speed>15% Tốc Độ Di Chuyển</speed> với bất kỳ tướng địch nào do bạn hạn chế. <br><br>Phạm vi kích hoạt với khống chế từ đồng minh: 1000",
+        "tree": 8300,
+        "row": 3
+      },
+      "8429": {
+        "id": 8429,
+        "key": "Conditioning",
+        "name": "Kiểm Soát Điều Kiện",
+        "shortDesc": "Sau 12 phút nhận +8 Giáp và +8 Kháng Phép, đồng thời tăng Giáp và Kháng Phép của bạn thêm 3%.",
+        "longDesc": "Sau 12 phút nhận +8 Giáp và +8 Kháng Phép, đồng thời tăng Giáp và Kháng Phép của bạn thêm 3%.",
+        "tree": 8400,
+        "row": 2
+      },
+      "8437": {
+        "id": 8437,
+        "key": "GraspOfTheUndying",
+        "name": "Quyền Năng Bất Diệt",
+        "shortDesc": "Mỗi 4 giây, đòn đánh tiếp theo của bạn lên tướng gây thêm sát thương phép, hồi máu cho bạn và vĩnh viễn tăng máu của bạn.",
+        "longDesc": "Mỗi 4 giây trong giao tranh, đòn đánh thường tiếp theo của bạn lên tướng sẽ:<li>Gây thêm sát thương phép bằng 3.5% máu tối đa của bạn<li>Hồi máu cho bạn bằng 1.3% máu tối đa của bạn<li>Vĩnh viễn tăng máu của bạn thêm 5<br><rules><i>Tướng Đánh Xa:</i> Sát thương, hồi máu và máu vĩnh viễn nhận được chỉ còn 40% hiệu lực.</rules>",
+        "tree": 8400,
+        "row": 0
+      },
+      "8439": {
+        "id": 8439,
+        "key": "Aftershock",
+        "name": "Dư Chấn",
+        "shortDesc": "Sau khi <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Immobilize'>làm bất động</lol-uikit-tooltipped-keyword> một tướng địch, nhận phòng thủ rồi sau đó gây một vụ nổ sát thương phép quanh bạn.",
+        "longDesc": "Sau khi làm bất động một tướng địch, tăng Giáp và Kháng Phép của bạn thêm 35 + 80% Kháng Chịu Cộng Thêm trong 2.5 giây. Sau đó phát nổ, gây sát thương phép lên kẻ địch gần đó.<br><br>Sát thương: 25 - 120 (+8% máu cộng thêm của bạn)<br>Hồi chiêu: 20 giây<br><br>Kháng chịu cộng thêm từ Dư Chấn bị giới hạn ở: 80-150 (dựa trên cấp độ)<br>",
+        "tree": 8400,
+        "row": 0
+      },
+      "8444": {
+        "id": 8444,
+        "key": "SecondWind",
+        "name": "Ngọn Gió Thứ Hai",
+        "shortDesc": "Sau khi chịu sát thương từ tướng địch, hồi lại một phần máu đã mất theo thời gian. ",
+        "longDesc": "Sau khi chịu sát thương từ tướng địch, hồi 4% máu đã mất của bạn trong 10 giây.",
+        "tree": 8400,
+        "row": 2
+      },
+      "8446": {
+        "id": 8446,
+        "key": "Demolish",
+        "name": "Tàn Phá Hủy Diệt",
+        "shortDesc": "Đòn đánh thứ ba của bạn lên trụ gây thêm sát thương.",
+        "longDesc": "Đòn đánh thứ ba của bạn lên trụ gây thêm [85 (+28% Máu tối đa) Cận chiến || 50 (+20% Máu tối đa) Đánh xa] sát thương vật lý.<br><br>Hồi chiêu: 30 giây",
+        "tree": 8400,
+        "row": 1
+      },
+      "8451": {
+        "id": 8451,
+        "key": "Overgrowth",
+        "name": "Lan Tràn",
+        "shortDesc": "Nhận vĩnh viễn máu tối đa khi lính hoặc quái chết gần bạn.",
+        "longDesc": "Hấp thụ tinh hoa sinh mệnh từ quái hoặc lính địch chết gần bạn, vĩnh viễn nhận 3 máu tối đa với mỗi 8 đơn vị.<br><br>Khi bạn đã hấp thụ 120 quái hoặc lính địch, nhận thêm 3.5% máu tối đa.",
+        "tree": 8400,
+        "row": 3
+      },
+      "8453": {
+        "id": 8453,
+        "key": "Revitalize",
+        "name": "Tiếp Sức",
+        "shortDesc": "Nhận 5% Sức Mạnh Hồi Máu và Lá Chắn.<br><br>Hồi máu và lá chắn bạn thi triển hoặc nhận được mạnh hơn 10% trên mục tiêu dưới 40% máu.",
+        "longDesc": "Nhận 5% Sức Mạnh Hồi Máu và Lá Chắn.<br><br>Hồi máu và lá chắn bạn thi triển hoặc nhận được mạnh hơn 10% trên mục tiêu dưới 40% máu.",
+        "tree": 8400,
+        "row": 3
+      },
+      "8463": {
+        "id": 8463,
+        "key": "FontOfLife",
+        "name": "Suối Nguồn Sinh Mệnh",
+        "shortDesc": "<lol-uikit-tooltipped-keyword key='LinkTooltip_Description_ImpairMov'>Hạn chế</lol-uikit-tooltipped-keyword> di chuyển của tướng địch sẽ hồi máu cho tướng đồng minh gần đó. ",
+        "longDesc": "Hạn chế di chuyển của tướng địch sẽ hồi <healing>@BaseHeal@ Máu</healing> cho bạn và tướng đồng minh thấp máu nhất gần đó.<br><br>70% hiệu lực với người dùng đánh xa.<br><br>Hồi chiêu: 20 giây",
+        "tree": 8400,
+        "row": 1
+      },
+      "8465": {
+        "id": 8465,
+        "key": "Guardian",
+        "name": "Hộ Vệ",
+        "shortDesc": "Bảo vệ đồng minh bạn dùng kỹ năng lên và những đồng minh ở rất gần. Nếu bạn hoặc đồng minh được bảo vệ sắp chịu sát thương dựa trên cấp độ, cả hai được nhận lá chắn.",
+        "longDesc": "<i>Bảo vệ</i> đồng minh trong phạm vi 350 đơn vị quanh bạn, và đồng minh bạn chọn làm mục tiêu bằng kỹ năng trong 2.5 giây. Khi đang <i>Bảo vệ</i>, nếu bạn hoặc đồng minh chịu hơn một lượng nhỏ sát thương trong thời gian <i>Bảo vệ</i>, cả hai sẽ nhận một lá chắn trong 1.5 giây.<br><br>Hồi chiêu: <scaleLevel>90 - 40</scaleLevel> giây<br>Lá chắn: <scaleLevel>45 - 180</scaleLevel> + <scaleAP>25%</scaleAP> sức mạnh phép thuật của bạn + <scalehealth>5%</scalehealth> máu cộng thêm của bạn<br>Ngưỡng kích hoạt: <scaleLevel>50 - 165</scaleLevel> sát thương sau giảm trừ",
+        "tree": 8400,
+        "row": 0
+      },
+      "8473": {
+        "id": 8473,
+        "key": "BonePlating",
+        "name": "Giáp Cốt",
+        "shortDesc": "Sau khi chịu sát thương từ tướng địch, 3 kỹ năng hoặc đòn đánh tiếp theo bạn nhận từ chúng gây ít hơn 30-60 sát thương (dựa trên cấp độ).<br><br>Thời gian: 1.5 giây<br>Hồi chiêu: 55 giây",
+        "longDesc": "Sau khi chịu sát thương từ tướng địch, 3 kỹ năng hoặc đòn đánh tiếp theo bạn nhận từ chúng gây ít hơn 30-60 sát thương (dựa trên cấp độ).<br><br>Thời gian: 1.5 giây<br>Hồi chiêu: 55 giây",
+        "tree": 8400,
+        "row": 2
+      },
+      "9101": {
+        "id": 9101,
+        "key": "AbsorbLife",
+        "name": "Hấp Thụ Sinh Mệnh",
+        "shortDesc": "Tiêu diệt một mục tiêu hồi máu cho bạn.",
+        "longDesc": "Tiêu diệt một mục tiêu hồi cho bạn @HealAmount@ máu.",
+        "tree": 8000,
+        "row": 1
+      },
+      "9103": {
+        "id": 9103,
+        "key": "LegendBloodline",
+        "name": "Huyền Thoại: Hút Máu",
+        "shortDesc": "<lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Takedown'>Hạ gục</lol-uikit-tooltipped-keyword> kẻ địch cho vĩnh viễn <b>Hút Máu</b>, tối đa đến giới hạn. Khi đạt giới hạn, tăng máu tối đa của bạn. Yếu hơn ở đầu trận nhưng mạnh hơn về cuối trận so với các Ngọc Huyền Thoại khác.",
+        "longDesc": "Nhận <scaleAD>0.45% Hút Máu</scaleAD> với mỗi cộng dồn <i>Huyền Thoại</i> (<statGood>tối đa 15 cộng dồn</statGood>). Khi đạt tối đa cộng dồn <i>Huyền Thoại</i>, nhận <scaleHealth>85 máu tối đa</scaleHealth>.<br><br>Tích tiến trình cộng dồn <i>Huyền Thoại</i> với mỗi lần hạ gục tướng, hạ gục quái khủng, tiêu diệt quái lớn và tiêu diệt lính.",
+        "tree": 8000,
+        "row": 2
+      },
+      "9104": {
+        "id": 9104,
+        "key": "LegendAlacrity",
+        "name": "Huyền Thoại: Tốc Độ Đánh",
+        "shortDesc": "<lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Takedown'>Hạ gục</lol-uikit-tooltipped-keyword> kẻ địch cho vĩnh viễn <b>Tốc Độ Đánh</b>. ",
+        "longDesc": "Nhận 3% tốc độ đánh cộng thêm 1.5% với mỗi cộng dồn <i>Huyền Thoại</i> (<statGood>tối đa 10 cộng dồn</statGood>).<br><br>Tích tiến trình cộng dồn <i>Huyền Thoại</i> với mỗi lần hạ gục tướng, hạ gục quái khủng, tiêu diệt quái lớn và tiêu diệt lính.",
+        "tree": 8000,
+        "row": 2
+      },
+      "9105": {
+        "id": 9105,
+        "key": "LegendHaste",
+        "name": "Huyền Thoại: Điểm Hồi Kỹ Năng",
+        "shortDesc": "<lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Takedown'>Hạ gục</lol-uikit-tooltipped-keyword> kẻ địch cho vĩnh viễn <b>Điểm Hồi</b> Kỹ Năng Cơ Bản. ",
+        "longDesc": "Nhận 1.5 điểm hồi kỹ năng cơ bản với mỗi cộng dồn <i>Huyền Thoại</i> (<statGood>tối đa 10 cộng dồn</statGood>).<br><br>Tích tiến trình cộng dồn <i>Huyền Thoại</i> với mỗi lần hạ gục tướng, hạ gục quái khủng, tiêu diệt quái lớn và tiêu diệt lính.",
+        "tree": 8000,
+        "row": 2
+      },
+      "9111": {
+        "id": 9111,
+        "key": "Triumph",
+        "name": "Đắc Thắng",
+        "shortDesc": "<lol-uikit-tooltipped-keyword key='LinkTooltip_Description_Takedown'>Hạ gục</lol-uikit-tooltipped-keyword> hồi 5% máu đã mất của bạn và cho thêm 20 vàng. ",
+        "longDesc": "Hạ gục hồi 5% máu đã mất, 2.5% máu tối đa của bạn và cho thêm 20 vàng. <br><br><hr><br><i>'Cuộc chơi nguy hiểm nhất mang lại vinh quang lớn nhất.' <br>—Đấu Sĩ Noxus</i>",
+        "tree": 8000,
+        "row": 1
+      },
+      "9923": {
+        "id": 9923,
+        "key": "HailOfBlades",
+        "name": "Mưa Kiếm",
+        "shortDesc": "Nhận một lượng lớn Tốc Độ Đánh cho 3 đòn đánh đầu tiên lên tướng địch.",
+        "longDesc": "Nhận 160% (80% với tướng đánh xa) Tốc Độ Đánh khi bạn tấn công tướng địch, kéo dài tối đa 3 đòn đánh.<br><br>Không được để quá 3 giây trôi qua giữa các đòn đánh, nếu không hiệu ứng sẽ kết thúc.<br><br>Hồi chiêu: 10 giây.<br><br><rules>Tái tạo đòn đánh tăng giới hạn đòn đánh thêm 1.<br>Cho phép bạn tạm thời vượt quá giới hạn Tốc Độ Đánh.</rules>",
+        "tree": 8100,
+        "row": 0
+      }
+    }
+  }
+  

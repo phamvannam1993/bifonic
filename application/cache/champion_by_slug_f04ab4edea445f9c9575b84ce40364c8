@@ -1,0 +1,1 @@
+a:3:{s:4:"time";i:1777855101;s:3:"ttl";i:86400;s:4:"data";O:8:"stdClass":8:{s:2:"id";s:3:"180";s:4:"name";s:5:"Braum";s:9:"image_url";N;s:4:"slug";s:5:"braum";s:10:"created_at";s:19:"2026-04-16 18:00:46";s:10:"updated_at";s:19:"2026-04-16 18:00:46";s:11:"champion_id";s:3:"201";s:8:"icon_url";N;}}

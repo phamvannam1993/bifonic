@@ -1,0 +1,3484 @@
+{
+    "1": {
+      "description": "Sử dụng kỹ năng sẽ cho cộng dồn vô hạn Điểm Hồi Kỹ Năng, hiệu ứng này được đặt lại sau mỗi vòng.",
+      "displayName": "Pháp Thuật Gia Tăng",
+      "enabled": true,
+      "iconLarge": "AcceleratingSorcery_large.png",
+      "iconSmall": "AcceleratingSorcery_small.png",
+      "id": 1,
+      "name": "AcceleratingSorcery",
+      "rarity": 2,
+      "spellDataValues": {
+        "HastePerCast": 12
+      },
+      "tooltip": "Sử dụng kỹ năng sẽ cho cộng dồn vô hạn Điểm Hồi Kỹ Năng, hiệu ứng này được đặt lại sau mỗi vòng."
+    },
+    "2": {
+      "description": "Nhận 300 Điểm Hồi Trang Bị (tương đương với 75% GHC Trang Bị).",
+      "displayName": "Nhà Phát Minh Đỉnh Chóp",
+      "enabled": true,
+      "iconLarge": "ApexInventor_large.png",
+      "iconSmall": "ApexInventor_small.png",
+      "id": 2,
+      "name": "ApexInventor",
+      "rarity": 1,
+      "spellDataValues": {
+        "ItemHaste": 300,
+        "TooltipCDR": 75
+      },
+      "tooltip": "Nhận 300 Điểm Hồi Trang Bị (tương đương với 75% GHC Trang Bị)."
+    },
+    "4": {
+      "description": "Được tăng Sát Thương Kỹ Năng, Hồi Máu, Lá Chắn, và Điểm Hồi Kỹ Năng, bù lại không thể dùng Chiêu Cuối.",
+      "displayName": "Đơn Giản Hóa",
+      "enabled": true,
+      "iconLarge": "BackToBasics_large.png",
+      "iconSmall": "BackToBasics_small.png",
+      "id": 4,
+      "name": "BacktoBasics",
+      "rarity": 2,
+      "spellDataValues": {
+        "DamageAmp": 0.3499999940395355,
+        "Haste": 70,
+        "HealingAmp": 0.3499999940395355,
+        "ShieldingAmp": 0.3499999940395355
+      },
+      "tooltip": "Được tăng Sát Thương Kỹ Năng, Hồi Máu, Lá Chắn, và Điểm Hồi Kỹ Năng, bù lại không thể dùng Chiêu Cuối."
+    },
+    "5": {
+      "description": "Nhận Phép Bổ Trợ Cờ Lệnh Hiệu Triệu.",
+      "displayName": "Cờ Lệnh Hiệu Triệu",
+      "enabled": true,
+      "iconLarge": "BannerOfCommand_large.png",
+      "iconSmall": "BannerOfCommand_small.png",
+      "id": 5,
+      "name": "BannerofCommand",
+      "rarity": 1,
+      "spellDataValues": {
+        "BuffDuration": 10,
+        "EmpowermentValue": 0.15000000596046448
+      },
+      "tooltip": "Nhận Phép Bổ Trợ Cờ Lệnh Hiệu Triệu."
+    },
+    "6": {
+      "description": "Nhận Phép Bổ Trợ Điệu Van Tử Thần. Điệu Van Tử Thần giúp bạn trở nên không thể bị chỉ định khi lướt vào và gây sát thương lên kẻ địch 8 lần.",
+      "displayName": "Điệu Van Tử Thần",
+      "enabled": true,
+      "iconLarge": "BladeWaltz_large.png",
+      "iconSmall": "BladeWaltz_small.png",
+      "id": 6,
+      "name": "BladeWaltz",
+      "rarity": 2,
+      "spellDataValues": {
+        "TotalHits": 8
+      },
+      "tooltip": "Nhận Phép Bổ Trợ Điệu Van Tử Thần. Điệu Van Tử Thần giúp bạn trở nên không thể bị chỉ định khi lướt vào và gây sát thương lên kẻ địch 8 lần."
+    },
+    "7": {
+      "description": "Nhận 20% Sức Mạnh Công Kích.",
+      "displayName": "Vũ Lực",
+      "enabled": true,
+      "iconLarge": "BluntForce_large.png",
+      "iconSmall": "BluntForce_small.png",
+      "id": 7,
+      "name": "BluntForce",
+      "rarity": 0,
+      "spellDataValues": {
+        "ADAmp": 0.20000000298023224
+      },
+      "tooltip": "Nhận 20% Sức Mạnh Công Kích."
+    },
+    "8": {
+      "description": "Bắt đầu mỗi vòng đấu với một Xe Trượt Băng.",
+      "displayName": "Thắt Dây An Toàn",
+      "enabled": false,
+      "iconLarge": "BuckleUp_large.png",
+      "iconSmall": "BuckleUp_small.png",
+      "id": 8,
+      "name": "BuckleUp",
+      "rarity": 0,
+      "spellDataValues": {},
+      "tooltip": "Bắt đầu mỗi vòng đấu với một Xe Trượt Băng."
+    },
+    "9": {
+      "description": "Bạn nhận được Bùa Tro Tàn và Bùa Thấu Thị.",
+      "displayName": "Bùa Lợi Thiện Lành",
+      "enabled": true,
+      "iconLarge": "BuffBuddies_large.png",
+      "iconSmall": "BuffBuddies_small.png",
+      "id": 9,
+      "name": "BuffBuddies",
+      "rarity": 0,
+      "spellDataValues": {},
+      "tooltip": "Bạn nhận được Bùa Tro Tàn và Bùa Thấu Thị."
+    },
+    "10": {
+      "description": "Bạn bước vào giao tranh bằng cách bắn ra từ một khẩu pháo.",
+      "displayName": "Bắn Người",
+      "enabled": true,
+      "iconLarge": "CannonFodder_large.png",
+      "iconSmall": "CannonFodder_small.png",
+      "id": 10,
+      "name": "CannonFodder",
+      "rarity": 0,
+      "spellDataValues": {},
+      "tooltip": "Bạn bước vào giao tranh bằng cách bắn ra từ một khẩu pháo."
+    },
+    "11": {
+      "description": "Sử dụng Chiêu Cuối sẽ khiến bạn trở nên Bất Tử trong một khoảng thời gian ngắn.",
+      "displayName": "Sao Mà Chạm Được",
+      "enabled": true,
+      "iconLarge": "CantTouchThis_large.png",
+      "iconSmall": "CantTouchThis_small.png",
+      "id": 11,
+      "name": "CantTouchThis",
+      "rarity": 2,
+      "spellDataValues": {
+        "Cooldown": 8,
+        "InvulnDuration": 2
+      },
+      "tooltip": "Sử dụng Chiêu Cuối sẽ khiến bạn trở nên Bất Tử trong một khoảng thời gian ngắn."
+    },
+    "12": {
+      "description": "Nhận Phép Bổ Trợ Hoán Đổi. Hoán Đổi: Tráo đổi vị trí với đồng đội, nhận Tốc Độ Di Chuyển và Lá Chắn.",
+      "displayName": "Hoán Đổi",
+      "enabled": true,
+      "iconLarge": "Castle_large.png",
+      "iconSmall": "Castle_small.png",
+      "id": 12,
+      "name": "Castle",
+      "rarity": 0,
+      "spellDataValues": {
+        "HealthScalar": 0.05000000074505806,
+        "MSBuffAmount": 0.6000000238418579,
+        "MSBuffDuration": 4
+      },
+      "tooltip": "Nhận Phép Bổ Trợ Hoán Đổi. Hoán Đổi: Tráo đổi vị trí với đồng đội, nhận Tốc Độ Di Chuyển và Lá Chắn."
+    },
+    "13": {
+      "description": "Nhận thêm 1250 Máu, nhưng bạn bị giảm 10% sát thương gây ra.",
+      "displayName": "Cơ Thể Thượng Nhân",
+      "enabled": true,
+      "iconLarge": "CelestialBody_large.png",
+      "iconSmall": "CelestialBody_small.png",
+      "id": 13,
+      "name": "CelestialBody",
+      "rarity": 1,
+      "spellDataValues": {
+        "DamageReduction": 0.10000000149011612,
+        "Health": 1250
+      },
+      "tooltip": "Nhận thêm 1250 Máu, nhưng bạn bị giảm 10% sát thương gây ra."
+    },
+    "14": {
+      "description": "Bạn sẽ bám vào đồng đội và không thể tự di chuyển. Tốc Độ Di Chuyển cộng thêm của bạn cũng sẽ được chuyển cho đồng đội và bạn nhận thêm Điểm Hồi Kỹ Năng và Tốc Độ Đánh.",
+      "displayName": "Quá Giang",
+      "enabled": true,
+      "iconLarge": "Chauffeur_large.png",
+      "iconSmall": "Chauffeur_small.png",
+      "id": 14,
+      "name": "Chauffeur",
+      "rarity": 2,
+      "spellDataValues": {
+        "AttackSpeed": 0.6499999761581421,
+        "Haste": 175
+      },
+      "tooltip": "Bạn sẽ bám vào đồng đội và không thể tự di chuyển. Tốc Độ Di Chuyển cộng thêm của bạn cũng sẽ được chuyển cho đồng đội và bạn nhận thêm Điểm Hồi Kỹ Năng và Tốc Độ Đánh."
+    },
+    "15": {
+      "description": "Một phần lượng Hồi Máu và Hồi Phục từ bạn sẽ gây sát thương phép lên tướng địch gần nhất.",
+      "displayName": "Vòng Tròn Tử Thần",
+      "enabled": true,
+      "iconLarge": "CircleOfDeath_large.png",
+      "iconSmall": "CircleOfDeath_small.png",
+      "id": 15,
+      "name": "CircleofDeath",
+      "rarity": 2,
+      "spellDataValues": {
+        "DamageRange": 1000,
+        "HealToDamageConversion": 0.699999988079071
+      },
+      "tooltip": "Một phần lượng Hồi Máu và Hồi Phục từ bạn sẽ gây sát thương phép lên tướng địch gần nhất."
+    },
+    "16": {
+      "description": "Nhận Ngọc Siêu Cấp Sốc Điện và Tăng Tốc Pha.",
+      "displayName": "Bậc Thầy Combo",
+      "enabled": true,
+      "iconLarge": "ComboMaster_large.png",
+      "iconSmall": "ComboMaster_small.png",
+      "id": 16,
+      "name": "ComboMaster",
+      "rarity": 1,
+      "spellDataValues": {
+        "HasteBase": 0.30000001192092896,
+        "HasteBaseMelee": 0.4000000059604645,
+        "HasteDuration": 3,
+        "HasteMax": 0.800000011920929,
+        "HasteMaxMelee": 0.800000011920929,
+        "MaxBonusSeconds": 4,
+        "NumberToProc": 3,
+        "SlowResist": 0.75,
+        "WindowDuration": 4
+      },
+      "tooltip": "Nhận Ngọc Siêu Cấp Sốc Điện và Tăng Tốc Pha."
+    },
+    "17": {
+      "description": "Đánh dấu 1 đối thủ để gây thêm sát thương và nhận thêm vàng.",
+      "displayName": "Sát Thủ Đánh Thuê",
+      "enabled": true,
+      "iconLarge": "ContractKiller_large.png",
+      "iconSmall": "ContractKiller_small.png",
+      "id": 17,
+      "name": "ContractKiller",
+      "rarity": 0,
+      "spellDataValues": {
+        "DamageAmp": 0.15000000596046448,
+        "Gold": 150
+      },
+      "tooltip": "Đánh dấu 1 đối thủ để gây thêm sát thương và nhận thêm vàng."
+    },
+    "18": {
+      "description": "Nhận ? Lá Chắn sau khi Làm Bất Động hoặc Sa Lầy một tướng địch.",
+      "displayName": "Khổng Nhân Can Đảm",
+      "enabled": true,
+      "iconLarge": "CourageOfTheColossus_large.png",
+      "iconSmall": "CourageOfTheColossus_small.png",
+      "id": 18,
+      "name": "CourageoftheColossus",
+      "rarity": 2,
+      "spellDataValues": {
+        "HealthScalar": 0.05000000074505806,
+        "SpellIDCD": 5
+      },
+      "tooltip": "Nhận ? Lá Chắn sau khi Làm Bất Động hoặc Sa Lầy một tướng địch."
+    },
+    "19": {
+      "description": "Kỹ Năng lướt, nhảy hoặc dịch chuyển của bạn sẽ nhận thêm 300 Điểm Hồi Kỹ Năng.",
+      "displayName": "Thân Thủ Lả Lướt",
+      "enabled": true,
+      "iconLarge": "Dashing_large.png",
+      "iconSmall": "Dashing_small.png",
+      "id": 19,
+      "name": "Dashing",
+      "rarity": 2,
+      "spellDataValues": {
+        "Haste": 300
+      },
+      "tooltip": "Kỹ Năng lướt, nhảy hoặc dịch chuyển của bạn sẽ nhận thêm 300 Điểm Hồi Kỹ Năng."
+    },
+    "20": {
+      "description": "Khi xuống dưới 50% Máu, hồi lại 30% Máu tối đa trong 3 giây.",
+      "displayName": "Ý Chí Thần Sứ",
+      "enabled": true,
+      "iconLarge": "DawnbringersResolve_large.png",
+      "iconSmall": "DawnbringersResolve_small.png",
+      "id": 20,
+      "name": "DawnbringersResolve",
+      "rarity": 1,
+      "spellDataValues": {
+        "Duration": 3,
+        "HealAmount": 0.30000001192092896,
+        "HealthThreshold": 0.5
+      },
+      "tooltip": "Khi xuống dưới 50% Máu, hồi lại 30% Máu tối đa trong 3 giây."
+    },
+    "21": {
+      "description": "Nhận Phép Bổ Trợ Thủ Hộ.",
+      "displayName": "Thủ Hộ",
+      "enabled": true,
+      "iconLarge": "DefensiveManeuvers_large.png",
+      "iconSmall": "DefensiveManeuvers_small.png",
+      "id": 21,
+      "name": "DefensiveManeuvers",
+      "rarity": 1,
+      "spellDataValues": {
+        "AllyRange": 835,
+        "MoveSpeed": 0.30000001192092896,
+        "ShieldDuration": 2.5
+      },
+      "tooltip": "Nhận Phép Bổ Trợ Thủ Hộ."
+    },
+    "22": {
+      "description": "Nhận thêm 60% Tốc Độ Đánh.",
+      "displayName": "Khéo Léo",
+      "enabled": true,
+      "iconLarge": "Deft_large.png",
+      "iconSmall": "Deft_small.png",
+      "id": 22,
+      "name": "Deft",
+      "rarity": 0,
+      "spellDataValues": {
+        "AttackSpeed": 0.6000000238418579
+      },
+      "tooltip": "Nhận thêm 60% Tốc Độ Đánh."
+    },
+    "23": {
+      "description": "Nhận Ngọc Siêu Cấp Bước Chân Thần Tốc và Quyền Năng Bất Diệt.",
+      "displayName": "Vũ Điệu Ma Quỷ",
+      "enabled": true,
+      "iconLarge": "DemonsDance_large.png",
+      "iconSmall": "DemonsDance_small.png",
+      "id": 23,
+      "name": "DemonsDance",
+      "rarity": 1,
+      "spellDataValues": {
+        "FFHealAPRatio": 0.20000000298023224,
+        "FFHealBase": 20,
+        "FFHealBonusADRatio": 0.30000001192092896,
+        "FFHealMax": 150,
+        "FFMSBuff": 0.20000000298023224,
+        "FFMSBuffMelee": 0.20000000298023224,
+        "FFMSDuration": 1,
+        "GRMaxHealthPerProc": 7,
+        "GRMeleeFlatHeal": 3,
+        "GRPercentHealthDamage": 3.5,
+        "GRPercentHealthHeal": 0.05000000074505806,
+        "GRRangedHealthPerProc": 4,
+        "GRRangedPenaltyMod": 0.4000000059604645,
+        "GRTriggerTime": 4,
+        "GRWindow": 5
+      },
+      "tooltip": "Nhận Ngọc Siêu Cấp Bước Chân Thần Tốc và Quyền Năng Bất Diệt."
+    },
+    "24": {
+      "description": "Nhận Phép Bổ Trợ Chưa Phải Hồi Kết.",
+      "displayName": "Chưa Phải Hồi Kết",
+      "enabled": true,
+      "iconLarge": "DieAnotherDay_large.png",
+      "iconSmall": "DieAnotherDay_small.png",
+      "id": 24,
+      "name": "DieAnotherDay",
+      "rarity": 1,
+      "spellDataValues": {
+        "HealFlatTooltip": 250
+      },
+      "tooltip": "Nhận Phép Bổ Trợ Chưa Phải Hồi Kết."
+    },
+    "25": {
+      "description": "Cái chết đầu tiên của đội bạn mỗi vòng sẽ phát nổ, gây lượng lớn sát thương chuẩn.",
+      "displayName": "Cảm Tử Quân",
+      "enabled": true,
+      "iconLarge": "DiveBomber_large.png",
+      "iconSmall": "DiveBomber_small.png",
+      "id": 25,
+      "name": "DiveBomber",
+      "rarity": 0,
+      "spellDataValues": {
+        "ExplosionRadius": 500,
+        "PercentMaxHPDamage": 0.20000000298023224
+      },
+      "tooltip": "Cái chết đầu tiên của đội bạn mỗi vòng sẽ phát nổ, gây lượng lớn sát thương chuẩn."
+    },
+    "26": {
+      "description": "Gây thêm sát thương lên kẻ địch dựa trên việc bạn nhanh hơn chúng bao nhiêu.",
+      "displayName": "Đừng Chớp Mắt",
+      "enabled": true,
+      "iconLarge": "DontBlink_large.png",
+      "iconSmall": "DontBlink_small.png",
+      "id": 26,
+      "name": "DontBlink",
+      "rarity": 0,
+      "spellDataValues": {
+        "BonusDamagePerMSDifference": 0.0010000000474974513
+      },
+      "tooltip": "Gây thêm sát thương lên kẻ địch dựa trên việc bạn nhanh hơn chúng bao nhiêu."
+    },
+    "27": {
+      "description": "Kỹ năng lướt, nhảy hoặc dịch chuyển của bạn sẽ để lại một vệt phía sau, vệt này sẽ phát nổ sau 1 giây.",
+      "displayName": "Chấn Động",
+      "enabled": true,
+      "iconLarge": "Earthwake_large.png",
+      "iconSmall": "Earthwake_small.png",
+      "id": 27,
+      "name": "Earthwake",
+      "rarity": 2,
+      "spellDataValues": {
+        "APRatio": 0.4000000059604645,
+        "BonusADRatio": 1.25,
+        "ExplosionDelayTime": 0.75,
+        "ExplosionRadius": 300,
+        "PerwaveDamageCD": 0.5
+      },
+      "tooltip": "Kỹ năng lướt, nhảy hoặc dịch chuyển của bạn sẽ để lại một vệt phía sau, vệt này sẽ phát nổ sau 1 giây."
+    },
+    "28": {
+      "description": "Gây sát thương lên kẻ địch sẽ giảm Giáp và Kháng Phép.",
+      "displayName": "Xói Mòn",
+      "enabled": true,
+      "iconLarge": "Erosion_large.png",
+      "iconSmall": "Erosion_small.png",
+      "id": 28,
+      "name": "Erosion",
+      "rarity": 0,
+      "spellDataValues": {
+        "MaxStacks": 20,
+        "Shred": 0.014999999664723873,
+        "ShredDuration": 4
+      },
+      "tooltip": "Gây sát thương lên kẻ địch sẽ giảm Giáp và Kháng Phép."
+    },
+    "29": {
+      "description": "Kỹ năng của bạn sẽ gây các hiệu ứng OnHit Khi Đánh Trúng.",
+      "displayName": "Vũ Khí Siêu Nhiên",
+      "enabled": true,
+      "iconLarge": "EtherealWeapon_large.png",
+      "iconSmall": "EtherealWeapon_small.png",
+      "id": 29,
+      "name": "EtherealWeapon",
+      "rarity": 1,
+      "spellDataValues": {
+        "Cooldown": 1.5
+      },
+      "tooltip": "Kỹ năng của bạn sẽ gây các hiệu ứng OnHit Khi Đánh Trúng."
+    },
+    "30": {
+      "description": "Nhận Điểm Hồi Kỹ Năng tương đương 30% Sức Mạnh Phép Thuật.",
+      "displayName": "Eureka",
+      "enabled": true,
+      "iconLarge": "Eureka_large.png",
+      "iconSmall": "Eureka_small.png",
+      "id": 30,
+      "name": "Eureka",
+      "rarity": 2,
+      "spellDataValues": {
+        "APToHasteConversion": 0.30000001192092896
+      },
+      "tooltip": "Nhận Điểm Hồi Kỹ Năng tương đương 30% Sức Mạnh Phép Thuật."
+    },
+    "31": {
+      "description": "Nhận Phép Bổ Trợ Khai Sáng. Khai Sáng cho phép bạn vận sức để hồi Máu và Năng Lượng.",
+      "displayName": "Khai Sáng",
+      "enabled": false,
+      "iconLarge": "Evocation_large.png",
+      "iconSmall": "Evocation_small.png",
+      "id": 31,
+      "name": "Evocation",
+      "rarity": 0,
+      "spellDataValues": {
+        "Duration": 4,
+        "MSBuffAmount": 0.5,
+        "MSBuffDuration": 2,
+        "TotalHealAmount": 0.6000000238418579
+      },
+      "tooltip": "Nhận Phép Bổ Trợ Khai Sáng. Khai Sáng cho phép bạn vận sức để hồi Máu và Năng Lượng."
+    },
+    "32": {
+      "description": "Gây thêm 15% sát thương lên kẻ địch thấp máu. Đặt lại hồi chiêu.",
+      "displayName": "Đao Phủ",
+      "enabled": true,
+      "iconLarge": "Executioner_large.png",
+      "iconSmall": "Executioner_small.png",
+      "id": 32,
+      "name": "Executioner",
+      "rarity": 0,
+      "spellDataValues": {
+        "BonusDamage": 0.15000000596046448,
+        "HealthThreshold": 0.5
+      },
+      "tooltip": "Gây thêm 15% sát thương lên kẻ địch thấp máu. Đặt lại hồi chiêu."
+    },
+    "33": {
+      "description": "Mỗi 12 giây, Tự Động phóng ra kỹ năng kéo của Blitzcrank.",
+      "displayName": "Cánh Tay Siêu Dài",
+      "enabled": true,
+      "iconLarge": "ExtendoArm_large.png",
+      "iconSmall": "ExtendoArm_small.png",
+      "id": 33,
+      "name": "ExtendoArm",
+      "rarity": 1,
+      "spellDataValues": {
+        "Cooldown": 12
+      },
+      "tooltip": "Mỗi 12 giây, Tự Động phóng ra kỹ năng kéo của Blitzcrank."
+    },
+    "34": {
+      "description": "Khởi đầu giao tranh với Khiên Đen trong 12 giây.",
+      "displayName": "Bảo Hộ Sa Ngã",
+      "enabled": true,
+      "iconLarge": "FallenAegis_large.png",
+      "iconSmall": "FallenAegis_small.png",
+      "id": 34,
+      "name": "FallenAegis",
+      "rarity": 0,
+      "spellDataValues": {
+        "ShieldDuration": 12
+      },
+      "tooltip": "Khởi đầu giao tranh với Khiên Đen trong 12 giây."
+    },
+    "35": {
+      "description": "Nhận Phép Bổ Trợ Đốt Tí Lửa. Đốt Tí Lửa sẽ Thiêu Đốt và làm Kiệt Sức mọi kẻ địch xung quanh.",
+      "displayName": "Đốt Tí Lửa",
+      "enabled": true,
+      "iconLarge": "FeelTheBurn_large.png",
+      "iconSmall": "FeelTheBurn_small.png",
+      "id": 35,
+      "name": "FeeltheBurn",
+      "rarity": 2,
+      "spellDataValues": {
+        "DamageReductionTOOLTIPONLY": 0.3499999940395355,
+        "DotDuration": 5,
+        "ExhaustDuration": 3,
+        "GrievousAmount": 0.4000000059604645,
+        "InverseDuration": 0.20000000298023224,
+        "Range": 1000,
+        "SightRadius": 100,
+        "SlowAmount": 0.5
+      },
+      "tooltip": "Nhận Phép Bổ Trợ Đốt Tí Lửa. Đốt Tí Lửa sẽ Thiêu Đốt và làm Kiệt Sức mọi kẻ địch xung quanh."
+    },
+    "36": {
+      "description": "Đòn Đánh đặt cộng dồn Thiêu Đốt OnHit Khi Đánh Trúng.",
+      "displayName": "Hỏa Tinh",
+      "enabled": true,
+      "iconLarge": "Firebrand_large.png",
+      "iconSmall": "Firebrand_small.png",
+      "id": 36,
+      "name": "Firebrand",
+      "rarity": 1,
+      "spellDataValues": {
+        "BleedDuration": 5,
+        "PercentMaxHPDamagePer5Seconds": 0.019999999552965164
+      },
+      "tooltip": "Đòn Đánh đặt cộng dồn Thiêu Đốt OnHit Khi Đánh Trúng."
+    },
+    "37": {
+      "description": "Tăng 20% Sức Mạnh Lá Chắn và Hồi Máu.",
+      "displayName": "Túi Cứu Thương",
+      "enabled": true,
+      "iconLarge": "FirstAidKit_large.png",
+      "iconSmall": "FirstAidKit_small.png",
+      "id": 37,
+      "name": "FirstAidKit",
+      "rarity": 0,
+      "spellDataValues": {
+        "HealShieldAmp": 0.20000000298023224
+      },
+      "tooltip": "Tăng 20% Sức Mạnh Lá Chắn và Hồi Máu."
+    },
+    "38": {
+      "description": "Nhận Ngọc Siêu Cấp Đòn Phủ Đầu và Thu Thập Hắc Ám.",
+      "displayName": "Từ Đầu Chí Cuối",
+      "enabled": true,
+      "iconLarge": "FromBeginningToEnd_large.png",
+      "iconSmall": "FromBeginningToEnd_small.png",
+      "id": 38,
+      "name": "FromBeginningToEnd",
+      "rarity": 1,
+      "spellDataValues": {
+        "ADRatio": 0.3499999940395355,
+        "APRatio": 0.25,
+        "BaseDamageHigh": 100,
+        "BaseDamageLow": 50,
+        "CooldownResetValue": 1.5,
+        "DHCooldown": 45,
+        "DamageAmp": 0.15000000596046448,
+        "DamagePerSoulEssence": 20,
+        "Duration": 3,
+        "GoldPercentBonus": 1.2000000476837158,
+        "GoldPercentBonusRanged": 0.8999999761581421,
+        "GoldProcBonus": 6,
+        "GraceWindow": 0.25,
+        "HarvestThreshold": 0.5,
+        "MissileNoiseNumberLimiter": 3,
+        "MissileNoiseRangeLimiter": 1500,
+        "ModesCooldownReduction": 1,
+        "OOCTimer": 10,
+        "StartingSoulsPerAugment": 8
+      },
+      "tooltip": "Nhận Ngọc Siêu Cấp Đòn Phủ Đầu và Thu Thập Hắc Ám."
+    },
+    "39": {
+      "description": "Tự Động Trói Chân kẻ địch xung quanh mỗi 6.5 giây.",
+      "displayName": "Ma Băng",
+      "enabled": true,
+      "iconLarge": "FrostWraith_large.png",
+      "iconSmall": "FrostWraith_small.png",
+      "id": 39,
+      "name": "FrostWraith",
+      "rarity": 0,
+      "spellDataValues": {
+        "Cooldown": 6.5,
+        "Radius": 450,
+        "RootDuration": 1.25
+      },
+      "tooltip": "Tự Động Trói Chân kẻ địch xung quanh mỗi 6.5 giây."
+    },
+    "40": {
+      "description": "Nhận Phép Bổ Trợ Băng Kết. Băng Kết triệu hồi một bức tường băng tại một vị trí.",
+      "displayName": "Băng Kết",
+      "enabled": true,
+      "iconLarge": "FrozenFoundations_large.png",
+      "iconSmall": "FrozenFoundations_small.png",
+      "id": 40,
+      "name": "FrozenFoundations",
+      "rarity": 0,
+      "spellDataValues": {
+        "ChampPushDistance": 120,
+        "NonChampPushDistance": 250,
+        "WallDuration": 5,
+        "WallWidth": 400
+      },
+      "tooltip": "Nhận Phép Bổ Trợ Băng Kết. Băng Kết triệu hồi một bức tường băng tại một vị trí."
+    },
+    "41": {
+      "description": "Hóa lớn, nhận 35% Máu và 15% Sức Mạnh Thích Ứng.",
+      "displayName": "Khổng Lồ Hóa",
+      "enabled": true,
+      "iconLarge": "Goliath_large.png",
+      "iconSmall": "Goliath_small.png",
+      "id": 41,
+      "name": "Goliath",
+      "rarity": 2,
+      "spellDataValues": {
+        "ADAmp": 0.15000000596046448,
+        "APAmp": 0.15000000596046448,
+        "HealthAmp": 0.3499999940395355,
+        "SizeAmp": 0.5
+      },
+      "tooltip": "Hóa lớn, nhận 35% Máu và 15% Sức Mạnh Thích Ứng."
+    },
+    "42": {
+      "description": "Làm Bất Động hoặc Sa Lầy tướng địch sẽ hồi máu cho bạn.",
+      "displayName": "Khoái Lạc Tội Lỗi",
+      "enabled": true,
+      "iconLarge": "GuiltyPleasure_large.png",
+      "iconSmall": "GuiltyPleasure_small.png",
+      "id": 42,
+      "name": "GuiltyPleasure",
+      "rarity": 0,
+      "spellDataValues": {
+        "HealPercentage": 0.014999999664723873,
+        "SpellIDCD": 5
+      },
+      "tooltip": "Làm Bất Động hoặc Sa Lầy tướng địch sẽ hồi máu cho bạn."
+    },
+    "43": {
+      "description": "Nhận Phép Bổ Trợ Biến Ảo. Biến Ảo dịch chuyển bạn về vị trí bắt đầu của kỹ năng di chuyển cuối cùng.",
+      "displayName": "Biến Ảo",
+      "enabled": true,
+      "iconLarge": "NowYouSeeMe_large.png",
+      "iconSmall": "NowYouSeeMe_small.png",
+      "id": 43,
+      "name": "NowYouSeeMe",
+      "rarity": 0,
+      "spellDataValues": {
+        "MSBuffAmount": 0.5,
+        "MSBuffDuration": 2
+      },
+      "tooltip": "Nhận Phép Bổ Trợ Biến Ảo. Biến Ảo dịch chuyển bạn về vị trí bắt đầu của kỹ năng di chuyển cuối cùng."
+    },
+    "44": {
+      "description": "Các hiệu ứng Làm Chậm giảm thêm 100 Tốc Độ Di Chuyển.",
+      "displayName": "Băng Lạnh",
+      "enabled": true,
+      "iconLarge": "IceCold_large.png",
+      "iconSmall": "IceCold_small.png",
+      "id": 44,
+      "name": "IceCold",
+      "rarity": 0,
+      "spellDataValues": {
+        "ExtraSlowAmount": 100
+      },
+      "tooltip": "Các hiệu ứng Làm Chậm giảm thêm 100 Tốc Độ Di Chuyển."
+    },
+    "45": {
+      "description": "Kỹ Năng của bạn gây cộng dồn Thiêu Đốt vô hạn, gây sát thương phép theo thời gian.",
+      "displayName": "Hỏa Ngục Dẫn Truyền",
+      "enabled": true,
+      "iconLarge": "InfernalConduit_large.png",
+      "iconSmall": "InfernalConduit_small.png",
+      "id": 45,
+      "name": "InfernalConduit",
+      "rarity": 2,
+      "spellDataValues": {
+        "BleedDuration": 5,
+        "FlatCooldownRefundPerTick": 0.07999999821186066,
+        "ProcCooldown": 1
+      },
+      "tooltip": "Kỹ Năng của bạn gây cộng dồn Thiêu Đốt vô hạn, gây sát thương phép theo thời gian."
+    },
+    "46": {
+      "description": "Gây thêm sát thương khi đánh trúng kẻ địch bằng Kỹ Năng/Đòn Đánh.",
+      "displayName": "Linh Hồn Hỏa Ngục",
+      "enabled": true,
+      "iconLarge": "InfernalSoul_large.png",
+      "iconSmall": "InfernalSoul_small.png",
+      "id": 46,
+      "name": "InfernalSoul",
+      "rarity": 0,
+      "spellDataValues": {},
+      "tooltip": "Gây thêm sát thương khi đánh trúng kẻ địch bằng Kỹ Năng/Đòn Đánh."
+    },
+    "47": {
+      "description": "Nhận 50% Tỉ Lệ Chí Mạng.",
+      "displayName": "Chí Mạng Đấy",
+      "enabled": true,
+      "iconLarge": "ItsCritical_large.png",
+      "iconSmall": "ItsCritical_small.png",
+      "id": 47,
+      "name": "ItsCritical",
+      "rarity": 1,
+      "spellDataValues": {
+        "CritChance": 0.5
+      },
+      "tooltip": "Nhận 50% Tỉ Lệ Chí Mạng."
+    },
+    "48": {
+      "description": "Kỹ năng của bạn có thể chí mạng. Nhận 25% Tỉ Lệ Chí Mạng.",
+      "displayName": "Găng Bảo Thạch",
+      "enabled": true,
+      "iconLarge": "JeweledGauntlet_large.png",
+      "iconSmall": "JeweledGauntlet_small.png",
+      "id": 48,
+      "name": "JeweledGauntlet",
+      "rarity": 2,
+      "spellDataValues": {
+        "CritChance": 0.25,
+        "CritConverRatio": 0.00044999999227002263,
+        "CritDamage": 1.649999976158142
+      },
+      "tooltip": "Kỹ năng của bạn có thể chí mạng. Nhận 25% Tỉ Lệ Chí Mạng."
+    },
+    "49": {
+      "description": "Mỗi vòng, bạn và đồng đội nhận thêm một Nước Ép miễn phí.",
+      "displayName": "Hộp Nước Ép",
+      "enabled": true,
+      "iconLarge": "JuiceBox_large.png",
+      "iconSmall": "JuiceBox_small.png",
+      "id": 49,
+      "name": "JuiceBox",
+      "rarity": 0,
+      "spellDataValues": {},
+      "tooltip": "Mỗi vòng, bạn và đồng đội nhận thêm một Nước Ép miễn phí."
+    },
+    "50": {
+      "description": "Nhận Ngọc Siêu Cấp Triệu Hồi Aery và Thiên Thạch Bí Ẩn.",
+      "displayName": "Thầy Pháp Ngọc Bội",
+      "enabled": true,
+      "iconLarge": "KeystoneConjurer_large.png",
+      "iconSmall": "KeystoneConjurer_small.png",
+      "id": 50,
+      "name": "KeystoneConjurer",
+      "rarity": 1,
+      "spellDataValues": {
+        "ADRatio": 0.3499999940395355,
+        "APRatio": 0.20000000298023224,
+        "AoEPercentRefund": 0.10000000149011612,
+        "DamageADRatio": 0.15000000596046448,
+        "DamageAPRatio": 0.10000000149011612,
+        "DamageBase": 10,
+        "DamageMax": 40,
+        "DotPercentRefund": 0.05000000074505806,
+        "PercentRefund": 0.20000000298023224,
+        "RechargeTime": 20,
+        "RechargeTimeMin": 8,
+        "ShieldBase": 30,
+        "ShieldMax": 75,
+        "ShieldRatio": 0.22499999403953552,
+        "ShieldRatioAD": 0.3499999940395355
+      },
+      "tooltip": "Nhận Ngọc Siêu Cấp Triệu Hồi Aery và Thiên Thạch Bí Ẩn."
+    },
+    "51": {
+      "description": "Mỗi Đòn Đánh thứ tư sẽ gây thêm sát thương phép OnHit.",
+      "displayName": "Nếm Mùi Đau Thương!",
+      "enabled": true,
+      "iconLarge": "LightEmUp_large.png",
+      "iconSmall": "LightEmUp_small.png",
+      "id": 51,
+      "name": "LightemUp",
+      "rarity": 0,
+      "spellDataValues": {},
+      "tooltip": "Mỗi Đòn Đánh thứ tư sẽ gây thêm sát thương phép OnHit."
+    },
+    "52": {
+      "description": "Nhận 20% tổng Tốc Độ Đánh. Gây thêm sát thương phép OnHit.",
+      "displayName": "Đòn Đánh Sấm Sét",
+      "enabled": true,
+      "iconLarge": "LightningStrikes_large.png",
+      "iconSmall": "LightningStrikes_small.png",
+      "id": 52,
+      "name": "LightningStrikes",
+      "rarity": 1,
+      "spellDataValues": {
+        "Breakpoint1": 3,
+        "OnHitDamage": 40,
+        "SlowResistValue": 1,
+        "TotalASValue": 0.20000000298023224
+      },
+      "tooltip": "Nhận 20% tổng Tốc Độ Đánh. Gây thêm sát thương phép OnHit."
+    },
+    "53": {
+      "description": "Khi bắt đầu vòng đấu, bạn hóa lớn (Sức Mạnh Thích Ứng và Máu) hoặc hóa nhỏ (Điểm Hồi Kỹ Năng và Tốc Độ Di Chuyển).",
+      "displayName": "Bác Học Điên",
+      "enabled": true,
+      "iconLarge": "MadScientist_large.png",
+      "iconSmall": "MadScientist_small.png",
+      "id": 53,
+      "name": "MadScientist",
+      "rarity": 2,
+      "spellDataValues": {
+        "ADAmp": 0.30000001192092896,
+        "APAmp": 0.30000001192092896,
+        "Haste": 70,
+        "HealthAmp": 0.20000000298023224,
+        "MovespeedAmp": 0.4000000059604645,
+        "SizeAmp": 0.4000000059604645
+      },
+      "tooltip": "Khi bắt đầu vòng đấu, bạn hóa lớn (Sức Mạnh Thích Ứng và Máu) hoặc hóa nhỏ (Điểm Hồi Kỹ Năng và Tốc Độ Di Chuyển)."
+    },
+    "54": {
+      "description": "Đòn Đánh của bạn cho Sức Mạnh Phép Thuật OnHit và Kỹ Năng cho Sức Mạnh Công Kích, cộng dồn vô hạn.",
+      "displayName": "Chúa Tể Tay Đôi",
+      "enabled": true,
+      "iconLarge": "MasterOfDuality_large.png",
+      "iconSmall": "MasterOfDuality_small.png",
+      "id": 54,
+      "name": "MasterofDuality",
+      "rarity": 2,
+      "spellDataValues": {},
+      "tooltip": "Đòn Đánh của bạn cho Sức Mạnh Phép Thuật OnHit và Kỹ Năng cho Sức Mạnh Công Kích, cộng dồn vô hạn."
+    },
+    "55": {
+      "description": "Tự Động Thi Triển quăng một lồng đèn cho đồng minh mỗi 12 giây.",
+      "displayName": "Chuyến Tàu Nửa Đêm",
+      "enabled": false,
+      "iconLarge": "MidnightExpress_large.png",
+      "iconSmall": "MidnightExpress_small.png",
+      "id": 55,
+      "name": "MidnightExpress",
+      "rarity": 0,
+      "spellDataValues": {},
+      "tooltip": "Tự Động Thi Triển quăng một lồng đèn cho đồng minh mỗi 12 giây."
+    },
+    "56": {
+      "description": "Tăng Máu tối đa bằng một nửa Năng Lượng của bạn.",
+      "displayName": "Ý Thức Thắng Vật Chất",
+      "enabled": true,
+      "iconLarge": "MindToMatter_large.png",
+      "iconSmall": "MindToMatter_small.png",
+      "id": 56,
+      "name": "MindtoMatter",
+      "rarity": 0,
+      "spellDataValues": {
+        "ConvertCap": 99999,
+        "Modifier": 0.5
+      },
+      "tooltip": "Tăng Máu tối đa bằng một nửa Năng Lượng của bạn."
+    },
+    "57": {
+      "description": "Nhận Lá Chắn sau khi rời khỏi giao tranh trong thoáng chốc.",
+      "displayName": "Linh Hồn Rồng Đất",
+      "enabled": true,
+      "iconLarge": "MountainSoul_large.png",
+      "iconSmall": "MountainSoul_small.png",
+      "id": 57,
+      "name": "MountainSoul",
+      "rarity": 0,
+      "spellDataValues": {},
+      "tooltip": "Nhận Lá Chắn sau khi rời khỏi giao tranh trong thoáng chốc."
+    },
+    "58": {
+      "description": "OnHit Khi Đánh Trúng giảm hồi chiêu kỹ năng của bạn đi 1.25 giây.",
+      "displayName": "Cú Đấm Thần Bí",
+      "enabled": true,
+      "iconLarge": "MysticPunch_large.png",
+      "iconSmall": "MysticPunch_small.png",
+      "id": 58,
+      "name": "MysticPunch",
+      "rarity": 2,
+      "spellDataValues": {
+        "CooldownRefund": 1.25,
+        "MinCDR": 0.5
+      },
+      "tooltip": "OnHit Khi Đánh Trúng giảm hồi chiêu kỹ năng của bạn đi 1.25 giây."
+    },
+    "59": {
+      "description": "Bạn có thể mua bất kỳ số lượng Trang Bị Thần Thoại nào.",
+      "displayName": "Thần Thoại",
+      "enabled": false,
+      "iconLarge": "Mythical_large.png",
+      "iconSmall": "Mythical_small.png",
+      "id": 59,
+      "name": "Mythical",
+      "rarity": 1,
+      "spellDataValues": {},
+      "tooltip": "Bạn có thể mua bất kỳ số lượng Trang Bị Thần Thoại nào."
+    },
+    "60": {
+      "description": "Cho lượng hồi phục Máu và Năng Lượng lớn sau khi gây sát thương.",
+      "displayName": "Linh Hồn Rồng Nước",
+      "enabled": true,
+      "iconLarge": "OceanSoul_large.png",
+      "iconSmall": "OceanSoul_small.png",
+      "id": 60,
+      "name": "OceanSoul",
+      "rarity": 0,
+      "spellDataValues": {},
+      "tooltip": "Cho lượng hồi phục Máu và Năng Lượng lớn sau khi gây sát thương."
+    },
+    "61": {
+      "description": "Tự Động Thi Triển ném một chiếc boomerang vào kẻ địch gần đó mỗi 7 giây.",
+      "displayName": "OK Boomerang",
+      "enabled": true,
+      "iconLarge": "OKBoomerang_large.png",
+      "iconSmall": "OKBoomerang_small.png",
+      "id": 61,
+      "name": "OkBoomerang",
+      "rarity": 1,
+      "spellDataValues": {
+        "BaseCooldown": 7
+      },
+      "tooltip": "Tự Động Thi Triển ném một chiếc boomerang vào kẻ địch gần đó mỗi 7 giây."
+    },
+    "62": {
+      "description": "Nhận 3 Linh Hồn Rồng ngẫu nhiên.",
+      "displayName": "Linh Hồn Toàn Năng",
+      "enabled": true,
+      "iconLarge": "OmniSoul_large.png",
+      "iconSmall": "OmniSoul_small.png",
+      "id": 62,
+      "name": "OmniSoul",
+      "rarity": 2,
+      "spellDataValues": {
+        "SoulsToAdd": 3
+      },
+      "tooltip": "Nhận 3 Linh Hồn Rồng ngẫu nhiên."
+    },
+    "63": {
+      "description": "Sau khi sử dụng lướt, nhảy hoặc dịch chuyển, bạn sẽ nhận được Giáp và Kháng Phép.",
+      "displayName": "Gan Góc Vô Pháp",
+      "enabled": true,
+      "iconLarge": "OutlawsGrit_large.png",
+      "iconSmall": "OutlawsGrit_small.png",
+      "id": 63,
+      "name": "OutlawsGrit",
+      "rarity": 1,
+      "spellDataValues": {
+        "MaxStacks": 5,
+        "ResistsPerStack": 12
+      },
+      "tooltip": "Sau khi sử dụng lướt, nhảy hoặc dịch chuyển, bạn sẽ nhận được Giáp và Kháng Phép."
+    },
+    "64": {
+      "description": "Nhận lượng lớn Hồi Phục, Máu càng thấp hồi càng nhiều.",
+      "displayName": "Bền Bỉ",
+      "enabled": true,
+      "iconLarge": "Perseverance_large.png",
+      "iconSmall": "Perseverance_small.png",
+      "id": 64,
+      "name": "Perseverance",
+      "rarity": 1,
+      "spellDataValues": {
+        "AmpedHPThreshold": 0.25,
+        "AmpedRegen": 16,
+        "BaseRegen": 8
+      },
+      "tooltip": "Nhận lượng lớn Hồi Phục, Máu càng thấp hồi càng nhiều."
+    },
+    "65": {
+      "description": "Nhận vĩnh viễn 1 Sức Mạnh Phép Thuật khi đánh trúng kẻ địch bằng Kỹ Năng.",
+      "displayName": "Quỷ Quyệt Vô Thường",
+      "enabled": true,
+      "iconLarge": "PhenomenalEvil_large.png",
+      "iconSmall": "PhenomenalEvil_small.png",
+      "id": 65,
+      "name": "PhenomenalEvil",
+      "rarity": 1,
+      "spellDataValues": {
+        "APPerProc": 1,
+        "ProcCooldown": 1,
+        "SpellIDCD": 5,
+        "StartingAPIfSecondAugment": 40
+      },
+      "tooltip": "Nhận vĩnh viễn 1 Sức Mạnh Phép Thuật khi đánh trúng kẻ địch bằng Kỹ Năng."
+    },
+    "66": {
+      "description": "Định kỳ Thi Triển Tự Động một nhát chém diện rộng quanh bản thân, gây sát thương vật lý.",
+      "displayName": "Điện Toán Lượng Tử",
+      "enabled": true,
+      "iconLarge": "QuantumComputing_large.png",
+      "iconSmall": "QuantumComputing_small.png",
+      "id": 66,
+      "name": "QuantumComputing",
+      "rarity": 2,
+      "spellDataValues": {
+        "ADRequiredFor1PercentDamage": 35,
+        "ADRequiredTooltipOnly": 0.0002500000118743628,
+        "APRequiredFor1PercentDamage": 60,
+        "APRequiredTooltipOnly": 0.00015999999595806003,
+        "AutoCastCooldown": 10,
+        "BADRatio": 0.6000000238418579,
+        "BaseDamage": 40,
+        "BlastLength": 650,
+        "BonusHPRequiredFor1PercentDamag": 600,
+        "BonusHPRequiredTooltipOnly": 9.999999747378752e-06,
+        "ChargeDuration": 0.75,
+        "ConeAngle": 45,
+        "MonsterDamageReduction": 50,
+        "MonsterHealingCap": 0.10000000149011612,
+        "OuterConeHealingRatio": 80,
+        "OuterConeMaxHPDamage": 0.10000000149011612,
+        "SlowDuration": 2,
+        "SlowPercentage": 80
+      },
+      "tooltip": "Định kỳ Thi Triển Tự Động một nhát chém diện rộng quanh bản thân, gây sát thương vật lý."
+    },
+    "67": {
+      "description": "Sử dụng một Kỹ Năng sẽ hồi lại ? Máu.",
+      "displayName": "Đả Kích",
+      "enabled": true,
+      "iconLarge": "RabbleRousing_large.png",
+      "iconSmall": "RabbleRousing_small.png",
+      "id": 67,
+      "name": "RabbleRousing",
+      "rarity": 1,
+      "spellDataValues": {
+        "MaxHealthPercentageHeal": 0.009999999776482582
+      },
+      "tooltip": "Sử dụng một Kỹ Năng sẽ hồi lại ? Máu."
+    },
+    "68": {
+      "description": "Nhận 60 Điểm Hồi Kỹ Năng.",
+      "displayName": "Đệ Quy",
+      "enabled": true,
+      "iconLarge": "Recursion_large.png",
+      "iconSmall": "Recursion_small.png",
+      "id": 68,
+      "name": "Recursion",
+      "rarity": 1,
+      "spellDataValues": {
+        "AbilityHaste": 60
+      },
+      "tooltip": "Nhận 60 Điểm Hồi Kỹ Năng."
+    },
+    "69": {
+      "description": "Khi xuống dưới 60% hoặc 30% Máu, kẻ địch xung quanh bị Đẩy Lùi.",
+      "displayName": "Đẩy Lùi",
+      "enabled": true,
+      "iconLarge": "Repulsor_large.png",
+      "iconSmall": "Repulsor_small.png",
+      "id": 69,
+      "name": "Repulsor",
+      "rarity": 0,
+      "spellDataValues": {
+        "HealthThreshold1": 0.6000000238418579,
+        "HealthThreshold2": 0.30000001192092896,
+        "KnockbackDistance": 750,
+        "KnockbackRange": 500
+      },
+      "tooltip": "Khi xuống dưới 60% hoặc 30% Máu, kẻ địch xung quanh bị Đẩy Lùi."
+    },
+    "70": {
+      "description": "Liên tục hồi máu khi di chuyển.",
+      "displayName": "Hồi Phục Không Ngừng",
+      "enabled": true,
+      "iconLarge": "RestlessRestoration_large.png",
+      "iconSmall": "RestlessRestoration_small.png",
+      "id": 70,
+      "name": "RestlessRestoration",
+      "rarity": 1,
+      "spellDataValues": {
+        "HealthRatioPer1000Units": 0.019999999552965164
+      },
+      "tooltip": "Liên tục hồi máu khi di chuyển."
+    },
+    "71": {
+      "description": "Nhận 200 Tầm Đánh, giảm xuống 100 nếu là Tướng Đánh Xa.",
+      "displayName": "Vũ Khí Tầm Xa",
+      "enabled": true,
+      "iconLarge": "ScopierWeapons_large.png",
+      "iconSmall": "ScopierWeapons_small.png",
+      "id": 71,
+      "name": "ScopierWeapons",
+      "rarity": 1,
+      "spellDataValues": {
+        "MeleeRangeIncrease": 200,
+        "RangedRangeIncrease": 100
+      },
+      "tooltip": "Nhận 200 Tầm Đánh, giảm xuống 100 nếu là Tướng Đánh Xa."
+    },
+    "72": {
+      "description": "Kỹ năng của bạn đánh dấu kẻ địch, khiến chúng chịu thêm sát thương phép từ đòn đánh/kỹ năng tiếp theo của đồng minh.",
+      "displayName": "Bình Minh Rực Cháy",
+      "enabled": true,
+      "iconLarge": "SearingDawn_large.png",
+      "iconSmall": "SearingDawn_small.png",
+      "id": 72,
+      "name": "SearingDawn",
+      "rarity": 1,
+      "spellDataValues": {
+        "MaxHPDamage": 0.029999999329447746,
+        "ProcCooldown": 0.75
+      },
+      "tooltip": "Kỹ năng của bạn đánh dấu kẻ địch, khiến chúng chịu thêm sát thương phép từ đòn đánh/kỹ năng tiếp theo của đồng minh."
+    },
+    "73": {
+      "description": "Sau khi sử dụng kỹ năng lướt, nhảy hoặc thoát khỏi Tàng Hình, nhận thêm Tốc Độ Di Chuyển.",
+      "displayName": "Sát Thủ Bóng Đêm",
+      "enabled": true,
+      "iconLarge": "ShadowRunner_large.png",
+      "iconSmall": "ShadowRunner_small.png",
+      "id": 73,
+      "name": "ShadowRunner",
+      "rarity": 0,
+      "spellDataValues": {
+        "BuffDuration": 2,
+        "MSAmount": 300
+      },
+      "tooltip": "Sau khi sử dụng kỹ năng lướt, nhảy hoặc thoát khỏi Tàng Hình, nhận thêm Tốc Độ Di Chuyển."
+    },
+    "74": {
+      "description": "Đòn Đánh của bạn làm giảm 15% sát thương của kẻ địch trong 3 giây.",
+      "displayName": "Tia Thu Nhỏ",
+      "enabled": true,
+      "iconLarge": "ShrinkRay_large.png",
+      "iconSmall": "ShrinkRay_small.png",
+      "id": 74,
+      "name": "ShrinkRay",
+      "rarity": 1,
+      "spellDataValues": {
+        "DamageReduction": 0.15000000596046448
+      },
+      "tooltip": "Đòn Đánh của bạn làm giảm 15% sát thương của kẻ địch trong 3 giây."
+    },
+    "75": {
+      "description": "Mỗi giây, gây hiệu ứng Thiêu Đốt cộng dồn vô hạn lên các tướng địch ở gần.",
+      "displayName": "Hầm Nhừ",
+      "enabled": true,
+      "iconLarge": "SlowCooker_large.png",
+      "iconSmall": "SlowCooker_small.png",
+      "id": 75,
+      "name": "SlowCooker",
+      "rarity": 2,
+      "spellDataValues": {
+        "BleedDuration": 5,
+        "Range": 500
+      },
+      "tooltip": "Mỗi giây, gây hiệu ứng Thiêu Đốt cộng dồn vô hạn lên các tướng địch ở gần."
+    },
+    "76": {
+      "description": "Buff, Hồi Máu hoặc Tạo Lá Chắn cho đồng minh sẽ gây sát thương và Làm Chậm kẻ địch xung quanh họ.",
+      "displayName": "Sóng Xung Kích",
+      "enabled": true,
+      "iconLarge": "SonicBoom_large.png",
+      "iconSmall": "SonicBoom_small.png",
+      "id": 76,
+      "name": "SonicBoom",
+      "rarity": 0,
+      "spellDataValues": {
+        "ProcCooldown": 2,
+        "Radius": 450,
+        "SlowAmount": -0.30000001192092896
+      },
+      "tooltip": "Buff, Hồi Máu hoặc Tạo Lá Chắn cho đồng minh sẽ gây sát thương và Làm Chậm kẻ địch xung quanh họ."
+    },
+    "77": {
+      "description": "Nhận 25% Tỉ Lệ Chí Mạng và 12% Hút Máu trên các Đòn Đánh Chí Mạng.",
+      "displayName": "Hút Hồn",
+      "enabled": true,
+      "iconLarge": "SoulSiphon_large.png",
+      "iconSmall": "SoulSiphon_small.png",
+      "id": 77,
+      "name": "SoulSiphon",
+      "rarity": 1,
+      "spellDataValues": {
+        "CritChance": 0.25,
+        "HealPercentage": 0.11999999731779099
+      },
+      "tooltip": "Nhận 25% Tỉ Lệ Chí Mạng và 12% Hút Máu trên các Đòn Đánh Chí Mạng."
+    },
+    "78": {
+      "description": "15% sát thương đồng minh phải chịu sẽ chuyển sang bạn, và 50% lượng hồi máu họ nhận được cũng sẽ hồi cho bạn.",
+      "displayName": "Liên Kết Tâm Linh",
+      "enabled": true,
+      "iconLarge": "SpiritLink_large.png",
+      "iconSmall": "SpiritLink_small.png",
+      "id": 78,
+      "name": "SpiritLink",
+      "rarity": 2,
+      "spellDataValues": {
+        "DamageRedirectPercentage": 0.15000000596046448,
+        "HealCopyPercentage": 0.5
+      },
+      "tooltip": "15% sát thương đồng minh phải chịu sẽ chuyển sang bạn, và 50% lượng hồi máu họ nhận được cũng sẽ hồi cho bạn."
+    },
+    "79": {
+      "description": "Nhận Ngọc Siêu Cấp Nhịp Độ Chết Người và Chinh Phục.",
+      "displayName": "Bản Giao Hưởng Chiến Tranh",
+      "enabled": true,
+      "iconLarge": "SymphonyOfWar_large.png",
+      "iconSmall": "SymphonyOfWar_small.png",
+      "id": 79,
+      "name": "SymphonyofWar",
+      "rarity": 2,
+      "spellDataValues": {
+        "ASCap": 10,
+        "BuffDuration": 5,
+        "Duration": 6,
+        "HealingPercent": 0.10000000149011612,
+        "MaxAdaptivePerStack": 5.5,
+        "MaxStacks": 12,
+        "MinAdaptivePerStack": 3,
+        "PerCastIDLockout": 10,
+        "RangeBonus": 50,
+        "RangedHealingPercent": 0.07999999821186066,
+        "StackCap": 6,
+        "TimeUntilNextStackFromSameSpell": 5
+      },
+      "tooltip": "Nhận Ngọc Siêu Cấp Nhịp Độ Chết Người và Chinh Phục."
+    },
+    "80": {
+      "description": "Bạn có thể Phòng Thủ Chí Mạng bằng Tỉ Lệ Chí Mạng, giúp giảm sát thương nhận vào.",
+      "displayName": "Chống Chịu Hoặc Bỏ Cuộc",
+      "enabled": true,
+      "iconLarge": "TankItOrLeaveIt_large.png",
+      "iconSmall": "TankItOrLeaveIt_small.png",
+      "id": 80,
+      "name": "TankItOrLeaveIt",
+      "rarity": 0,
+      "spellDataValues": {
+        "CritChance": 0.25,
+        "DamageReduction": 0.20000000298023224,
+        "MaxChance": 0.5
+      },
+      "tooltip": "Bạn có thể Phòng Thủ Chí Mạng bằng Tỉ Lệ Chí Mạng, giúp giảm sát thương nhận vào."
+    },
+    "81": {
+      "description": "Các Đòn Đánh của bạn trao cho bạn 10 Tốc Độ Di Chuyển, cộng dồn vô hạn.",
+      "displayName": "Vũ Công Thiết Hài",
+      "enabled": true,
+      "iconLarge": "TapDancer_large.png",
+      "iconSmall": "TapDancer_small.png",
+      "id": 81,
+      "name": "TapDancer",
+      "rarity": 2,
+      "spellDataValues": {
+        "MSPerHit": 10,
+        "MSToASConversion": 0.0010000000474974513
+      },
+      "tooltip": "Các Đòn Đánh của bạn trao cho bạn 10 Tốc Độ Di Chuyển, cộng dồn vô hạn."
+    },
+    "82": {
+      "description": "Nhận 25 Sức Mạnh Công Kích, 10 Điểm Hồi Kỹ Năng và 5 Sát Lực.",
+      "displayName": "Tàn Bạo",
+      "enabled": true,
+      "iconLarge": "TheBrutalizer_large.png",
+      "iconSmall": "TheBrutalizer_small.png",
+      "id": 82,
+      "name": "TheBrutalizer",
+      "rarity": 0,
+      "spellDataValues": {
+        "AD": 25,
+        "AbilityHaste": 10,
+        "Lethality": 5
+      },
+      "tooltip": "Nhận 25 Sức Mạnh Công Kích, 10 Điểm Hồi Kỹ Năng và 5 Sát Lực."
+    },
+    "83": {
+      "description": "Loại bỏ các trang bị hiện tại, thay vào đó nhận các trang bị ngẫu nhiên mỗi trận đấu.",
+      "displayName": "Găng Tay Đạo Tặc",
+      "enabled": false,
+      "iconLarge": "ThiefsGloves_large.png",
+      "iconSmall": "ThiefsGloves_small.png",
+      "id": 83,
+      "name": "ThiefsGloves",
+      "rarity": 2,
+      "spellDataValues": {
+        "ItemDamageAmp": 0.30000001192092896,
+        "ItemStatAmp": 0.30000001192092896
+      },
+      "tooltip": "Loại bỏ các trang bị hiện tại, thay vào đó nhận các trang bị ngẫu nhiên mỗi trận đấu."
+    },
+    "84": {
+      "description": "Nhận thêm 20% Xuyên Giáp và Xuyên Kháng Phép.",
+      "displayName": "Xe Chỉ Luồn Kim",
+      "enabled": true,
+      "iconLarge": "ThreadTheNeedle_large.png",
+      "iconSmall": "ThreadTheNeedle_small.png",
+      "id": 84,
+      "name": "ThreadtheNeedle",
+      "rarity": 1,
+      "spellDataValues": {
+        "PercentPen": 0.20000000298023224
+      },
+      "tooltip": "Nhận thêm 20% Xuyên Giáp và Xuyên Kháng Phép."
+    },
+    "85": {
+      "description": "Làm Bất Động hoặc Sa Lầy tướng địch sẽ gây hiệu ứng Thiêu Đốt cộng dồn vô hạn.",
+      "displayName": "Kẻ Hành Hạ",
+      "enabled": true,
+      "iconLarge": "Tormentor_large.png",
+      "iconSmall": "Tormentor_small.png",
+      "id": 85,
+      "name": "Tormentor",
+      "rarity": 0,
+      "spellDataValues": {
+        "BleedDuration": 5,
+        "PercentMaxHPDamagePer5Seconds": 0.03999999910593033,
+        "SpellIDCD": 5
+      },
+      "tooltip": "Làm Bất Động hoặc Sa Lầy tướng địch sẽ gây hiệu ứng Thiêu Đốt cộng dồn vô hạn."
+    },
+    "86": {
+      "description": "Khi bạn gây sát thương lên tướng từ xa, bắn Cung Ánh Sáng về phía chúng.",
+      "displayName": "Xạ Thủ Thiên Bẩm",
+      "enabled": true,
+      "iconLarge": "TrueshotProdigy_large.png",
+      "iconSmall": "TrueshotProdigy_small.png",
+      "id": 86,
+      "name": "TrueshotProdigy",
+      "rarity": 2,
+      "spellDataValues": {
+        "Cooldown": 5,
+        "SnipeDistance": 700
+      },
+      "tooltip": "Khi bạn gây sát thương lên tướng từ xa, bắn Cung Ánh Sáng về phía chúng."
+    },
+    "87": {
+      "description": "Đòn Đánh bắn một tia đạn vào thêm một mục tiêu.",
+      "displayName": "Bão Tố",
+      "enabled": true,
+      "iconLarge": "Typhoon_large.png",
+      "iconSmall": "Typhoon_small.png",
+      "id": 87,
+      "name": "Typhoon",
+      "rarity": 0,
+      "spellDataValues": {
+        "ADRatio": 0.30000001192092896
+      },
+      "tooltip": "Đòn Đánh bắn một tia đạn vào thêm một mục tiêu."
+    },
+    "88": {
+      "description": "Một lần mỗi vòng, hồi lại Chiêu Cuối của bạn sau khi thi triển.",
+      "displayName": "Tái Tạo Tuyệt Chiêu",
+      "enabled": true,
+      "iconLarge": "UltimateRevolution_large.png",
+      "iconSmall": "UltimateRevolution_small.png",
+      "id": 88,
+      "name": "UltimateRevolution",
+      "rarity": 2,
+      "spellDataValues": {},
+      "tooltip": "Một lần mỗi vòng, hồi lại Chiêu Cuối của bạn sau khi thi triển."
+    },
+    "89": {
+      "description": "Nhận Phép Bổ Trợ Tan Biến. Tan Biến cho phép bạn Tàng Hình.",
+      "displayName": "Tan Biến",
+      "enabled": true,
+      "iconLarge": "Vanish_large.png",
+      "iconSmall": "Vanish_small.png",
+      "id": 89,
+      "name": "Vanish",
+      "rarity": 1,
+      "spellDataValues": {
+        "StealthDuration": 4
+      },
+      "tooltip": "Nhận Phép Bổ Trợ Tan Biến. Tan Biến cho phép bạn Tàng Hình."
+    },
+    "90": {
+      "description": "Sau khi đồng đội bị hạ gục, tăng thêm sát thương và Hút Máu Toàn Phần.",
+      "displayName": "Phục Hận",
+      "enabled": true,
+      "iconLarge": "Vengeance_large.png",
+      "iconSmall": "Vengeance_small.png",
+      "id": 90,
+      "name": "Vengeance",
+      "rarity": 1,
+      "spellDataValues": {
+        "DamageAmp": 0.2800000011920929,
+        "Omnivamp": 0.2800000011920929
+      },
+      "tooltip": "Sau khi đồng đội bị hạ gục, tăng thêm sát thương và Hút Máu Toàn Phần."
+    },
+    "91": {
+      "description": "Hồi Máu của bạn tạo thêm Lá Chắn và Lá Chắn của bạn tạo thêm Hồi Máu.",
+      "displayName": "Vòng Tuần Hoàn",
+      "enabled": false,
+      "iconLarge": "VirtuousCycle_large.png",
+      "iconSmall": "VirtuousCycle_small.png",
+      "id": 91,
+      "name": "VirtuousCycle",
+      "rarity": 0,
+      "spellDataValues": {
+        "HealFromShieldPercentage": 0.20000000298023224,
+        "MinimumTrigger": 1,
+        "ShieldDuration": 5,
+        "ShieldFromHealPercentage": 0.20000000298023224
+      },
+      "tooltip": "Hồi Máu của bạn tạo thêm Lá Chắn và Lá Chắn của bạn tạo thêm Hồi Máu."
+    },
+    "92": {
+      "description": "Trang Bị và hiệu ứng sát thương theo thời gian của bạn có thể Chí Mạng.",
+      "displayName": "Yếu Điểm",
+      "enabled": true,
+      "iconLarge": "Vulnerability_large.png",
+      "iconSmall": "Vulnerability_small.png",
+      "id": 92,
+      "name": "Vulnerability",
+      "rarity": 1,
+      "spellDataValues": {
+        "CritChance": 0.25,
+        "CritDamage": 1.5499999523162842
+      },
+      "tooltip": "Trang Bị và hiệu ứng sát thương theo thời gian của bạn có thể Chí Mạng."
+    },
+    "93": {
+      "description": "Nhận Phép Bổ Trợ Khởi Động. Vận sức để tăng sát thương của bạn trong phần còn lại của vòng đấu.",
+      "displayName": "Khởi Động",
+      "enabled": true,
+      "iconLarge": "WarmupRoutine_large.png",
+      "iconSmall": "WarmupRoutine_small.png",
+      "id": 93,
+      "name": "WarmupRoutine",
+      "rarity": 0,
+      "spellDataValues": {
+        "DamagePerStack": 0.009999999776482582,
+        "MaxStacks": 24
+      },
+      "tooltip": "Nhận Phép Bổ Trợ Khởi Động. Vận sức để tăng sát thương của bạn trong phần còn lại của vòng đấu."
+    },
+    "94": {
+      "description": "Khi đồng minh xuống dưới 30% Máu, hy sinh một phần máu của bạn để tạo Lá Chắn cho họ.",
+      "displayName": "Hy Sinh Tự Nguyện",
+      "enabled": true,
+      "iconLarge": "WillingSacrifice_large.png",
+      "iconSmall": "WillingSacrifice_small.png",
+      "id": 94,
+      "name": "WillingSacrifice",
+      "rarity": 1,
+      "spellDataValues": {
+        "AllyHealthThreshold": 0.30000001192092896,
+        "CurrentHealthToDrain": 0.25
+      },
+      "tooltip": "Khi đồng minh xuống dưới 30% Máu, hy sinh một phần máu của bạn để tạo Lá Chắn cho họ."
+    },
+    "95": {
+      "description": "Hồi Máu và Tạo Lá Chắn cũng tăng Giáp và Kháng Phép của mục tiêu trong 3 giây.",
+      "displayName": "Lời Chúc Của Thần Gió",
+      "enabled": false,
+      "iconLarge": "WindspeakersBlessing_large.png",
+      "iconSmall": "WindspeakersBlessing_small.png",
+      "id": 95,
+      "name": "WindspeakersBlessing",
+      "rarity": 2,
+      "spellDataValues": {},
+      "tooltip": "Hồi Máu và Tạo Lá Chắn cũng tăng Giáp và Kháng Phép của mục tiêu trong 3 giây."
+    },
+    "96": {
+      "description": "Nhận 1 cấp ngay bây giờ và 1 cấp mỗi hai vòng. Giới hạn cấp độ được loại bỏ.",
+      "displayName": "Trí Tuệ Vĩnh Hằng",
+      "enabled": true,
+      "iconLarge": "WisdomOfAges_large.png",
+      "iconSmall": "WisdomOfAges_small.png",
+      "id": 96,
+      "name": "WisdomofAges",
+      "rarity": 2,
+      "spellDataValues": {},
+      "tooltip": "Nhận 1 cấp ngay bây giờ và 1 cấp mỗi hai vòng. Giới hạn cấp độ được loại bỏ."
+    },
+    "97": {
+      "description": "Nhận 70 Sức Mạnh Phép Thuật.",
+      "displayName": "Phù Thủy",
+      "enabled": true,
+      "iconLarge": "WitchfulThinking_large.png",
+      "iconSmall": "WitchfulThinking_small.png",
+      "id": 97,
+      "name": "WitchfulThinking",
+      "rarity": 0,
+      "spellDataValues": {
+        "AP": 70
+      },
+      "tooltip": "Nhận 70 Sức Mạnh Phép Thuật."
+    },
+    "98": {
+      "description": "Nhận Tốc Độ Di Chuyển bằng 150% Điểm Hồi Kỹ Năng của bạn.",
+      "displayName": "Bứt Tốc",
+      "enabled": true,
+      "iconLarge": "WithHaste_large.png",
+      "iconSmall": "WithHaste_small.png",
+      "id": 98,
+      "name": "WithHaste",
+      "rarity": 1,
+      "spellDataValues": {
+        "AbilityHasteToMSConversion": 1.5
+      },
+      "tooltip": "Nhận Tốc Độ Di Chuyển bằng 150% Điểm Hồi Kỹ Năng của bạn."
+    },
+    "99": {
+      "description": "Nhận Phép Bổ Trợ Khai Sáng Zhonya. Đưa bạn vào trạng thái Ngưng Đọng và hồi lại các kỹ năng cơ bản.",
+      "displayName": "Khai Sáng Zhonya",
+      "enabled": false,
+      "iconLarge": "ZhonyasEpiphany_large.png",
+      "iconSmall": "ZhonyasEpiphany_small.png",
+      "id": 99,
+      "name": "ZhonyasEpiphany",
+      "rarity": 2,
+      "spellDataValues": {
+        "Duration": 3
+      },
+      "tooltip": "Nhận Phép Bổ Trợ Khai Sáng Zhonya. Đưa bạn vào trạng thái Ngưng Đọng và hồi lại các kỹ năng cơ bản."
+    },
+    "102": {
+      "description": "Để lại một vệt độc tố phía sau, gây sát thương phép.",
+      "displayName": "Đừng Đuổi Theo Ta",
+      "enabled": true,
+      "iconLarge": "DontChase_large.png",
+      "iconSmall": "DontChase_small.png",
+      "id": 102,
+      "name": "DontChase",
+      "rarity": 0,
+      "spellDataValues": {
+        "APRatioPerSecond": 0.10000000149011612,
+        "CloudDuration": 3.25,
+        "PoisonDuration": 2.0999999046325684,
+        "TicksPerSecond": 4,
+        "ToggleCooldown": 1
+      },
+      "tooltip": "Để lại một vệt độc tố phía sau, gây sát thương phép."
+    },
+    "103": {
+      "description": "Q của bạn được tăng 200 Điểm Hồi Kỹ Năng.",
+      "displayName": "Bánh Mỳ & Bơ",
+      "enabled": true,
+      "iconLarge": "BreadAndButter_large.png",
+      "iconSmall": "BreadAndButter_small.png",
+      "id": 103,
+      "name": "BreadAndButter",
+      "rarity": 1,
+      "spellDataValues": {
+        "QAbilityHaste": 200,
+        "QReducedAbilityHaste": 200
+      },
+      "tooltip": "Q của bạn được tăng 200 Điểm Hồi Kỹ Năng."
+    },
+    "104": {
+      "description": "Các đơn vị triệu hồi của bạn được tăng kích thước, máu và sát thương.",
+      "displayName": "Bậc Thầy Đệ Tử",
+      "enabled": true,
+      "iconLarge": "Minionmancer_large.png",
+      "iconSmall": "Minionmancer_small.png",
+      "id": 104,
+      "name": "Minionmancer",
+      "rarity": 1,
+      "spellDataValues": {
+        "MinionDamageIncrease": 0.4000000059604645,
+        "MinionHealthIncrease": 0.4000000059604645,
+        "MinionSizeIncrease": 0.4000000059604645
+      },
+      "tooltip": "Các đơn vị triệu hồi của bạn được tăng kích thước, máu và sát thương."
+    },
+    "105": {
+      "description": "Nhận Tốc Độ Di Chuyển, bị vô hiệu hóa khi chịu sát thương.",
+      "displayName": "Tốc Độ Kinh Hoàng",
+      "enabled": true,
+      "iconLarge": "Homeguard_large.png",
+      "iconSmall": "Homeguard_small.png",
+      "id": 105,
+      "name": "Homeguard",
+      "rarity": 0,
+      "spellDataValues": {
+        "DisableCooldown": 3,
+        "Duration": 10,
+        "MovementSpeed": 1
+      },
+      "tooltip": "Nhận Tốc Độ Di Chuyển, bị vô hiệu hóa khi chịu sát thương."
+    },
+    "107": {
+      "description": "Mỗi đòn đánh thứ ba, các hiệu ứng On-Hit của bạn sẽ kích hoạt lần thứ hai.",
+      "displayName": "Hai Lần Ba Lượt",
+      "enabled": true,
+      "iconLarge": "TwiceThrice_large.png",
+      "iconSmall": "TwiceThrice_small.png",
+      "id": 107,
+      "name": "TwiceThrice",
+      "rarity": 1,
+      "spellDataValues": {
+        "ProcMultiplier": 1.5
+      },
+      "tooltip": "Mỗi đòn đánh thứ ba, các hiệu ứng On-Hit của bạn sẽ kích hoạt lần thứ hai."
+    },
+    "108": {
+      "description": "Bắt đầu mỗi vòng với một quả bom trên người. Sau 15 giây, nó phát nổ gây sát thương chuẩn và Hất Tung kẻ địch.",
+      "displayName": "Tự Hủy",
+      "enabled": true,
+      "iconLarge": "SelfDestruct_large.png",
+      "iconSmall": "SelfDestruct_small.png",
+      "id": 108,
+      "name": "SelfDestruct",
+      "rarity": 0,
+      "spellDataValues": {
+        "BombDelay": 15,
+        "KnockupDuration": 0.75,
+        "MaxHealthDamage": 0.20000000298023224,
+        "Radius": 350
+      },
+      "tooltip": "Bắt đầu mỗi vòng với một quả bom trên người. Sau 15 giây, nó phát nổ gây sát thương chuẩn và Hất Tung kẻ địch."
+    },
+    "109": {
+      "description": "Thay thế phép Vọt Lẹ bằng Lời Gọi Của Định Mệnh. Giúp đồng đội không thể bị chỉ định và có thể phóng mình ra gây sát thương.",
+      "displayName": "Thệ Ước",
+      "enabled": true,
+      "iconLarge": "Oathsworn_large.png",
+      "iconSmall": "Oathsworn_small.png",
+      "id": 109,
+      "name": "Oathsworn",
+      "rarity": 1,
+      "spellDataValues": {},
+      "tooltip": "Thay thế phép Vọt Lẹ bằng Lời Gọi Của Định Mệnh. Giúp đồng đội không thể bị chỉ định và có thể phóng mình ra gây sát thương."
+    },
+    "110": {
+      "description": "Tạo sợi dây kết nối giữa bạn và chiến hữu, gây sát thương phép.",
+      "displayName": "Kết Nối Ngoại Trang",
+      "enabled": true,
+      "iconLarge": "Clothesline_large.png",
+      "iconSmall": "Clothesline_small.png",
+      "id": 110,
+      "name": "Clothesline",
+      "rarity": 0,
+      "spellDataValues": {
+        "RectangleHalfWidth": 50
+      },
+      "tooltip": "Tạo sợi dây kết nối giữa bạn và chiến hữu, gây sát thương phép."
+    },
+    "112": {
+      "description": "Sau khi sử dụng Chiêu Cuối, bạn trở nên không thể bị khống chế trong 3 giây.",
+      "displayName": "Chiêu Cuối Không Thể Cản Phá",
+      "enabled": true,
+      "iconLarge": "UltimateUnstoppable_large.png",
+      "iconSmall": "UltimateUnstoppable_small.png",
+      "id": 112,
+      "name": "UltimateUnstoppable",
+      "rarity": 0,
+      "spellDataValues": {
+        "Cooldown": 8,
+        "UnstoppableDuration": 3
+      },
+      "tooltip": "Sau khi sử dụng Chiêu Cuối, bạn trở nên không thể bị khống chế trong 3 giây."
+    },
+    "113": {
+      "description": "Đánh trúng kẻ địch ở xa bằng kỹ năng cơ bản sẽ giảm Hồi Chiêu.",
+      "displayName": "Xạ Thủ Kỳ Cựu",
+      "enabled": true,
+      "iconLarge": "SkilledSniper_large.png",
+      "iconSmall": "SkilledSniper_small.png",
+      "id": 113,
+      "name": "SkilledSniper",
+      "rarity": 1,
+      "spellDataValues": {
+        "PeriodicReductionAmount": 3,
+        "ReducedCooldown": 0.5,
+        "SnipeDistance": 700
+      },
+      "tooltip": "Đánh trúng kẻ địch ở xa bằng kỹ năng cơ bản sẽ giảm Hồi Chiêu."
+    },
+    "115": {
+      "description": "Nhận 250 Tầm Đánh, giảm xuống 150 nếu là Tướng Đánh Xa.",
+      "displayName": "Vũ Khí Tầm Xa Nhất",
+      "enabled": true,
+      "iconLarge": "ScopiestWeapons_large.png",
+      "iconSmall": "ScopiestWeapons_small.png",
+      "id": 115,
+      "name": "ScopiestWeapons",
+      "rarity": 2,
+      "spellDataValues": {
+        "MeleeRangeIncrease": 250,
+        "RangedRangeIncrease": 150
+      },
+      "tooltip": "Nhận 250 Tầm Đánh, giảm xuống 150 nếu là Tướng Đánh Xa."
+    },
+    "116": {
+      "description": "Tốc Biến của bạn có 3 tích trữ và 2 giây hồi chiêu.",
+      "displayName": "Tốc Biến Liên Hoàn",
+      "enabled": true,
+      "iconLarge": "Flashy_large.png",
+      "iconSmall": "Flashy_small.png",
+      "id": 116,
+      "name": "Flashy",
+      "rarity": 1,
+      "spellDataValues": {
+        "FlashAmmoTooltip": 3,
+        "FlashCooldown": 2
+      },
+      "tooltip": "Tốc Biến của bạn có 3 tích trữ và 2 giây hồi chiêu."
+    },
+    "118": {
+      "description": "Hồi Máu và Lá Chắn của bạn có thể Chí Mạng tăng thêm 50%.",
+      "displayName": "Hồi Máu Chí Mạng",
+      "enabled": true,
+      "iconLarge": "CriticalHealing_large.png",
+      "iconSmall": "CriticalHealing_small.png",
+      "id": 118,
+      "name": "CriticalHealing",
+      "rarity": 1,
+      "spellDataValues": {
+        "CritChance": 0.25,
+        "CritHeal": 0.5
+      },
+      "tooltip": "Hồi Máu và Lá Chắn của bạn có thể Chí Mạng tăng thêm 50%."
+    },
+    "120": {
+      "description": "Hồi sinh đầy máu nhưng giảm dần trong 3 giây khi hy sinh.",
+      "displayName": "Trở Về Từ Cõi Chết",
+      "enabled": true,
+      "iconLarge": "ServeBeyondDeath_large.png",
+      "iconSmall": "ServeBeyondDeath_small.png",
+      "id": 120,
+      "name": "ServeBeyondDeath",
+      "rarity": 0,
+      "spellDataValues": {
+        "DecayDuration": 3,
+        "Duration": 6,
+        "MaxStatMultiplier": 2,
+        "TagDuration": 6,
+        "TicksBeforeDeath": 10,
+        "TicksPerSecond": 4,
+        "TriumphPercent": 20
+      },
+      "tooltip": "Hồi sinh đầy máu nhưng giảm dần trong 3 giây khi hy sinh."
+    },
+    "123": {
+      "description": "Thay thế Phép Bổ Trợ của bạn bằng các phép bổ trợ ngẫu nhiên.",
+      "displayName": "Vòng Quay Anh Hùng",
+      "enabled": true,
+      "iconLarge": "SummonersRoulette_large.png",
+      "iconSmall": "SummonersRoulette_small.png",
+      "id": 123,
+      "name": "SummonersRoulette",
+      "rarity": 2,
+      "spellDataValues": {
+        "Cooldown": 5
+      },
+      "tooltip": "Thay thế Phép Bổ Trợ của bạn bằng các phép bổ trợ ngẫu nhiên."
+    },
+    "125": {
+      "description": "Bắt đầu mỗi vòng đấu, bạn bị cầm tù tại trung tâm võ đài, không thể thao tác.",
+      "displayName": "Trùm Bản Đồ",
+      "enabled": true,
+      "iconLarge": "RaidBoss_large.png",
+      "iconSmall": "RaidBoss_small.png",
+      "id": 125,
+      "name": "RaidBoss",
+      "rarity": 2,
+      "spellDataValues": {
+        "BreakoutHealthThreshold": 0.5,
+        "DamageReductionMax": 0.699999988079071,
+        "DamageReductionMin": 0.4000000059604645,
+        "DamageReductionRoundCap": 11,
+        "ImprisonDuration": 9,
+        "MissingHPHealUponRelease": 0.30000001192092896,
+        "ShieldHealthRatio": 0.3499999940395355,
+        "StatIncrease": 0.5
+      },
+      "tooltip": "Bắt đầu mỗi vòng đấu, bạn bị cầm tù tại trung tâm võ đài, không thể thao tác."
+    },
+    "129": {
+      "description": "Đòn đánh sẽ gây thêm sát thương vật lý bằng 100% Sức Mạnh Phép Thuật.",
+      "displayName": "Xạ Thủ Ma Pháp",
+      "enabled": true,
+      "iconLarge": "Marksmage_large.png",
+      "iconSmall": "Marksmage_small.png",
+      "id": 129,
+      "name": "Marksmage",
+      "rarity": 1,
+      "spellDataValues": {
+        "APRatio": 1
+      },
+      "tooltip": "Đòn đánh sẽ gây thêm sát thương vật lý bằng 100% Sức Mạnh Phép Thuật."
+    },
+    "133": {
+      "description": "Gây sát thương bằng Kỹ Năng sẽ bắn ra 3 tên lửa ma pháp.",
+      "displayName": "Tên Lửa Ma Pháp",
+      "enabled": true,
+      "iconLarge": "MagicMissile_large.png",
+      "iconSmall": "MagicMissile_small.png",
+      "id": 133,
+      "name": "MagicMissile",
+      "rarity": 1,
+      "spellDataValues": {
+        "Cooldown": 6,
+        "MaxHealthDamagePerMissile": 0.0033400000538676977,
+        "MaxHealthDamageTooltip": 1,
+        "MaxRangeThreshold": 1000,
+        "NumberOfMissiles": 3
+      },
+      "tooltip": "Gây sát thương bằng Kỹ Năng sẽ bắn ra 3 tên lửa ma pháp."
+    },
+    "134": {
+      "description": "Bạn trở thành tướng cận chiến. Nhận 35% Sức Mạnh Công Kích, 35% Máu, 25% Tốc Độ Đánh, 25% Hút Máu và 25% Tốc Độ Di Chuyển.",
+      "displayName": "Rút Kiếm Ra",
+      "enabled": true,
+      "iconLarge": "DrawYourSword_large.png",
+      "iconSmall": "DrawYourSword_small.png",
+      "id": 134,
+      "name": "DrawYourSword",
+      "rarity": 2,
+      "spellDataValues": {
+        "BonusAD": 0.3499999940395355,
+        "BonusAS": 0.25,
+        "BonusHP": 0.3499999940395355,
+        "BonusLifesteal": 0.25,
+        "BonusMS": 0.25,
+        "ExtraStackAttackRangeCeiling": 650,
+        "ExtraStackAttackRangeFloor": 500,
+        "MaxStatMod": 0.30000001192092896,
+        "MeleeAttackRange": 200
+      },
+      "tooltip": "Bạn trở thành tướng cận chiến. Nhận 35% Sức Mạnh Công Kích, 35% Máu, 25% Tốc Độ Đánh, 25% Hút Máu và 25% Tốc Độ Di Chuyển."
+    },
+    "135": {
+      "description": "Đánh trúng kẻ địch bằng Kỹ Năng sẽ tạo ra một vụ nổ tại vị trí mục tiêu, gây sát thương phép.",
+      "displayName": "Trúng Phép Tỉnh Người",
+      "enabled": true,
+      "iconLarge": "SpellWake_large.png",
+      "iconSmall": "SpellWake_small.png",
+      "id": 135,
+      "name": "Spellwake",
+      "rarity": 2,
+      "spellDataValues": {
+        "APRatio": 0.4000000059604645,
+        "BonusADRatio": 1.649999976158142,
+        "Cooldown": 6,
+        "ExplosionDelayTime": 0.75,
+        "ExplosionRadius": 100,
+        "PerwaveDamageCD": 0.5
+      },
+      "tooltip": "Đánh trúng kẻ địch bằng Kỹ Năng sẽ tạo ra một vụ nổ tại vị trí mục tiêu, gây sát thương phép."
+    },
+    "136": {
+      "description": "Nhận 20 Sức Mạnh Thích Ứng khi Làm Bất Động/Sa Lầy kẻ địch.",
+      "displayName": "Quăng Quật",
+      "enabled": true,
+      "iconLarge": "SlapAround_large.png",
+      "iconSmall": "SlapAround_small.png",
+      "id": 136,
+      "name": "SlapAround",
+      "rarity": 0,
+      "spellDataValues": {
+        "AdaptiveForce": 20,
+        "SpellIDCD": 5
+      },
+      "tooltip": "Nhận 20 Sức Mạnh Thích Ứng khi Làm Bất Động/Sa Lầy kẻ địch."
+    },
+    "138": {
+      "description": "Tăng 20% Hút Máu Toàn Phần.",
+      "displayName": "Chùy Hấp Huyết",
+      "enabled": true,
+      "iconLarge": "GoreDrink_large.png",
+      "iconSmall": "GoreDrink_small.png",
+      "id": 138,
+      "name": "Goredrink",
+      "rarity": 0,
+      "spellDataValues": {
+        "Omnivamp": 0.20000000298023224
+      },
+      "tooltip": "Tăng 20% Hút Máu Toàn Phần."
+    },
+    "141": {
+      "description": "Khả năng Hồi Máu và Tạo Lá Chắn của bạn sẽ mạnh hơn 30% khi sử dụng lên đồng đội.",
+      "displayName": "Dành Hết Cho Bạn",
+      "enabled": true,
+      "iconLarge": "AllForYou_large.png",
+      "iconSmall": "AllForYou_small.png",
+      "id": 141,
+      "name": "AllForYou",
+      "rarity": 1,
+      "spellDataValues": {
+        "HealShieldAmp": 0.30000001192092896
+      },
+      "tooltip": "Khả năng Hồi Máu và Tạo Lá Chắn của bạn sẽ mạnh hơn 30% khi sử dụng lên đồng đội."
+    },
+    "149": {
+      "description": "Nhận Ngọc Siêu Cấp Dư Chấn và Nâng Cấp Băng Giá.",
+      "displayName": "Không Thể Vượt Qua",
+      "enabled": true,
+      "iconLarge": "Impassable_large.png",
+      "iconSmall": "Impassable_small.png",
+      "id": 149,
+      "name": "Impassable",
+      "rarity": 1,
+      "spellDataValues": {
+        "BeamPosIndent": 100,
+        "BonusResistsMax": 150,
+        "BonusResistsMin": 80,
+        "CCCarryOverRatio": 1,
+        "Cooldown": 15,
+        "DamageRadius": 350,
+        "DelayBeforeBurst": 2.5,
+        "DmgReduction": 0.15000000596046448,
+        "FlatResists": 35,
+        "FlatResistsMax": 35,
+        "HealthRatio": 8,
+        "MaxBaseDamage": 120,
+        "PercentBonusResists": 0.800000011920929,
+        "RayCount": 3,
+        "SizeInc": 0.25,
+        "SlowAmount": 0.15000000596046448,
+        "SlowDuration": 2.5,
+        "SlowZoneDuration": 3,
+        "SlowZoneLength": 700,
+        "SlowZoneSlowAPRatio": 0.05999999865889549,
+        "SlowZoneSlowBase": 0.20000000298023224,
+        "SlowZoneSlowHealShieldRatio": 0.09000000357627869,
+        "SlowZoneSlowbADRatio": 0.07000000029802322,
+        "SlowZoneWidth": 80,
+        "StartingBaseDamage": 25
+      },
+      "tooltip": "Nhận Ngọc Siêu Cấp Dư Chấn và Nâng Cấp Băng Giá."
+    },
+    "150": {
+      "description": "W của bạn được tăng 200 Điểm Hồi Kỹ Năng.",
+      "displayName": "Bánh Mỳ & Mứt",
+      "enabled": true,
+      "iconLarge": "BreadAndJam_large.png",
+      "iconSmall": "BreadAndJam_small.png",
+      "id": 150,
+      "name": "BreadAndJam",
+      "rarity": 1,
+      "spellDataValues": {
+        "WAbilityHaste": 200
+      },
+      "tooltip": "W của bạn được tăng 200 Điểm Hồi Kỹ Năng."
+    },
+    "151": {
+      "description": "E của bạn được tăng 200 Điểm Hồi Kỹ Năng.",
+      "displayName": "Bánh Mỳ & Phô-mai",
+      "enabled": true,
+      "iconLarge": "BreadAndCheese_large.png",
+      "iconSmall": "BreadAndCheese_small.png",
+      "id": 151,
+      "name": "BreadAndCheese",
+      "rarity": 1,
+      "spellDataValues": {
+        "EAbilityHaste": 200
+      },
+      "tooltip": "E của bạn được tăng 200 Điểm Hồi Kỹ Năng."
+    },
+    "152": {
+      "description": "Yêu cầu: Trái Tim Khổng Thần 400+ cộng dồn. Phần thưởng: Gấp 3 lần cộng dồn.",
+      "displayName": "Nhiệm Vụ: Trái Tim Sắt Đá",
+      "enabled": true,
+      "iconLarge": "Quest_SteelYourHeart_large.png",
+      "iconSmall": "Quest_SteelYourHeart_small.png",
+      "id": 152,
+      "name": "Quest_SteelYourHeart",
+      "rarity": 1,
+      "spellDataValues": {
+        "StackMultiplication": 3,
+        "StackThreshold": 400,
+        "StacktoRegenConversion": 0.125
+      },
+      "tooltip": "Yêu cầu: Trái Tim Khổng Thần 400+ cộng dồn. Phần thưởng: Gấp 3 lần cộng dồn."
+    },
+    "154": {
+      "description": "Yêu cầu: Tham gia hạ gục 8 lần. Phần thưởng: Xẻng Vàng.",
+      "displayName": "Nhiệm Vụ: Nhà Vô Địch Urf",
+      "enabled": true,
+      "iconLarge": "Quest_UrfsChampion_large.png",
+      "iconSmall": "Quest_UrfsChampion_small.png",
+      "id": 154,
+      "name": "Quest_UrfsChampion",
+      "rarity": 1,
+      "spellDataValues": {
+        "TakedownsNeeded": 8
+      },
+      "tooltip": "Yêu cầu: Tham gia hạ gục 8 lần. Phần thưởng: Xẻng Vàng."
+    },
+    "156": {
+      "description": "Yêu cầu: Sở hữu Mũ Phù Thủy Rabadon và Đồng Hồ Cát Zhonya. Phần thưởng: Nhận Mũ Phù Thủy Wooglet.",
+      "displayName": "Nhiệm Vụ: Mũ Phù Thủy Wooglet",
+      "enabled": true,
+      "iconLarge": "Quest_WoogletsWitchcap_large.png",
+      "iconSmall": "Quest_WoogletsWitchcap_small.png",
+      "id": 156,
+      "name": "Quest_WoogletsWitchcap",
+      "rarity": 2,
+      "spellDataValues": {},
+      "tooltip": "Yêu cầu: Sở hữu Mũ Phù Thủy Rabadon và Đồng Hồ Cát Zhonya. Phần thưởng: Nhận Mũ Phù Thủy Wooglet."
+    },
+    "165": {
+      "description": "Các kỹ năng không phải Chiêu Cuối của bạn Tự Động hồi lại mỗi 10 giây.",
+      "displayName": "Tái Khởi Động",
+      "enabled": true,
+      "iconLarge": "Restart_large.png",
+      "iconSmall": "Restart_small.png",
+      "id": 165,
+      "name": "Restart",
+      "rarity": 1,
+      "spellDataValues": {
+        "CoolDown": 10
+      },
+      "tooltip": "Các kỹ năng không phải Chiêu Cuối của bạn Tự Động hồi lại mỗi 10 giây."
+    },
+    "166": {
+      "description": "Gây sát thương lên một kẻ địch cũng sẽ khiến đồng minh của kẻ đó nhận sát thương chuẩn tương đương 40% sát thương gây ra nếu chúng ở gần.",
+      "displayName": "Điện Lan",
+      "enabled": true,
+      "iconLarge": "ChainLightning_large.png",
+      "iconSmall": "ChainLightning_small.png",
+      "id": 166,
+      "name": "ChainLightning",
+      "rarity": 2,
+      "spellDataValues": {
+        "DamageMod": 0.4000000059604645,
+        "Range": 800
+      },
+      "tooltip": "Gây sát thương lên một kẻ địch cũng sẽ khiến đồng minh của kẻ đó nhận sát thương chuẩn tương đương 40% sát thương gây ra nếu chúng ở gần."
+    },
+    "170": {
+      "description": "Nhận 75 Tầm Đánh, giảm xuống còn 50 nếu là Tướng Đánh Xa.",
+      "displayName": "Lắp Kính Nhắm",
+      "enabled": true,
+      "iconLarge": "ScopedWeapons_large.png",
+      "iconSmall": "ScopedWeapons_small.png",
+      "id": 170,
+      "name": "ScopedWeapons",
+      "rarity": 0,
+      "spellDataValues": {
+        "MeleeRangeIncrease": 75,
+        "RangedRangeIncrease": 50
+      },
+      "tooltip": "Nhận 75 Tầm Đánh, giảm xuống còn 50 nếu là Tướng Đánh Xa."
+    },
+    "171": {
+      "description": "Nhận 15 Sức Mạnh Thích Ứng khi tham gia hạ gục.",
+      "displayName": "Phân Rã Năng Lượng",
+      "enabled": true,
+      "iconLarge": "Dematerialize_large.png",
+      "iconSmall": "Dematerialize_small.png",
+      "id": 171,
+      "name": "Dematerialize",
+      "rarity": 0,
+      "spellDataValues": {
+        "AdaptiveForce": 15,
+        "SecondPickBonus": 30
+      },
+      "tooltip": "Nhận 15 Sức Mạnh Thích Ứng khi tham gia hạ gục."
+    },
+    "172": {
+      "description": "Tàng Hình và tạo 4 bản sao khi xuống dưới 30% Máu.",
+      "displayName": "Phân Ảnh",
+      "enabled": true,
+      "iconLarge": "MirrorImage_large.png",
+      "iconSmall": "MirrorImage_small.png",
+      "id": 172,
+      "name": "MirrorImage",
+      "rarity": 0,
+      "spellDataValues": {
+        "AugmentCooldown": 30,
+        "CloneDuration": 8,
+        "HealthThreshold": 0.30000001192092896,
+        "StealthDuration": 1.25
+      },
+      "tooltip": "Tàng Hình và tạo 4 bản sao khi xuống dưới 30% Máu."
+    },
+    "174": {
+      "description": "Chiếu một tia laser về phía bạn đang hướng về, liên tục gây sát thương phép.",
+      "displayName": "Mắt Laser",
+      "enabled": true,
+      "iconLarge": "LaserEyes_large.png",
+      "iconSmall": "LaserEyes_small.png",
+      "id": 174,
+      "name": "LaserEyes",
+      "rarity": 2,
+      "spellDataValues": {
+        "ADRatio": 0.14000000059604645,
+        "ADRatioTooltip": 0.5600000023841858,
+        "APRatio": 0.09000000357627869,
+        "APRatioTooltip": 0.36000001430511475,
+        "LaserLength": 700,
+        "RectHalfWidth": 60
+      },
+      "tooltip": "Chiếu một tia laser về phía bạn đang hướng về, liên tục gây sát thương phép."
+    },
+    "175": {
+      "description": "You <healing>heal for 15%</healing> of the damage dealt by your partner.",
+      "displayName": "Parasitic Relationship",
+      "enabled": true,
+      "iconLarge": "ParasiticRelationship_large.png",
+      "iconSmall": "ParasiticRelationship_small.png",
+      "id": 175,
+      "name": "ParasiticRelationship",
+      "rarity": 1,
+      "spellDataValues": {
+        "HealPercent": 0.15000000596046448
+      },
+      "tooltip": "You <healing>heal for 15%</healing> of the damage dealt by your partner.<br><br>Healing this round: ?<br>Healing total: ?"
+    },
+    "176": {
+      "description": "Replace Summoner Flee with Mark.<br><br><rules>Mark throws a snowball that marks the first enemy hit and deals damage. <recast>Recast</recast> to dash to the marked enemy.</rules>",
+      "displayName": "Snowball Fight!",
+      "enabled": true,
+      "iconLarge": "SnowballFight_large.png",
+      "iconSmall": "SnowballFight_small.png",
+      "id": 176,
+      "name": "SnowballFight",
+      "rarity": 0,
+      "spellDataValues": {
+        "Cooldown": 6
+      },
+      "tooltip": "Replace Summoner Flee with Mark.<br><br><rules>Mark throws a snowball that marks the first enemy hit and deals damage. <recast>Recast</recast> to dash to the marked enemy.</rules>"
+    },
+    "177": {
+      "description": "Bạn sẽ tự động Hồi Sinh bản thân sau 2 giây và bạn có thể được Hồi Sinh thêm 1 lần nữa.",
+      "displayName": "Búp Bê Xây Tổ",
+      "enabled": true,
+      "iconLarge": "NestingDoll_large.png",
+      "iconSmall": "NestingDoll_small.png",
+      "id": 177,
+      "name": "NestingDoll",
+      "rarity": 2,
+      "spellDataValues": {
+        "ReviveArmTime": 2,
+        "ReviveDuration": 1.5,
+        "ReviveMod": 0.800000011920929,
+        "SecondReviveMod": 0.6398299932479858,
+        "SecondSizeMod": -0.4000000059604645,
+        "SelfReviveTimerModMax": 0.5,
+        "SelfReviveTimerModMin": 0.4000000059604645,
+        "SizeMod": -0.20000000298023224
+      },
+      "tooltip": "Bạn sẽ tự động Hồi Sinh bản thân sau 2 giây và bạn có thể được Hồi Sinh thêm 1 lần nữa."
+    },
+    "180": {
+      "description": "Khi bắt đầu mỗi vòng đấu, nhận 3 Lá Chắn với mỗi 1 Sức Mạnh Phép Thuật.",
+      "displayName": "Siêu Trí Tuệ",
+      "enabled": true,
+      "iconLarge": "BigBrain_large.png",
+      "iconSmall": "BigBrain_small.png",
+      "id": 180,
+      "name": "BigBrain",
+      "rarity": 1,
+      "spellDataValues": {
+        "AP": 1,
+        "APRatio": 3,
+        "ShieldBase": 3
+      },
+      "tooltip": "Khi bắt đầu mỗi vòng đấu, nhận 3 Lá Chắn với mỗi 1 Sức Mạnh Phép Thuật."
+    },
+    "181": {
+      "description": "Đòn đánh gây thêm sát thương vật lý bằng 3.5% Máu tối đa.",
+      "displayName": "Đánh Nhừ Tử",
+      "enabled": true,
+      "iconLarge": "HeavyHitter_large.png",
+      "iconSmall": "HeavyHitter_small.png",
+      "id": 181,
+      "name": "HeavyHitter",
+      "rarity": 0,
+      "spellDataValues": {
+        "HealthPercent": 0.03500000014901161
+      },
+      "tooltip": "Đòn đánh gây thêm sát thương vật lý bằng 3.5% Máu tối đa."
+    },
+    "187": {
+      "description": "When you Flash, there is an explosion around you dealing <magicDamage>magic damage</magicDamage> and <status>Slowing</status> enemies hit. Additionally, Flash resets every round.",
+      "displayName": "Flashbang",
+      "enabled": true,
+      "iconLarge": "Flashbang_large.png",
+      "iconSmall": "Flashbang_small.png",
+      "id": 187,
+      "name": "Flashbang",
+      "rarity": 0,
+      "spellDataValues": {
+        "SlowAmount": 0.3499999940395355,
+        "SlowDuration": 1.25
+      },
+      "tooltip": "When you Flash, there is an explosion around you dealing <magicDamage>? magic damage</magicDamage> and <status>Slowing</status> by 35% for 1.25 seconds. Additionally, Flash resets every round.<br><br>Damage Dealt This Round: ?<br>Damage Dealt Total: ?"
+    },
+    "192": {
+      "description": "Requirement: <healing>Heal</healing> or prevent 2500 damage to allies.<br><br>Reward: Gain <attackSpeed>100% Attack Speed</attackSpeed>, and your Attacks deal additional <magicDamage>magic damage</magicDamage> equal to <healing>350% Heal/Shield Power</healing>.",
+      "displayName": "Quest: Angel of Retribution",
+      "enabled": true,
+      "iconLarge": "Quest_AngelOfRetribution_large.png",
+      "iconSmall": "Quest_AngelOfRetribution_small.png",
+      "id": 192,
+      "name": "Quest_AngelofRetribution",
+      "rarity": 1,
+      "spellDataValues": {
+        "AttackSpeed": 1,
+        "HealPowerToDamageConversion": 3.5,
+        "HealPowerToDamageTooltip": 350,
+        "RequirementAmount": 2500,
+        "Test": 100
+      },
+      "tooltip": "Requirement: <healing>Heal</healing> or prevent 2500 damage to allies.<br><br>Reward: Gain <attackSpeed>100% Attack Speed</attackSpeed>, and your Attacks deal additional <magicDamage>? magic damage</magicDamage> equal to <healing>350% Heal/Shield Power</healing>.<br><br>Damage Healed or Blocked: ?<br>Damage Dealt: ?"
+    },
+    "193": {
+      "description": "Stars orbit you at your Attack Range, dealing magic damage to enemies they pass through.",
+      "displayName": "Trung Tâm Vũ Trụ",
+      "enabled": true,
+      "iconLarge": "CenterOfTheUniverse_large.png",
+      "iconSmall": "CenterOfTheUniverse_small.png",
+      "id": 193,
+      "name": "CenterOfTheUniverse",
+      "rarity": 2,
+      "spellDataValues": {
+        "MissileWidth": 50
+      },
+      "tooltip": "Stars orbit you at your Attack Range, dealing magic damage to enemies they pass through."
+    },
+    "194": {
+      "description": "Gây sát thương bằng Chiêu Cuối sẽ Biến Hóa kẻ địch trong vài giây.",
+      "displayName": "Ma Pháp Mê Hoặc",
+      "enabled": true,
+      "iconLarge": "FeyMagic_large.png",
+      "iconSmall": "FeyMagic_small.png",
+      "id": 194,
+      "name": "FeyMagic",
+      "rarity": 2,
+      "spellDataValues": {
+        "PolyCooldown": 15,
+        "PolyDuration": 2,
+        "WEnemySlow": 60
+      },
+      "tooltip": "Gây sát thương bằng Chiêu Cuối sẽ Biến Hóa kẻ địch trong vài giây."
+    },
+    "195": {
+      "description": "Hóa tí hon, nhận thêm Tốc Độ Di Chuyển và gây thêm sát thương lên tướng dựa trên sự chênh lệch về kích thước giữa bạn và mục tiêu.",
+      "displayName": "Diệt Khổng Lồ",
+      "enabled": true,
+      "iconLarge": "GiantSlayer_large.png",
+      "iconSmall": "GiantSlayer_small.png",
+      "id": 195,
+      "name": "GiantSlayer",
+      "rarity": 2,
+      "spellDataValues": {
+        "LargeBonusDamage": 0.25,
+        "MedBonusDamage": 0.15000000596046448,
+        "MovespeedMod": 0.30000001192092896,
+        "SizeMod": 0.25,
+        "SmallBonusDamage": 0.10000000149011612,
+        "XLargeBonusDamage": 0.30000001192092896
+      },
+      "tooltip": "Hóa tí hon, nhận thêm Tốc Độ Di Chuyển và gây thêm sát thương lên tướng dựa trên sự chênh lệch về kích thước giữa bạn và mục tiêu."
+    },
+    "198": {
+      "description": "Hồi Máu hoặc Tạo Lá Chắn sẽ gây cộng dồn Thiêu Đốt vô hạn lên một kẻ địch ở gần.",
+      "displayName": "Hỏa Thiêng",
+      "enabled": true,
+      "iconLarge": "HolyFire_large.png",
+      "iconSmall": "HolyFire_small.png",
+      "id": 198,
+      "name": "HolyFire",
+      "rarity": 1,
+      "spellDataValues": {
+        "BurnDuration": 5,
+        "BurnPercentMax": 0.03999999910593033,
+        "BurnPercentMin": 0.009999999776482582,
+        "Cooldown": 1.5,
+        "Radius": 650
+      },
+      "tooltip": "Hồi Máu hoặc Tạo Lá Chắn sẽ gây cộng dồn Thiêu Đốt vô hạn lên một kẻ địch ở gần."
+    },
+    "200": {
+      "description": "Gain Darius's Passive <spellName>Hemorrhage</spellName>.<br><br><rules>Attacks and damaging Abilities cause the target to <keywordMajor>Hemorrhage</keywordMajor>, dealing <physicalDamage>? physical damage</physicalDamage> over 5 seconds, stacking up to 5 times.<br><br>Draven gains  <scaleAD>? Attack Damage</scaleAD> at 5 <keywordMajor>Hemorrhage</keywordMajor> stacks.</rules><br><br>",
+      "displayName": "Blood Brother",
+      "enabled": true,
+      "iconLarge": "BloodBrother_large.png",
+      "iconSmall": "BloodBrother_small.png",
+      "id": 200,
+      "name": "BloodBrother",
+      "rarity": 1,
+      "spellDataValues": {
+        "BleedDuration": 5,
+        "MaxStacks": 5,
+        "SecondsPerTick": 1.2599999904632568
+      },
+      "tooltip": "Gain Darius's Passive <spellName>Hemorrhage</spellName>.<br><br><rules>Attacks and damaging Abilities cause the target to <keywordMajor>Hemorrhage</keywordMajor>, dealing <physicalDamage>? physical damage</physicalDamage> over 5 seconds, stacking up to 5 times.<br><br>Draven gains  <scaleAD>? Attack Damage</scaleAD> at 5 <keywordMajor>Hemorrhage</keywordMajor> stacks.</rules><br><br>"
+    },
+    "204": {
+      "description": "When you gain permanent <keywordMajor>Stacks</keywordMajor> of an Ability, gain 75% more!",
+      "displayName": "Stackosaurus Rex",
+      "enabled": true,
+      "iconLarge": "StackosaurusRex_large.png",
+      "iconSmall": "StackosaurusRex_small.png",
+      "id": 204,
+      "name": "StackosaurusRex",
+      "rarity": 0,
+      "spellDataValues": {
+        "StackModifier": 0.75
+      },
+      "tooltip": "When you gain permanent <keywordMajor>Stacks</keywordMajor> of an Ability, gain 75% more!"
+    },
+    "205": {
+      "description": "Chuyển hóa Sức Mạnh Công Kích Cộng Thêm thành Sức Mạnh Phép Thuật. Nhận 15% Sức Mạnh Phép Thuật.",
+      "displayName": "THÍCH ỨNG",
+      "enabled": true,
+      "iconLarge": "ADAPt_large.png",
+      "iconSmall": "ADAPt_small.png",
+      "id": 205,
+      "name": "ADAPt",
+      "rarity": 0,
+      "spellDataValues": {
+        "APAmp": 0.15000000596046448,
+        "ConversionRate": 1.666659951210022,
+        "InverseRate": 0.6000000238418579
+      },
+      "tooltip": "Chuyển hóa Sức Mạnh Công Kích Cộng Thêm thành Sức Mạnh Phép Thuật. Nhận 15% Sức Mạnh Phép Thuật."
+    },
+    "206": {
+      "description": "Convert <scaleAP>Ability Power</scaleAP> to <scaleAD>Bonus Attack Damage</scaleAD>. Gain <scaleAD>15% Attack Damage</scaleAD>.",
+      "displayName": "escAPADe",
+      "enabled": true,
+      "iconLarge": "Escapade_large.png",
+      "iconSmall": "Escapade_small.png",
+      "id": 206,
+      "name": "escAPADe",
+      "rarity": 0,
+      "spellDataValues": {
+        "ADAmp": 0.15000000596046448,
+        "ConversionRate": 0.6000000238418579,
+        "InverseRate": 1.666659951210022
+      },
+      "tooltip": "Convert <scaleAP>Ability Power</scaleAP> to <scaleAD>Bonus Attack Damage</scaleAD> and gain <scaleAD>? Attack Damage</scaleAD>.<br><br>Current Conversion: ?<br><br><rules>Converts at a rate of <scaleAD>0.6 Attack Damage</scaleAD> per point of <scaleAP>Ability Power</scaleAP>.</rules>"
+    },
+    "207": {
+      "description": "Gain <spellName>Guerrilla Warfare</spellName>.<br><br><rules>After not moving for 0.75 seconds, turn <keywordStealth>Invisibile</keywordStealth> until you move. When you exit this <keywordStealth>Invisibility</keywordStealth>,your first hit deals bonus <magicDamage>magic damage</magicDamage> gain <attackSpeed>? Attack Speed and 100% <movementSpeed>decaying Move Speed</movementSpeed></attackSpeed>.</rules>",
+      "displayName": "Hold Very Still",
+      "enabled": true,
+      "iconLarge": "HoldVeryStill_large.png",
+      "iconSmall": "HoldVeryStill_small.png",
+      "id": 207,
+      "name": "HoldVeryStill",
+      "rarity": 0,
+      "spellDataValues": {
+        "ASDuration": 5,
+        "BonusDamage": 0.10000000149011612,
+        "BonusMS": 1,
+        "HoldStillDuration": 0.75
+      },
+      "tooltip": "Gain <spellName>Guerrilla Warfare</spellName><br><br><rules>After not moving for 0.75 seconds, turn <keywordStealth>Invisibile</keywordStealth> until you move. When you exit this <keywordStealth>Invisibility</keywordStealth>, gain <attackSpeed>? Attack Speed</attackSpeed> and <speed>100% decaying Movement Speed</speed> for 5 seconds. The next time you damage an enemy deal an additional <magicDamage>? magic damage</magicDamage>.</rules>"
+    },
+    "208": {
+      "description": "Thay thế phép bổ trợ Vọt Lẹ bằng Laser Không Kích. Sau một khoảng trễ, gọi xuống một laser không kích.",
+      "displayName": "Laser Không Kích",
+      "enabled": true,
+      "iconLarge": "OrbitalLaser_large.png",
+      "iconSmall": "OrbitalLaser_small.png",
+      "id": 208,
+      "name": "OrbitalLaser",
+      "rarity": 2,
+      "spellDataValues": {
+        "AOESize": 550,
+        "CastRange": 5500,
+        "DamagetoChampions": 0.30000001192092896,
+        "GroundDuration": 3,
+        "LaserDelay": 2.5,
+        "TickRate": 0.25
+      },
+      "tooltip": "Thay thế phép bổ trợ Vọt Lẹ bằng Laser Không Kích. Sau một khoảng trễ, gọi xuống một laser không kích."
+    },
+    "211": {
+      "description": "Sau khi thi triển Chiêu Cuối, đánh dấu án tử lên tất cả tướng địch.",
+      "displayName": "Đến Giờ Đồ Sát",
+      "enabled": true,
+      "iconLarge": "ItsKillingTime_large.png",
+      "iconSmall": "ItsKillingTime_small.png",
+      "id": 211,
+      "name": "ItsKillingTime",
+      "rarity": 1,
+      "spellDataValues": {
+        "Cooldown": 8,
+        "DamageStorePercentage": 0.4000000059604645,
+        "MarkDuration": 5,
+        "VFXHighDamageThreshold": 500
+      },
+      "tooltip": "Sau khi thi triển Chiêu Cuối, đánh dấu án tử lên tất cả tướng địch."
+    },
+    "213": {
+      "description": "Your <keywordMajor>Autocast</keywordMajor> Cooldowns are reduced by 2 seconds and benefit from your Ability Haste.",
+      "displayName": "Fully Automated",
+      "enabled": false,
+      "iconLarge": "FullyAutomated_large.png",
+      "iconSmall": "FullyAutomated_small.png",
+      "id": 213,
+      "name": "FullyAutomated",
+      "rarity": 0,
+      "spellDataValues": {
+        "AutocastFlatCDR": 2
+      },
+      "tooltip": "Your <keywordMajor>Autocast</keywordMajor> Cooldowns are reduced by 2 seconds and benefit from your Ability Haste."
+    },
+    "214": {
+      "description": "Your spin Abilities gain 30 Ability Haste and deal 30% more damage!",
+      "displayName": "Spin To Win",
+      "enabled": true,
+      "iconLarge": "SpinToWin_large.png",
+      "iconSmall": "SpinToWin_small.png",
+      "id": 214,
+      "name": "SpinToWin",
+      "rarity": 0,
+      "spellDataValues": {
+        "SpinDamageAmp": 0.30000001192092896,
+        "SpinHaste": 30
+      },
+      "tooltip": "Your spin Abilities gain 30 Ability Haste and deal 30% more damage!<br><br>Damage this round: ?<br>Damage this game: ?"
+    },
+    "215": {
+      "description": "Hồi Máu/Tạo Lá Chắn sẽ cho bạn Sức Mạnh Nguyền Rủa vĩnh viễn.",
+      "displayName": "Chúc Phúc Hắc Ám",
+      "enabled": true,
+      "iconLarge": "DarkBlessing_large.png",
+      "iconSmall": "DarkBlessing_small.png",
+      "id": 215,
+      "name": "DarkBlessing",
+      "rarity": 1,
+      "spellDataValues": {
+        "AbilityHasteRatio": 0.4000000059604645,
+        "BleedDuration": 5,
+        "Cooldown": 1.5,
+        "CurseCounter": 5,
+        "Radius": 25000
+      },
+      "tooltip": "Hồi Máu/Tạo Lá Chắn sẽ cho bạn Sức Mạnh Nguyền Rủa vĩnh viễn."
+    },
+    "216": {
+      "description": "Nhận 1 hào quang liên tục thu thập Sức Mạnh Nguyền Rủa vĩnh viễn từ mỗi tướng địch ở trong hào quang đó. Nhận Máu tối đa dựa trên Sức Mạnh Nguyền Rủa của bạn.",
+      "displayName": "Gieo Rắc Sợ Hãi",
+      "enabled": true,
+      "iconLarge": "Plaguebearer_large.png",
+      "iconSmall": "Plaguebearer_small.png",
+      "id": 216,
+      "name": "Dreadbringer",
+      "rarity": 2,
+      "spellDataValues": {
+        "BleedDuration": 5,
+        "CurseStacksPerTick": 1,
+        "MaxHealthRatio": 4,
+        "Range": 500,
+        "TickCadence": 0.25
+      },
+      "tooltip": "Nhận 1 hào quang liên tục thu thập Sức Mạnh Nguyền Rủa vĩnh viễn từ mỗi tướng địch ở trong hào quang đó. Nhận Máu tối đa dựa trên Sức Mạnh Nguyền Rủa của bạn."
+    },
+    "217": {
+      "description": "Đòn đánh lên tướng địch sẽ cho vĩnh viễn Sức Mạnh Nguyền Rủa.",
+      "displayName": "Bàn Tay Tử Thần",
+      "enabled": true,
+      "iconLarge": "Deathtouch_large.png",
+      "iconSmall": "Deathtouch_small.png",
+      "id": 217,
+      "name": "Deathtouch",
+      "rarity": 1,
+      "spellDataValues": {
+        "AttackSpeedRatio": 0.0010000000474974513,
+        "BleedDuration": 5,
+        "CurseCounter": 2,
+        "OnHitDamageRatio": 0.30000001192092896,
+        "PercentMaxHPDamagePer5Seconds": 0.029999999329447746
+      },
+      "tooltip": "Đòn đánh lên tướng địch sẽ cho vĩnh viễn Sức Mạnh Nguyền Rủa."
+    },
+    "218": {
+      "description": "<status>Immobilizing</status> enemy champions grants you permanent <keywordMajor>Cursed Power</keywordMajor>. Gain <armor>Armor</armor> and <magicresistance>Magic Resistance</magicresistance> based on your <keywordMajor>Cursed Power</keywordMajor>.<br><br>The max <keywordMajor>Cursed Power</keywordMajor> you can gain per round scales with total <keywordMajor>Curse</keywordMajor> sources between you and your ally.",
+      "displayName": "Desecrator",
+      "enabled": true,
+      "iconLarge": "Desecrator_large.png",
+      "iconSmall": "Desecrator_small.png",
+      "id": 218,
+      "name": "Desecrator",
+      "rarity": 0,
+      "spellDataValues": {
+        "ArmorMRRatio": 0.25,
+        "BleedDuration": 5,
+        "CurseCounter": 10,
+        "PercentMaxHPDamagePer5Seconds": 0.05000000074505806
+      },
+      "tooltip": "<status>Immobilizing</status> enemy champions grants you 10 <keywordMajor>Cursed Power</keywordMajor>.<br><br>Gain <armor>? Armor</armor> and <magicresistance>? Magic Resistance</magicresistance> (25% of your <keywordMajor>Cursed Power</keywordMajor>).<br><br>You can gain a maximum of ? <keywordMajor>Cursed Power</keywordMajor> per round. Increases by ? for each <keywordMajor>Curse</keywordMajor> source between you and your ally."
+    },
+    "219": {
+      "description": "Đánh trúng tướng địch bằng kỹ năng sẽ vĩnh viễn cho bạn Sức Mạnh Nguyền Rủa. Nhận Sức Mạnh Thích Ứng dựa trên Sức Mạnh Nguyền Rủa của bạn.",
+      "displayName": "Điềm Gở",
+      "enabled": true,
+      "iconLarge": "Doomsayer_large.png",
+      "iconSmall": "Doomsayer_small.png",
+      "id": 219,
+      "name": "Doomsayer",
+      "rarity": 2,
+      "spellDataValues": {
+        "AdaptiveForceRatio": 1.25,
+        "BleedDuration": 5,
+        "Cooldown": 3,
+        "CurseCounter": 2,
+        "PercentMaxHPDamagePer5Seconds": 0.029999999329447746
+      },
+      "tooltip": "Đánh trúng tướng địch bằng kỹ năng sẽ vĩnh viễn cho bạn Sức Mạnh Nguyền Rủa. Nhận Sức Mạnh Thích Ứng dựa trên Sức Mạnh Nguyền Rủa của bạn."
+    },
+    "220": {
+      "description": "Khi bạn Tấn Công, bắn ra thêm 5 đường đạn, mỗi đường đạn gây sát thương vật lý dựa trên khoảng cách đã bay.",
+      "displayName": "Xả Đạn Hàng Loạt",
+      "enabled": true,
+      "iconLarge": "FanTheHammer_large.png",
+      "iconSmall": "FanTheHammer_small.png",
+      "id": 220,
+      "name": "FanTheHammer",
+      "rarity": 2,
+      "spellDataValues": {
+        "AdditionalBolts": 5,
+        "Cooldown": 5,
+        "MaxDamageAmp": 0.5,
+        "MaxDamageAmpDistance": 750,
+        "OnHitRatio": 0.20000000298023224
+      },
+      "tooltip": "Khi bạn Tấn Công, bắn ra thêm 5 đường đạn, mỗi đường đạn gây sát thương vật lý dựa trên khoảng cách đã bay."
+    },
+    "221": {
+      "description": "Dashing or Blinking applies a <keywordMajor>Burn</keywordMajor> to a nearby enemy that deals damage over time, stacking infinitely.",
+      "displayName": "Trailblazer",
+      "enabled": true,
+      "iconLarge": "Trailblazer_large.png",
+      "iconSmall": "Trailblazer_small.png",
+      "id": 221,
+      "name": "Trailblazer",
+      "rarity": 0,
+      "spellDataValues": {
+        "BurnDuration": 5,
+        "BurnPercent": 0.03999999910593033,
+        "Radius": 650,
+        "SpellIDCD": 1.5
+      },
+      "tooltip": "When you Dash or Blink, <keywordMajor>Burn</keywordMajor> a nearby enemy for <magicDamage>4% max Health magic damage</magicDamage> over 5 seconds.<br><br>Damage dealt this round: ?<br>Damage dealt this game: ?"
+    },
+    "222": {
+      "description": "Hiệu lực của Hoa Sức Mạnh mạnh hơn 25% và được chia sẻ.",
+      "displayName": "Thành Quả Lao Động",
+      "enabled": true,
+      "iconLarge": "Fruitarian_large.png",
+      "iconSmall": "Fruitarian_small.png",
+      "id": 222,
+      "name": "FruitsOfYourLabor",
+      "rarity": 0,
+      "spellDataValues": {
+        "AmpAmount": 0.25,
+        "AmpAmountTooltip": 25,
+        "Duration": 2,
+        "MSBoost": 0.4000000059604645
+      },
+      "tooltip": "Hiệu lực của Hoa Sức Mạnh mạnh hơn 25% và được chia sẻ."
+    },
+    "223": {
+      "description": "Các Phép Bổ Trợ của bạn nhận thêm 1 lượt tích trữ.",
+      "displayName": "Cách Mạng Phép Bổ Trợ",
+      "enabled": true,
+      "iconLarge": "SummonerRevolution_large.png",
+      "iconSmall": "SummonerRevolution_small.png",
+      "id": 223,
+      "name": "SummonerRevolution",
+      "rarity": 1,
+      "spellDataValues": {
+        "CooldownBetweenCasts": 3
+      },
+      "tooltip": "Các Phép Bổ Trợ của bạn nhận thêm 1 lượt tích trữ."
+    },
+    "224": {
+      "description": "Nhận 1 cộng dồn khi tham gia hạ gục. Mỗi 5 cộng dồn, nở ra thành Gói Trang Bị Kim Cương và 1 lượt đổi cộng thêm.",
+      "displayName": "Trứng Tối Thượng",
+      "enabled": true,
+      "iconLarge": "Quest_PrismaticEgg_large.png",
+      "iconSmall": "Quest_PrismaticEgg_small.png",
+      "id": 224,
+      "name": "PrismaticEgg",
+      "rarity": 2,
+      "spellDataValues": {
+        "KillStackCredit": 1,
+        "RequiredKillCount": 5,
+        "RerollsToGrant": 1
+      },
+      "tooltip": "Nhận 1 cộng dồn khi tham gia hạ gục. Mỗi 5 cộng dồn, nở ra thành Gói Trang Bị Kim Cương và 1 lượt đổi cộng thêm."
+    },
+    "225": {
+      "description": "Khi bạn tung Đòn Đánh, bắn ra một tia đạn gây 40% sát thương và các hiệu ứng OnHit với 40% hiệu lực.",
+      "displayName": "Vũ Khí Hạng Nhẹ",
+      "enabled": true,
+      "iconLarge": "DualWield_large.png",
+      "iconSmall": "DualWield_small.png",
+      "id": 225,
+      "name": "DualWield",
+      "rarity": 2,
+      "spellDataValues": {
+        "AttackReduction": 0.4000000059604645,
+        "AttackSpeed": 0.25,
+        "OnHitMod": 0.4000000059604645,
+        "SecondMissileDelay": 0.15000000596046448
+      },
+      "tooltip": "Khi bạn tung Đòn Đánh, bắn ra một tia đạn gây 40% sát thương và các hiệu ứng OnHit với 40% hiệu lực."
+    },
+    "226": {
+      "description": "Nhận 2 Gói Trang Bị Chỉ Số!",
+      "displayName": "Tăng Chỉ Số!",
+      "enabled": true,
+      "iconLarge": "Stats_large.png",
+      "iconSmall": "Stats_small.png",
+      "id": 226,
+      "name": "Stats",
+      "rarity": 0,
+      "spellDataValues": {
+        "AmountOfStatAnvils": 2
+      },
+      "tooltip": "Nhận 2 Gói Trang Bị Chỉ Số!"
+    },
+    "227": {
+      "description": "Nhận 3 Gói Trang Bị Chỉ Số!",
+      "displayName": "Bội Thu Chỉ Số!",
+      "enabled": true,
+      "iconLarge": "StatsOnStats_large.png",
+      "iconSmall": "StatsOnStats_small.png",
+      "id": 227,
+      "name": "StatsOnStats",
+      "rarity": 1,
+      "spellDataValues": {
+        "AmountOfStatAnvils": 3
+      },
+      "tooltip": "Nhận 3 Gói Trang Bị Chỉ Số!"
+    },
+    "228": {
+      "description": "Gain 4 Stat Anvils!",
+      "displayName": "Stats on Stats on Stats!",
+      "enabled": true,
+      "iconLarge": "StatsOnStatsOnStats_large.png",
+      "iconSmall": "StatsOnStatsOnStats_small.png",
+      "id": 228,
+      "name": "StatsOnStatsOnStats",
+      "rarity": 2,
+      "spellDataValues": {
+        "AmountOfStatAnvils": 4
+      },
+      "tooltip": "Gain 4 Stat Anvils!"
+    },
+    "229": {
+      "description": "Instantly sell all your non-quest items for 100% of their direct buy price. Great for all those discounted anvils.",
+      "displayName": "Fire Sale",
+      "enabled": true,
+      "iconLarge": "FireSale_large.png",
+      "iconSmall": "FireSale_small.png",
+      "id": 229,
+      "name": "FireSale",
+      "rarity": 0,
+      "spellDataValues": {
+        "BootsStarterSellValue": 500,
+        "LegendarySellValue": 2500,
+        "PrismaticSellValue": 3750,
+        "SellValueTooltip": 100
+      },
+      "tooltip": "Instantly sell all your non-quest items for 100% of their direct buy price. Great for all those discounted anvils."
+    },
+    "230": {
+      "description": "On your Attack Timer, automatically Attack the nearest enemy with no windup. Your Attacks are also replaced with missiles that hit all surrounding enemies, and every third missile deals 150% damage.<br><br><rules>You may still manually Attack Plants and Traps.</rules>",
+      "displayName": "Bullet Heaven",
+      "enabled": false,
+      "iconLarge": "BulletHeaven_large.png",
+      "iconSmall": "BulletHeaven_small.png",
+      "id": 230,
+      "name": "BulletHeaven",
+      "rarity": 2,
+      "spellDataValues": {
+        "BigOneDamageMultiplier": 1.5,
+        "ExplosionRadius": 200,
+        "ExplosionRadiusBig": 300,
+        "Range": 1450
+      },
+      "tooltip": "On your Attack Timer, automatically Attack the nearest enemy with no windup. Your Attacks are also replaced with missiles that hit all surrounding enemies, and every third missile deals 150% damage.<br><br><rules>You may still manually Attack Plants and Traps.</rules>"
+    },
+    "231": {
+      "description": "Tự Động Thi Triển một ánh sáng bảo hộ về phía đồng minh, Tạo Lá Chắn.",
+      "displayName": "Ánh Sáng Hộ Vệ",
+      "enabled": true,
+      "iconLarge": "LightWarden_large.png",
+      "iconSmall": "LightWarden_small.png",
+      "id": 231,
+      "name": "LightWarden",
+      "rarity": 1,
+      "spellDataValues": {
+        "Cooldown": 8,
+        "ShieldDuration": 2.5
+      },
+      "tooltip": "Tự Động Thi Triển một ánh sáng bảo hộ về phía đồng minh, Tạo Lá Chắn."
+    },
+    "232": {
+      "description": "Every few seconds <keywordMajor>Autocast</keywordMajor> a burst slime from your body, dealing <magicDamage>magic damage</magicDamage> to nearby enemies. If you hit a champion, secrete a blob that heals you when walked over.",
+      "displayName": "Slime Time",
+      "enabled": true,
+      "iconLarge": "SlimeTime_large.png",
+      "iconSmall": "SlimeTime_small.png",
+      "id": 232,
+      "name": "SlimeTime",
+      "rarity": 0,
+      "spellDataValues": {
+        "Cooldown": 7,
+        "Radius": 450
+      },
+      "tooltip": "Every 7 seconds <keywordMajor>Autocast</keywordMajor> a burst slime from your body, dealing <magicDamage>? plus ? max Health magic damage</magicDamage> to nearby enemies. If you hit a champion, secrete a blob nearby. Walking over the blob restores <healing>? Health</healing>, while enemies destroy the blob."
+    },
+    "233": {
+      "description": "Thay thế phép bổ trợ Vọt Lẹ bằng một Chiêu Cuối ngẫu nhiên.",
+      "displayName": "Xổ Số Chiêu Cuối",
+      "enabled": true,
+      "iconLarge": "UltimateRevolution_large.png",
+      "iconSmall": "UltimateRevolution_small.png",
+      "id": 233,
+      "name": "UltimateRoulette",
+      "rarity": 2,
+      "spellDataValues": {
+        "Cooldown": 6
+      },
+      "tooltip": "Thay thế phép bổ trợ Vọt Lẹ bằng một Chiêu Cuối ngẫu nhiên."
+    },
+    "234": {
+      "description": "Nhận 1000 vàng và giảm giá của tất cả các gói trang bị.",
+      "displayName": "Gói Trang Bị Đánh Cược",
+      "enabled": true,
+      "iconLarge": "ThiefsGloves_large.png",
+      "iconSmall": "ThiefsGloves_small.png",
+      "id": 234,
+      "name": "GambaAnvil",
+      "rarity": 2,
+      "spellDataValues": {
+        "GoldBonus": 1000,
+        "LegendaryCostReduction": -500,
+        "LegendaryGoldBasisDiscount": 1000,
+        "PrismaticCostReduction": -1500,
+        "PrismaticGoldBasisDiscount": 1250,
+        "StatCostReduction": -150
+      },
+      "tooltip": "Nhận 1000 vàng và giảm giá của tất cả các gói trang bị."
+    },
+    "236": {
+      "description": "When you exit stealth explode for <magicDamage>? Magic Damage</magicDamage>, your clones and traps will do the same on death.",
+      "displayName": "Trickster Demon",
+      "enabled": true,
+      "iconLarge": "TricksterDemon_large.png",
+      "iconSmall": "TricksterDemon_small.png",
+      "id": 236,
+      "name": "TricksterDemon",
+      "rarity": 1,
+      "spellDataValues": {
+        "APRatio": 0.6000000238418579,
+        "BaseDamage": 100,
+        "Radius": 300,
+        "bonusADRatio": 0.4000000059604645
+      },
+      "tooltip": "When you exit stealth explode for <magicDamage>? Magic Damage</magicDamage>, your clones and traps will do the same on death.<br><br>Damage Dealt this round: ?<br>Damage Dealt total: ?"
+    },
+    "237": {
+      "description": "Gain a random Gold Augment.",
+      "displayName": "Transmute: Gold",
+      "enabled": true,
+      "iconLarge": "TransmuteGold_large.png",
+      "iconSmall": "TransmuteGold_small.png",
+      "id": 237,
+      "name": "TransmuteGold",
+      "rarity": 0,
+      "spellDataValues": {},
+      "tooltip": "Gain a random Gold Augment."
+    },
+    "238": {
+      "description": "Gain a random Prismatic Augment.",
+      "displayName": "Transmute: Prismatic",
+      "enabled": true,
+      "iconLarge": "TransmutePrismatic_large.png",
+      "iconSmall": "TransmutePrismatic_small.png",
+      "id": 238,
+      "name": "TransmutePrismatic",
+      "rarity": 1,
+      "spellDataValues": {},
+      "tooltip": "Gain a random Prismatic Augment."
+    },
+    "239": {
+      "description": "Every round this <keyword>mutates</keyword> into one of your ally's augments.<br><br><rules>Only mutates into augments you could roll.</rules>",
+      "displayName": "Symbiotic Mutation",
+      "enabled": true,
+      "iconLarge": "SymbioticMutation_large.png",
+      "iconSmall": "SymbioticMutation_small.png",
+      "id": 239,
+      "name": "SymbioticMutation",
+      "rarity": 1,
+      "spellDataValues": {},
+      "tooltip": "Every round this <keyword>mutates</keyword> into one of your ally's augments.<br><br><rules>Only mutates into augments you could roll.</rules>"
+    },
+    "240": {
+      "description": "Every round this <keyword>mutates</keyword> into one of your opponent's augments.<br><br><rules>Only mutates into augments you could roll.</rules>",
+      "displayName": "Parasitic Mutation",
+      "enabled": true,
+      "iconLarge": "ParasiticMutation_large.png",
+      "iconSmall": "ParasiticMutation_small.png",
+      "id": 240,
+      "name": "ParasiticMutation",
+      "rarity": 0,
+      "spellDataValues": {},
+      "tooltip": "Every round this <keyword>mutates</keyword> into one of your opponent's augments.<br><br><rules>Only mutates into augments you could roll.</rules>"
+    },
+    "241": {
+      "description": "Ngay lập tức nhận được 3 mũ, và giảm giá Nước Cappa.",
+      "displayName": "Ăn Ba",
+      "enabled": true,
+      "iconLarge": "HatTrick_large.png",
+      "iconSmall": "HatTrick_small.png",
+      "id": 241,
+      "name": "HatTrick",
+      "rarity": 1,
+      "spellDataValues": {
+        "Cooldown": 3,
+        "HatTrickPriceReduction": 350,
+        "HatsToGrant": 3,
+        "LowHealthThreshold": 0.30000001192092896,
+        "MovespeedBoostPercent": 0.3499999940395355,
+        "MovespeedShieldPercent": 0.75,
+        "ShieldDuration": 3
+      },
+      "tooltip": "Ngay lập tức nhận được 3 mũ, và giảm giá Nước Cappa."
+    },
+    "242": {
+      "description": "Juices grant you and your teammate additional effects.<br><br>Buff juices cost 50% less.",
+      "displayName": "Juice Press",
+      "enabled": true,
+      "iconLarge": "JuicePress_large.png",
+      "iconSmall": "JuicePress_small.png",
+      "id": 242,
+      "name": "JuicePress",
+      "rarity": 0,
+      "spellDataValues": {
+        "BonusHats": 1,
+        "JuiceAmp": 0.5,
+        "PowerJuicePercentPen": 0.15000000596046448,
+        "PriceReduction": 0.5,
+        "SpeedJuiceMSBoost": 0.20000000298023224,
+        "VitalityJuiceHealShieldPower": 0.25
+      },
+      "tooltip": "Your team gains additional effects from juices and buff juices cost 50% less.<br><br>Juice of Power: 15% <scaleAD>Armor</scaleAD> or <scaleAP>Magic Pen</scaleAP><br>Juice of Vitality: 25% <healing>Healing and Shield Power</healing><br>Juice of Haste: 20% <speed>Movement Speed</speed><br>Cappa Juice: 1 additional hats."
+    },
+    "243": {
+      "description": "Nhận 2 Nâng Cấp ngẫu nhiên.",
+      "displayName": "Chuyển Đổi: Hỗn Loạn",
+      "enabled": true,
+      "iconLarge": "TransmuteChaos_large.png",
+      "iconSmall": "TransmuteChaos_small.png",
+      "id": 243,
+      "name": "TransmuteChaos",
+      "rarity": 2,
+      "spellDataValues": {
+        "Augment1GoldChance": 70,
+        "Augment1SilverChance": 30,
+        "Augment2GoldChance": 70,
+        "Augment2SilverChance": 30
+      },
+      "tooltip": "Nhận 2 Nâng Cấp ngẫu nhiên."
+    },
+    "250": {
+      "description": "Tốc Độ Đánh cố định là 1. Tốc Độ Đánh cộng thêm chuyển hóa thành SMCK.",
+      "displayName": "Chậm Và Chắc",
+      "enabled": true,
+      "iconLarge": "SlowAndSteady_large.png",
+      "iconSmall": "SlowAndSteady_small.png",
+      "id": 250,
+      "name": "SlowAndSteady",
+      "rarity": 1,
+      "spellDataValues": {
+        "ASMultiplier": 75,
+        "StaticRatio": 1
+      },
+      "tooltip": "Tốc Độ Đánh cố định là 1. Tốc Độ Đánh cộng thêm chuyển hóa thành SMCK."
+    },
+    "251": {
+      "description": "30% sát thương phải chịu ngay sẽ gây thương tổn dần dần.",
+      "displayName": "Vô Cảm Trước Đau Đớn",
+      "enabled": true,
+      "iconLarge": "NumbToPain_large.png",
+      "iconSmall": "NumbToPain_small.png",
+      "id": 251,
+      "name": "NumbToPain",
+      "rarity": 0,
+      "spellDataValues": {
+        "BleedDuration": 6,
+        "MeleeReduction": 0.30000001192092896,
+        "RangedReduction": 0.15000000596046448
+      },
+      "tooltip": "30% sát thương phải chịu ngay sẽ gây thương tổn dần dần."
+    },
+    "301": {
+      "description": "Triệu hồi một ngôi sao hộ mệnh giúp bạn và đồng đội trở nên Bất Tử.",
+      "displayName": "Thần Linh Ban Phước",
+      "enabled": true,
+      "iconLarge": "SlowActingPainkillers_large.png",
+      "iconSmall": "SlowActingPainkillers_small.png",
+      "id": 301,
+      "name": "DivineIntervention",
+      "rarity": 1,
+      "spellDataValues": {
+        "BaseCD": 35,
+        "InitalDelay": 12,
+        "InvulnerabilityDuration": 2.5,
+        "Radius": 400,
+        "WarningDelay": 2.5
+      },
+      "tooltip": "Triệu hồi một ngôi sao hộ mệnh giúp bạn và đồng đội trở nên Bất Tử."
+    },
+    "302": {
+      "description": "After 2 rounds, gain a bonus <keywordMajor>Silver Augment</keywordMajor>.",
+      "displayName": "Sacrifice: For Silver",
+      "enabled": true,
+      "iconLarge": "GoHSacrificeFor_large.png",
+      "iconSmall": "GoHSacrificeFor_small.png",
+      "id": 302,
+      "name": "GoHSacrificeForSilver",
+      "rarity": 0,
+      "spellDataValues": {
+        "RoundCountCap": 2
+      },
+      "tooltip": "After 2 rounds, gain a bonus <keywordMajor>Silver Augment</keywordMajor>.<br><br>Rounds Remaining: ?"
+    },
+    "303": {
+      "description": "Sacrifice <lifeSteal>25% of your current health</lifeSteal>. <br><br>After 4 rounds, gain a bonus <keywordMajor>Gold Augment</keywordMajor> and restore your health.",
+      "displayName": "Sacrifice: For Gold",
+      "enabled": true,
+      "iconLarge": "GoHSacrificeForGold_large.png",
+      "iconSmall": "GoHSacrificeFor_small.png",
+      "id": 303,
+      "name": "GoHSacrificeForGold",
+      "rarity": 1,
+      "spellDataValues": {
+        "HealthReduction": 0.25,
+        "RoundCountCap": 4
+      },
+      "tooltip": "Sacrifice <lifeSteal>25% of your current health</lifeSteal>. <br><br>After 4 rounds, gain a bonus <keywordMajor>Gold Augment</keywordMajor> and restore your health.<br><br>Rounds Remaining: ?"
+    },
+    "304": {
+      "description": "Hy sinh 50% máu hiện tại của bạn. Sau 7 vòng đấu, nhận thêm một Nâng Cấp Kim Cương.",
+      "displayName": "Hy Sinh: Vì Kim Cương",
+      "enabled": true,
+      "iconLarge": "GoHSacrificeForPrismatic_large.png",
+      "iconSmall": "GoHSacrificeFor_small.png",
+      "id": 304,
+      "name": "GoHSacrificeForPrismatic",
+      "rarity": 2,
+      "spellDataValues": {
+        "HealthReduction": 0.5,
+        "RoundCountCap": 7
+      },
+      "tooltip": "Hy sinh 50% máu hiện tại của bạn. Sau 7 vòng đấu, nhận thêm một Nâng Cấp Kim Cương."
+    },
+    "305": {
+      "description": "Nhận 50 Tốc Độ Di Chuyển và 40% Kháng Làm Chậm.",
+      "displayName": "Ngày Tập Chân",
+      "enabled": true,
+      "iconLarge": "LegDay_large.png",
+      "iconSmall": "LegDay_small.png",
+      "id": 305,
+      "name": "LegDay",
+      "rarity": 0,
+      "spellDataValues": {
+        "MovementSpeed": 50,
+        "SlowResist": 0.4000000059604645
+      },
+      "tooltip": "Nhận 50 Tốc Độ Di Chuyển và 40% Kháng Làm Chậm."
+    },
+    "306": {
+      "description": "Gain the <spellName>Parry</spellName> Summoner Spell<br><br><spellName>Parry</spellName><br><rules>Block the first instance of damage and return a damaging projectile. If it's a CC effect, the projectile will stun.</rules>",
+      "displayName": "Parry",
+      "enabled": false,
+      "iconLarge": "DontBlink_large.png",
+      "iconSmall": "DontBlink_small.png",
+      "id": 306,
+      "name": "Parry",
+      "rarity": 0,
+      "spellDataValues": {
+        "ADRatio": 1.5,
+        "APRatio": 1,
+        "BaseDamage": 200,
+        "CooldownPerCast": 1,
+        "DefenseDuration": 1.25,
+        "StunDuration": 1.5
+      },
+      "tooltip": "Enter <status>Parry</status> for 1.25 second, parrying all non-periodic incoming damage, disables, negative effects and sends a projectile towards them if attacked, dealing <scaleAP>? magic damage</scaleAP>. This will trigger a 1.5s <status>Stun</status> if the damage instance blocked was an <status>Immobilizing</status> effect.<br><br>"
+    },
+    "307": {
+      "description": "Every 4th Attack, your next attack will sleep the target for 1.75s. A target can only be slept once per 5 seconds.",
+      "displayName": "Sleep Dart",
+      "enabled": false,
+      "iconLarge": "ComboMaster_large.png",
+      "iconSmall": "ComboMaster_small.png",
+      "id": 307,
+      "name": "SleepDart",
+      "rarity": 1,
+      "spellDataValues": {
+        "BreakDamageBase": 50,
+        "BrushLinger": 1.5,
+        "DrowsyDuration": 1.5,
+        "ImpactDamage": 25,
+        "InitialSlow": -0.10000000149011612,
+        "SleepDuration": 2,
+        "SleepLockout": 8
+      },
+      "tooltip": "Whenever you enter brush, your next attack will <status>Sleep</status> the target for 2s. A target can only be put to <status>Sleep</status> once per 8 seconds."
+    },
+    "308": {
+      "description": "Tạo ra ba ngọn lửa xoay tròn quanh bạn và tấn công kẻ địch.",
+      "displayName": "Lửa Hồ Ly",
+      "enabled": true,
+      "iconLarge": "Firfox_large.png",
+      "iconSmall": "Firfox_small.png",
+      "id": 308,
+      "name": "Firefox",
+      "rarity": 0,
+      "spellDataValues": {
+        "AcquisitionRange": 550,
+        "BaseDamage": 20,
+        "BonusAcquisitionRange": 725,
+        "Cooldown": 7,
+        "FlameDuration": 2.5,
+        "InitialDelay": 0.25,
+        "MinionBonusDamageMultiplier": 2,
+        "MinionBonusDamageThreshold": 0.20000000298023224,
+        "MovementSpeed": 0.4000000059604645,
+        "MovementSpeedDuration": 2,
+        "OrbitRadius": 150,
+        "RepeatDamageMod": 0.30000001192092896,
+        "SecondaryDelay": 0.4000000059604645
+      },
+      "tooltip": "Tạo ra ba ngọn lửa xoay tròn quanh bạn và tấn công kẻ địch."
+    },
+    "309": {
+      "description": "<keywordMajor>Autocast</keywordMajor>: <br>Periodically throws an axe at the nearest opponent, dealing damage, slowing, and shredding their armor and magic resist. The cooldown is reduced if the axe is picked up.",
+      "displayName": "And My Axe!",
+      "enabled": true,
+      "iconLarge": "AndMyAxe_large.png",
+      "iconSmall": "AndMyAxe_small.png",
+      "id": 309,
+      "name": "AndMyAxe",
+      "rarity": 1,
+      "spellDataValues": {
+        "AutoCastRange": 950,
+        "BaseDamage": 10,
+        "CDIfPickedUp": 1.5,
+        "Cooldown": 12,
+        "DebuffDuration": 4,
+        "ShredAmount": 0.20000000298023224,
+        "SlowAmount": 0.4000000059604645,
+        "SlowDuration": 1.5
+      },
+      "tooltip": "<keywordMajor>Autocast</keywordMajor>: Throws an axe at the nearest opponent every 12s, dealing ? adaptive damage, <status>Slowing</status> the target for 40% for 1.5s, and shredding <scaleArmor>20% Armor</scaleArmor> and <scaleMR>Magic Resist</scaleMR> for 4 seconds. This cooldown is reduced to 1.5s (%i:cooldown%) if you pick up the axe.<br><br>Damage Dealt This Round: ?<br>Damage Dealt Total: ?<br>"
+    },
+    "310": {
+      "description": "Gain <spellName>Deceive</spellName> Summoner Spell.<br>Gain <spellName>Backstab</spellName> Passive.<br><br>When you die, spawn an exploding box that deals a large amount of <trueDamage>true damage</trueDamage> and <status>Fear</status> nearby enemies.",
+      "displayName": "Clown College",
+      "enabled": true,
+      "iconLarge": "ClownCollege_large.png",
+      "iconSmall": "ClownCollege_small.png",
+      "id": 310,
+      "name": "ClownCollege",
+      "rarity": 2,
+      "spellDataValues": {
+        "BaseDamage": 100,
+        "CastRange": 400,
+        "ExtraAATime": 1,
+        "FearDamage": 0.25,
+        "FearDuration": 1,
+        "FearRadius": 350,
+        "PseudoCastTime": 0.125,
+        "StealthDuration": 3
+      },
+      "tooltip": "<spellName>Backstab</spellName>: You deal ? <physicalDamage>bonus physical damage</physicalDamage> when striking from behind.<br><br><spellName>Deceive</spellName>: You teleport and become <keywordStealth>Invisible</keywordStealth> for 3 seconds. Your next Attack while <keywordStealth>Invisible</keywordStealth> deals an additional <physicalDamage>? physical damage</physicalDamage>. If striking from behind, this Attack critically strikes for ? damage.<br><br><spellName>Hallucinate: Death</spellName>: On death, deal <trueDamage>25% maximum Health true damage</trueDamage> and fear for 1s around you."
+    },
+    "311": {
+      "description": "Năng Lượng tiêu hao tăng gấp đôi. Chỉ số gia tăng dựa trên Năng Lượng tối đa.",
+      "displayName": "Tràn Trề",
+      "enabled": true,
+      "iconLarge": "Overflow_large.png",
+      "iconSmall": "Overflow_small.png",
+      "id": 311,
+      "name": "Overflow",
+      "rarity": 1,
+      "spellDataValues": {
+        "InitialAmpPercent": 10
+      },
+      "tooltip": "Năng Lượng tiêu hao tăng gấp đôi. Chỉ số gia tăng dựa trên Năng Lượng tối đa."
+    },
+    "312": {
+      "description": "Gain <spellName>Time Stop</spellName> Summoner Spell.<br><br><rules><spellName>Time Stop</spellName>: ALL nearby champions are put in <status>Stasis</status>. The <status>Stasis</status> is shorter on you, and during it you Heal based on missing Health.</rules>",
+      "displayName": "We'll Be Right Back",
+      "enabled": true,
+      "iconLarge": "WellBeRightBack_large.png",
+      "iconSmall": "WellBeRightBack_small.png",
+      "id": 312,
+      "name": "WellBeRightBack",
+      "rarity": 1,
+      "spellDataValues": {
+        "HealAmountPercent": 0.4000000059604645,
+        "Range": 600,
+        "SelfDuration": 1.75,
+        "StasisDuration": 2.5
+      },
+      "tooltip": "<spellName>Time Stop</spellName>: All nearby champions are put in <status>Stasis</status> for 2.5 seconds, or 1.75 seconds for you. During which you restore <healing>40% missing Health</healing>."
+    },
+    "313": {
+      "description": "Nhận 15% kích cỡ gia tăng và 5% Máu cộng thêm cho mỗi mạng hạ gục.",
+      "displayName": "Động Cơ Đỡ Đòn",
+      "enabled": true,
+      "iconLarge": "Tank_Engine_Large.png",
+      "iconSmall": "Tank_Engine_Small.png",
+      "id": 313,
+      "name": "TankEngine",
+      "rarity": 1,
+      "spellDataValues": {
+        "MaxHPIncrement": 0.05000000074505806,
+        "SizeIncrement": 0.15000000596046448
+      },
+      "tooltip": "Nhận 15% kích cỡ gia tăng và 5% Máu cộng thêm cho mỗi mạng hạ gục."
+    },
+    "314": {
+      "description": "You can cast <spellName>Hijack</spellName> on your partner. Gain 50 Ultimate Haste.",
+      "displayName": "Unshackled",
+      "enabled": true,
+      "iconLarge": "Unshackled_Large.png",
+      "iconSmall": "Unshackled_Small.png",
+      "id": 314,
+      "name": "Unshackled",
+      "rarity": 1,
+      "spellDataValues": {
+        "MaxLevel": 3,
+        "UltimateHaste": 50
+      },
+      "tooltip": "You can cast <spellName>Hijack</spellName> on your partner. Gain 50 Ultimate Haste."
+    },
+    "317": {
+      "description": "Transmute all of your augments into random Prismatic augments.",
+      "displayName": "Pandora's Box",
+      "enabled": true,
+      "iconLarge": "Pandoras_Box_Large.png",
+      "iconSmall": "Pandoras_Box_Small.png",
+      "id": 317,
+      "name": "PandorasBox",
+      "rarity": 2,
+      "spellDataValues": {},
+      "tooltip": "Transmute all of your augments into random Prismatic augments."
+    },
+    "318": {
+      "description": "Requirement: Wear 10 hats at the end of combat.<br><br>Reward: Gain <scaleAF>12 Adaptive Force</scaleAF>, 6 <scaleArmor>Armor</scaleArmor> and <scaleMR>Magic Resist</scaleMR>, 0.5% Tenacity, and <speed>3 Movement Speed</speed> per hat.<br><br><rules>Lose half of your hats when you lose a round.</rules>",
+      "displayName": "Quest: Mad Hatter",
+      "enabled": true,
+      "iconLarge": "Mad_Hatter_Large.png",
+      "iconSmall": "Mad_Hatter_Small.png",
+      "id": 318,
+      "name": "Quest_MadHatter",
+      "rarity": 1,
+      "spellDataValues": {
+        "AFPerHat": 12,
+        "ArmorMRPerHat": 6,
+        "HatGrowDelay": 0.05000000074505806,
+        "MSPerHat": 3,
+        "PercentHatsLostOnRoundLoss": 0.5,
+        "QuestThreshold": 10,
+        "TenacityPerHat": 0.004999999888241291
+      },
+      "tooltip": "Requirement: Wear 10 hats at the end of combat.<br><br>Reward: Gain <scaleAF>12 Adaptive Force</scaleAF>, 6 <scaleArmor>Armor</scaleArmor> and <scaleMR>Magic Resist</scaleMR>, 0.5% Tenacity, and <speed>3 Movement Speed</speed> per hat.<br><br><rules>Lose half of your hats when you lose a round.</rules><br><br>Currently Granting: <scaleAF>? Adaptive Force</scaleAF>, ? <scaleArmor>Armor</scaleArmor> and <scaleMR>Magic Resist</scaleMR>, ?% Tenacity, and <speed>? Movement Speed</speed>."
+    },
+    "319": {
+      "description": "Requirement: Possess Infinity Edge, Perplexity, and Hextech Gunblade.<br><br>Reward: Yunara's Attacks are replaced with lasers that deal mixed damage.",
+      "displayName": "Quest: Three Sacred Treasures",
+      "enabled": true,
+      "iconLarge": "ThreeSacredTreasures_Large.png",
+      "iconSmall": "ThreeSacredTreasures_Small.png",
+      "id": 319,
+      "name": "Quest_ThreeSacredTreasures",
+      "rarity": 1,
+      "spellDataValues": {},
+      "tooltip": "Requirement: Possess Infinity Edge, Perplexity, and Hextech Gunblade.<br><br>Reward: Yunara's Attacks are replaced with lasers that deal <physicalDamage>? physical damage</physicalDamage> + <magicDamage>? magic damage</magicDamage> and apply <OnHit>%i:OnHit% On-Hit</OnHit> effects twice."
+    },
+    "320": {
+      "description": "Tiêu thụ lượt đổi để nâng cấp Nâng Cấp Vàng thành Kim Cương.",
+      "displayName": "Rủi Ro Có Tính Toán",
+      "enabled": true,
+      "iconLarge": "Calculated_Risk_Large.png",
+      "iconSmall": "Calculated_Risk_Small.png",
+      "id": 320,
+      "name": "CalculatedRisk",
+      "rarity": 0,
+      "spellDataValues": {
+        "PrismaticThreshold": 5
+      },
+      "tooltip": "Tiêu thụ lượt đổi để nâng cấp Nâng Cấp Vàng thành Kim Cương."
+    },
+    "321": {
+      "description": "Sử dụng lướt, nhảy hoặc dịch chuyển sẽ ban cho bạn một lá chắn trong 2.5 giây.",
+      "displayName": "Vệ Sĩ",
+      "enabled": true,
+      "iconLarge": "Bodyguard_Large.png",
+      "iconSmall": "Bodyguard_Small.png",
+      "id": 321,
+      "name": "Bodyguard",
+      "rarity": 1,
+      "spellDataValues": {
+        "HealthScalar": 0.05000000074505806,
+        "MaxCDCheck": 12,
+        "MaxStacks": 5,
+        "MinCDCheck": 1,
+        "PerSpellSlotCD": 0.10000000149011612,
+        "ShieldBaseValue": 25,
+        "ShieldDuration": 2.5,
+        "ShieldMaxValue": 250,
+        "ShieldRadius": 350,
+        "SpellIDCD": 3
+      },
+      "tooltip": "Sử dụng lướt, nhảy hoặc dịch chuyển sẽ ban cho bạn một lá chắn trong 2.5 giây."
+    },
+    "322": {
+      "description": "Tăng sát thương gây ra bởi các nâng cấp và trang bị của bạn.",
+      "displayName": "Nâng Tầm Uy Lực",
+      "enabled": true,
+      "iconLarge": "Augmented_Power_Large.png",
+      "iconSmall": "Augmented_Power_Small.png",
+      "id": 322,
+      "name": "AugmentedPower",
+      "rarity": 0,
+      "spellDataValues": {
+        "APRatio": 9.999999747378752e-05,
+        "BaseDamageAmp": 0.15000000596046448,
+        "BaseDamageAmpTooltip": 0.20000000298023224,
+        "BonusADRatio": 9.999999747378752e-05
+      },
+      "tooltip": "Tăng sát thương gây ra bởi các nâng cấp và trang bị của bạn."
+    },
+    "323": {
+      "description": "Nhận Ngọc Siêu Cấp Mưa Kiếm và Sẵn Sàng Tấn Công.",
+      "displayName": "Địa Ngục Khuyển",
+      "enabled": true,
+      "iconLarge": "Cerberus_Large.png",
+      "iconSmall": "Cerberus_Small.png",
+      "id": 323,
+      "name": "Cerberus",
+      "rarity": 2,
+      "spellDataValues": {
+        "ASBoostMax": 1.399999976158142,
+        "ASBoostMin": 1.399999976158142,
+        "ASBoostRanged": 0.800000011920929,
+        "AmpDuration": 5,
+        "AmpPotencyMaxOthers": 0.15000000596046448,
+        "AmpPotencyMaxSelf": 0.15000000596046448,
+        "AmpPotencyStartOthers": 0.15000000596046448,
+        "AmpPotencyStartSelf": 0.15000000596046448,
+        "BonusPercentDamage": 0.15000000596046448,
+        "Cooldown": 6,
+        "Duration": 3,
+        "HitsRequired": 3,
+        "MaxDamage": 360,
+        "MinDamage": 120,
+        "NumHits": 3,
+        "OutOfCombatTimer": 5,
+        "TimeBetweenHits": 4
+      },
+      "tooltip": "Nhận Ngọc Siêu Cấp Mưa Kiếm và Sẵn Sàng Tấn Công."
+    },
+    "324": {
+      "description": "Increase future augment offerings by 1 tier. If the augments were already Prismatic tier, gain a bonus 500 gold.",
+      "displayName": "Bravest of the Brave",
+      "enabled": true,
+      "iconLarge": "BravestoftheBrave_Large.png",
+      "iconSmall": "BravestoftheBrave_Small.png",
+      "id": 324,
+      "name": "BravestoftheBrave",
+      "rarity": 0,
+      "spellDataValues": {
+        "GoldAmount": 500,
+        "tierValueIncrease": 1
+      },
+      "tooltip": "Increase future augment offerings by 1 tier. If the augments were already Prismatic tier, gain a bonus 500 gold."
+    },
+    "326": {
+      "description": "Gain Heal and Shield Power, increased when low Health. On Ultimate cast, double your Heal and Shield Power.",
+      "displayName": "Spirit Infusion",
+      "enabled": true,
+      "iconLarge": "Spirit_Infusion_Large.png",
+      "iconSmall": "Spirit_Infusion_Small.png",
+      "id": 326,
+      "name": "SpiritInfusion",
+      "rarity": 0,
+      "spellDataValues": {
+        "AmpAmount": 0.5,
+        "Cooldown": 10,
+        "FlatHS": 0.10000000149011612,
+        "HSDuration": 10
+      },
+      "tooltip": "Gain <healing>10% Heal and Shield Power</healing>.<br><br>On Ultimate cast, increase your <healing>Heal and Shield Power</healing> by 50% for 10s(10s cooldown)."
+    },
+    "327": {
+      "description": "Upon reviving with Cultivation of War, Zaahen deals damage to nearby enemies based on their current Health and knocks all targets back, becoming impervious to damage dealt by champions outside of the circle created and gains a brief burst of movement speed.",
+      "displayName": "Undying Guard",
+      "enabled": true,
+      "iconLarge": "DawnbringersResolve_large.png",
+      "iconSmall": "DawnbringersResolve_small.png",
+      "id": 327,
+      "name": "UndyingGuard",
+      "rarity": 1,
+      "spellDataValues": {
+        "BaseDamage": -25,
+        "MarkDuration": 3,
+        "MissileDefenseBaseDuration": 4,
+        "MissileDefenseRadius": 450,
+        "MovementSpeedBoost": 0.30000001192092896,
+        "PercentCurrentHealthDamage": 0.15000000596046448
+      },
+      "tooltip": "Upon activating <spell>Cultivation of War</spell>'s revive, Zaahen unleashes a sweep around him that deals <physicalDamage>? plus 15% current Health physical damage</physicalDamage> and <status>Knocks Back</status> all enemies. <br>  <br>Afterwards, Zaahen becomes <status>Immune</status> to damage from enemies outside the sweep range and gains <speed>30% Movement Speed</speed> for 4 seconds. "
+    },
+    "331": {
+      "description": "Chọn 1 trong 5 trang bị ngẫu nhiên trong mỗi Giai Đoạn Mua Sắm.",
+      "displayName": "Công Cụ Đa Dụng",
+      "enabled": true,
+      "iconLarge": "Multitool_Large.png",
+      "iconSmall": "Multitool_Small.png",
+      "id": 331,
+      "name": "Multitool",
+      "rarity": 1,
+      "spellDataValues": {
+        "AmountOfItemsToRoll": 5,
+        "PrismaticRound": 4,
+        "SellableRound": 9
+      },
+      "tooltip": "Chọn 1 trong 5 trang bị ngẫu nhiên trong mỗi Giai Đoạn Mua Sắm."
+    },
+    "333": {
+      "description": "Yêu Cầu: Mua 2 Gói Trang Bị. Phần Thưởng: Tất cả các trang bị của bạn hóa thành Tuyệt Phẩm.",
+      "displayName": "Nhiệm Vụ: Nghi Lễ Thần Rèn",
+      "enabled": true,
+      "iconLarge": "Quest_Rite_of_the_Forge_God_Large.png",
+      "iconSmall": "Quest_Rite_of_the_Forge_God_Small.png",
+      "id": 333,
+      "name": "Quest_RiteOfTheForgeGod",
+      "rarity": 2,
+      "spellDataValues": {
+        "AnvilsReqToComplete": 2,
+        "ItemPercentAmp": 0.30000001192092896
+      },
+      "tooltip": "Yêu Cầu: Mua 2 Gói Trang Bị. Phần Thưởng: Tất cả các trang bị của bạn hóa thành Tuyệt Phẩm."
+    },
+    "335": {
+      "description": "Hóa thành linh thể và dịch chuyển khi sắp bị hạ gục.",
+      "displayName": "Phòng Hoảng Loạn",
+      "enabled": true,
+      "iconLarge": "Panic_Room_Large.png",
+      "iconSmall": "Panic_Room_Small.png",
+      "id": 335,
+      "name": "PanicRoom",
+      "rarity": 0,
+      "spellDataValues": {
+        "DelayMovingTime": 1,
+        "HealthLock": 0.20000000298023224,
+        "MaximumDistanceRoF": 1500,
+        "MaxmimumDistance": 3000,
+        "MinimumDistance": 1500,
+        "WispSpeed": 3500
+      },
+      "tooltip": "Hóa thành linh thể và dịch chuyển khi sắp bị hạ gục."
+    },
+    "336": {
+      "description": "Gain 25% Critical Strike Chance and 25% Critical Strike Damage. Your Critical Strike Chance is capped at 50%.<br><br>Convert 50% of Critical Strike Chance above 50% into Critical Strike Damage.",
+      "displayName": "Aim for the Head",
+      "enabled": true,
+      "iconLarge": "Aim_For_The_Head_Large.png",
+      "iconSmall": "Aim_For_The_Head_Small.png",
+      "id": 336,
+      "name": "AimForTheHead",
+      "rarity": 1,
+      "spellDataValues": {
+        "CritChanceBonus": 0.25,
+        "CritChanceCeiling": 0.5,
+        "CritChanceToDamageRatio": 0.5,
+        "CritDamageBonus": 0.25
+      },
+      "tooltip": "Gain 25% Critical Strike Chance and 25% Critical Strike Damage. Your Critical Strike Chance is capped at 50%.<br><br>Convert 50% of Critical Strike Chance above 50% into Critical Strike Damage.<br><br>Total Bonus Critical Strike Damage: ?%"
+    },
+    "338": {
+      "description": "Bắt đầu mỗi vòng đấu với 1 Ong, nhận thêm Ong khi thu hoạch hoa. Gây sát thương lên tướng địch sẽ phóng Ong.",
+      "displayName": "Tư Duy Bầy Ong",
+      "enabled": true,
+      "iconLarge": "Hive_Mind_Large.png",
+      "iconSmall": "Hive_Mind_Small.png",
+      "id": 338,
+      "name": "HiveMind",
+      "rarity": 2,
+      "spellDataValues": {
+        "ASReductionPerCounter": -0.029999999329447746,
+        "BaseDamageMax": 100,
+        "BaseDamageMin": 40,
+        "BeeRange": 25000,
+        "DebuffDuration": 2,
+        "MaxBeeStacks": 8,
+        "StartingBees": 1
+      },
+      "tooltip": "Bắt đầu mỗi vòng đấu với 1 Ong, nhận thêm Ong khi thu hoạch hoa. Gây sát thương lên tướng địch sẽ phóng Ong."
+    },
+    "343": {
+      "description": "Hồi Máu hoặc Tạo Lá Chắn sẽ tăng sát thương Kỹ Năng của bạn thêm 3%, cộng dồn vô hạn trong vòng đấu.",
+      "displayName": "Công Lý Thịnh Nộ",
+      "enabled": true,
+      "iconLarge": "Righteous_Fury_Large.png",
+      "iconSmall": "Righteous_Fury_Small.png",
+      "id": 343,
+      "name": "RighteousFury",
+      "rarity": 2,
+      "spellDataValues": {
+        "ADPerStack": 2,
+        "ASPerStack": 0.019999999552965164,
+        "Cooldown": 3,
+        "MinimumTrigger": 1,
+        "SpellDamagePerStack": 0.029999999329447746
+      },
+      "tooltip": "Hồi Máu hoặc Tạo Lá Chắn sẽ tăng sát thương Kỹ Năng của bạn thêm 3%, cộng dồn vô hạn trong vòng đấu."
+    },
+    "344": {
+      "description": "Gain <keyword>Energized</keyword> twice as quickly. Triggering <keyword>Energized</keyword> fires a <keywordMajor>Magic Missile</keywordMajor>, dealing up to <trueDamage>0.3% max Health true damage</trueDamage> based on distance travelled.",
+      "displayName": "Energetic",
+      "enabled": true,
+      "iconLarge": "Energetic_Large.png",
+      "iconSmall": "Energetic_Small.png",
+      "id": 344,
+      "name": "Energetic",
+      "rarity": 0,
+      "spellDataValues": {
+        "AmountOfMissiles": 1,
+        "EnergizeAmpAttackCharge": 2,
+        "EnergizeAmpMovementCharge": 2,
+        "MaxHealthDamagePerMissile": 0.003000000026077032
+      },
+      "tooltip": "Gain <keyword>Energized</keyword> twice as quickly. Triggering <keyword>Energized</keyword> fires a <keywordMajor>Magic Missile</keywordMajor>, dealing up to <trueDamage>0.3% max Health true damage</trueDamage> based on distance travelled.<br><br>Magic Missile Damage Dealt This Round: ?<br>Magic Missile Damage Dealt Total: ?"
+    },
+    "357": {
+      "description": "Đòn đánh tăng sát thương kỹ năng tiếp theo và ngược lại.",
+      "displayName": "Hỗn Hợp",
+      "enabled": true,
+      "iconLarge": "Hybrid_Large.png",
+      "iconSmall": "Hybrid_Small.png",
+      "id": 357,
+      "name": "Hybrid",
+      "rarity": 1,
+      "spellDataValues": {
+        "AbilityBoost": 0.30000001192092896,
+        "AttackBoost": 0.30000001192092896
+      },
+      "tooltip": "Đòn đánh tăng sát thương kỹ năng tiếp theo và ngược lại."
+    },
+    "404": {
+      "description": "Làm sao bạn tìm thấy cái này?!?!? Nhận 3 mũ.",
+      "displayName": "Mũ 404",
+      "enabled": true,
+      "iconLarge": "Augment404_large.png",
+      "iconSmall": "Augment404_small.png",
+      "id": 404,
+      "name": "Augment404",
+      "rarity": 0,
+      "spellDataValues": {
+        "HatsToGrant": 3
+      },
+      "tooltip": "Làm sao bạn tìm thấy cái này?!?!? Nhận 3 mũ."
+    },
+    "405": {
+      "description": "Gain 5% damage per hat you're wearing.",
+      "displayName": "Augment 405",
+      "enabled": true,
+      "iconLarge": "Augment405_large.png",
+      "iconSmall": "Augment405_small.png",
+      "id": 405,
+      "name": "Augment405",
+      "rarity": 2,
+      "spellDataValues": {
+        "DamageAmpPerHat": 0.05000000074505806
+      },
+      "tooltip": "Gain 5% damage per hat you're wearing."
+    }
+  }
